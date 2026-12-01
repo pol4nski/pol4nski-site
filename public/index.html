@@ -21,6 +21,15 @@
     <div class="bg-vignette"></div>
   </div>
 
+  <!-- Discreet Monochrome Language Switcher -->
+  <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+    <button type="button" class="lang-btn active" data-lang="ca">CA</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" class="lang-btn" data-lang="es">ES</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" class="lang-btn" data-lang="en">EN</button>
+  </div>
+
   <!-- Main Centered Wrapper (Dimension-inspired Single-Screen Architecture) -->
   <div class="wrapper" id="wrapper">
     <!-- Home Header (fades smoothly when a panel is open) -->
@@ -40,7 +49,7 @@
         <div class="hero-content-inner">
           <h1>POL4NSKI</h1>
           <p>
-            DJ &amp; PRODUCER · <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer">@BREAKINGBEATS_</a> CREW<br />
+            <span data-i18n="heroRole">DJ &amp; PRODUCTOR · FUNDADOR DE</span> <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer">@BREAKINGBEATS_</a><br />
             WORLD IS BETTER AT 140 BPM.
           </p>
         </div>
@@ -48,10 +57,10 @@
 
       <nav class="hero-nav" aria-label="Primary">
         <ul>
-          <li><a href="#sessions" data-panel="sessions">SESSIONS</a></li>
-          <li><a href="#culture" data-panel="culture">CULTURE</a></li>
-          <li><a href="#about" data-panel="about">ABOUT</a></li>
-          <li><a href="#contact" data-panel="contact">CONTACT</a></li>
+          <li><a href="#sessions" data-panel="sessions" data-i18n="navSessions">SESSIONS</a></li>
+          <li><a href="#culture" data-panel="culture" data-i18n="navCulture">CULTURA</a></li>
+          <li><a href="#about" data-panel="about" data-i18n="navAbout">SOBRE MI</a></li>
+          <li><a href="#contact" data-panel="contact" data-i18n="navContact">CONTACTE</a></li>
         </ul>
       </nav>
     </header>
@@ -63,18 +72,18 @@
       <article class="panel" id="panel-sessions" aria-labelledby="heading-sessions">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
         <div class="panel-head-row">
-          <h2 class="major" id="heading-sessions">SESSIONS</h2>
-          <button type="button" class="btn-outline btn-xs hidden" id="sessions-upload-cta">+ UPLOAD</button>
+          <h2 class="major" id="heading-sessions" data-i18n="navSessions">SESSIONS</h2>
+          <button type="button" class="btn-outline btn-xs hidden" id="sessions-upload-cta" data-i18n="btnUpload">+ PUJAR</button>
         </div>
 
-        <p class="panel-intro">
-          Recorded sets, sound system sessions, and studio transmissions — hosted directly on the archive or linked from external platforms.
+        <p class="panel-intro" data-i18n="sessionsIntro">
+          Sessions enregistrades, sets de sound system i transmissions d'estudi — allotjades directament a l'arxiu o enllaçades des de plataformes externes.
         </p>
 
         <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter sessions">
-          <button type="button" class="filter-btn active" data-filter="all">ALL</button>
-          <button type="button" class="filter-btn" data-filter="upload">DIRECT AUDIO</button>
-          <button type="button" class="filter-btn" data-filter="embed">EXTERNAL</button>
+          <button type="button" class="filter-btn active" data-filter="all">TOT</button>
+          <button type="button" class="filter-btn" data-filter="upload">ÀUDIO DIRECTE</button>
+          <button type="button" class="filter-btn" data-filter="embed">EXTERN</button>
         </div>
 
         <div class="loading-list" id="sessions-loading">
@@ -85,13 +94,13 @@
         <div class="sessions-list" id="sessions-grid" aria-live="polite"></div>
 
         <div class="empty-state hidden" id="empty-archive">
-          <p class="empty-lead">No sessions archived yet.</p>
-          <p class="empty-sub">
-            Open <strong>Studio</strong> below to upload full-length MP3, WAV, M4A, OGG, or FLAC sets directly via Netlify Blobs, or link SoundCloud, Mixcloud &amp; YouTube mixes.
+          <p class="empty-lead" data-i18n="emptyLead">Encara no hi ha cap sessió arxivada.</p>
+          <p class="empty-sub" data-i18n-html="emptySub">
+            Obre <strong>Estudi</strong> a sota per pujar sets sencers en MP3, WAV, M4A, OGG o FLAC directament via Netlify Blobs, o enllaçar sessions de SoundCloud, Mixcloud i YouTube.
           </p>
           <div class="action-row">
-            <button type="button" class="btn-outline" id="empty-open-admin-btn">OPEN STUDIO</button>
-            <button type="button" class="btn-outline btn-quiet" id="empty-signal-btn">140 BPM SIGNAL</button>
+            <button type="button" class="btn-outline" id="empty-open-admin-btn" data-i18n="btnOpenStudio">OBRIR ESTUDI</button>
+            <button type="button" class="btn-outline btn-quiet" id="empty-signal-btn" data-i18n="btnSignalShort">SENYAL 140 BPM</button>
           </div>
         </div>
       </article>
@@ -99,14 +108,14 @@
       <!-- PANEL: CULTURE (Journey through Electronic Music & Rave History) -->
       <article class="panel" id="panel-culture" aria-labelledby="heading-culture">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-culture">CULTURE</h2>
+        <h2 class="major" id="heading-culture" data-i18n="navCulture">CULTURA</h2>
 
         <figure class="panel-photo">
           <img src="/images/pol4nski-festival.jpg" alt="Pol4nski in front of the festival sound system stage" loading="lazy" />
         </figure>
 
-        <p class="panel-intro">
-          All or nothing. A lineage through sound system heritage, free parties, and the evolution of underground electronic music.
+        <p class="panel-intro" data-i18n="cultureIntro">
+          De tot o res. Un recorregut per l'herència dels sound systems, les free parties i l'evolució de la música electrònica underground.
         </p>
 
         <div class="era-nav" id="lineage-tabs" role="tablist" aria-label="Electronic music eras">
@@ -115,7 +124,7 @@
           <button type="button" class="era-btn" data-era="1988" role="tab" aria-selected="false">1988</button>
           <button type="button" class="era-btn" data-era="1992" role="tab" aria-selected="false">1992</button>
           <button type="button" class="era-btn" data-era="1996" role="tab" aria-selected="false">1996</button>
-          <button type="button" class="era-btn" data-era="NOW" role="tab" aria-selected="false">NOW</button>
+          <button type="button" class="era-btn" data-era="NOW" role="tab" aria-selected="false" data-i18n="eraNow">ARA</button>
         </div>
 
         <div class="era-stage" id="lineage-stage" aria-live="polite"></div>
@@ -124,20 +133,20 @@
       <!-- PANEL: ABOUT -->
       <article class="panel" id="panel-about" aria-labelledby="heading-about">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-about">ABOUT</h2>
+        <h2 class="major" id="heading-about" data-i18n="navAbout">SOBRE MI</h2>
 
         <figure class="panel-photo panel-photo-portrait">
           <img src="/images/pol4nski-portrait.jpg" alt="Pol4nski portrait under winter branches" loading="lazy" />
         </figure>
 
-        <p>
-          <strong>Pol4nski</strong> is a DJ and electronic producer rooted in underground rave and sound system culture — part of the <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a> collective.
+        <p data-i18n-html="aboutP1">
+          <strong>Pol4nski</strong> és DJ, productor electrònic i <strong>fundador de <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a></strong>, col·lectiu arrelat a la cultura underground de rave i sound system de Reus i Tarragona.
         </p>
-        <p>
-          Moving freely across <strong>Breakbeat, Jungle, Techno, Tribe, Acid, and Drum &amp; Bass</strong>, every set is built around raw sub-bass pressure, broken rhythms, and the all-or-nothing energy of independent sound systems.
+        <p data-i18n-html="aboutP2">
+          Movent-se amb llibertat entre el <strong>Breakbeat, Jungle, Techno, Tribe, Acid i Drum &amp; Bass</strong>, cada sessió es construeix al voltant de la pressió de greus, ritmes trencats i l'energia de tot o res dels sound systems independents.
         </p>
 
-        <h3 class="sub-heading">SONIC PALETTE</h3>
+        <h3 class="sub-heading" data-i18n="sonicPalette">PALETA SONORA</h3>
         <ul class="tag-grid">
           <li>Breakbeat</li>
           <li>Jungle</li>
@@ -151,7 +160,7 @@
 
         <div class="about-footer-row">
           <button type="button" class="btn-outline btn-quiet" id="demo-synth-btn">
-            <span id="demo-synth-label">TEST 140 BPM BREAK PULSE</span>
+            <span id="demo-synth-label" data-i18n="btnDemoStart">PROVAR POLS BREAK 140 BPM</span>
           </button>
         </div>
       </article>
@@ -159,13 +168,13 @@
       <!-- PANEL: CONTACT -->
       <article class="panel" id="panel-contact" aria-labelledby="heading-contact">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-contact">CONTACT</h2>
+        <h2 class="major" id="heading-contact" data-i18n="navContact">CONTACTE</h2>
 
         <div class="contact-links-stack">
           <a href="https://www.instagram.com/pol4nski/" target="_blank" rel="noopener noreferrer" class="wide-btn">INSTAGRAM · @POL4NSKI</a>
-          <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="wide-btn">COLLECTIVE · @BREAKINGBEATS_</a>
+          <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="wide-btn" data-i18n="contactCollective">BREAKING BEATS · @BREAKINGBEATS_</a>
           <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="wide-btn">SOUNDCLOUD</a>
-          <button type="button" class="wide-btn" id="toggle-booking-form-btn">BOOKING / DIRECT MESSAGE</button>
+          <button type="button" class="wide-btn" id="toggle-booking-form-btn" data-i18n="contactDirectBtn">BOOKING / MISSATGE DIRECTE</button>
         </div>
 
         <form
@@ -181,38 +190,38 @@
 
           <div class="field-row">
             <div class="field">
-              <label for="bk-name">NAME</label>
-              <input id="bk-name" name="name" type="text" required placeholder="Promoter / Crew" />
+              <label for="bk-name" data-i18n="lblName">NOM</label>
+              <input id="bk-name" name="name" type="text" required placeholder="Promotor / Col·lectiu" />
             </div>
             <div class="field">
-              <label for="bk-email">EMAIL</label>
-              <input id="bk-email" name="email" type="email" required placeholder="email@domain.com" />
+              <label for="bk-email" data-i18n="lblEmail">CORREU</label>
+              <input id="bk-email" name="email" type="email" required placeholder="email@domini.cat" />
             </div>
           </div>
 
           <div class="field-row">
             <div class="field">
-              <label for="bk-inquiry">SUBJECT</label>
+              <label for="bk-inquiry" data-i18n="lblSubject">ASSUMPTE</label>
               <select id="bk-inquiry" name="inquiryType">
-                <option value="Sound System / Club Booking">Booking</option>
-                <option value="Guest Mix / Radio">Guest Mix / Radio</option>
-                <option value="Collaboration / Remix">Collaboration / Remix</option>
-                <option value="Other">Other</option>
+                <option value="Booking" data-i18n="optBooking">Booking / Sound System</option>
+                <option value="Guest Mix / Radio" data-i18n="optRadio">Guest Mix / Ràdio</option>
+                <option value="Collaboration / Remix" data-i18n="optCollab">Col·laboració / Remix</option>
+                <option value="Other" data-i18n="optOther">Altres</option>
               </select>
             </div>
             <div class="field">
-              <label for="bk-date">DATE &amp; LOCATION</label>
-              <input id="bk-date" name="eventDetails" type="text" placeholder="Date / City" />
+              <label for="bk-date" data-i18n="lblDatePlace">DATA I LLOC</label>
+              <input id="bk-date" name="eventDetails" type="text" placeholder="Data / Ciutat" />
             </div>
           </div>
 
           <div class="field">
-            <label for="bk-message">MESSAGE</label>
-            <textarea id="bk-message" name="message" rows="4" required placeholder="Event details, sound system, dates..."></textarea>
+            <label for="bk-message" data-i18n="lblMessage">MISSATGE</label>
+            <textarea id="bk-message" name="message" rows="4" required placeholder="Detalls de l'esdeveniment, sound system, dates..."></textarea>
           </div>
 
           <div class="form-bottom">
-            <button type="submit" class="btn-outline" id="booking-submit-btn">SEND MESSAGE</button>
+            <button type="submit" class="btn-outline" id="booking-submit-btn" data-i18n="btnSend">ENVIAR MISSATGE</button>
             <span class="form-status" id="booking-status" role="status"></span>
           </div>
         </form>
@@ -221,20 +230,20 @@
       <!-- PANEL: STUDIO (Admin Session Uploader) -->
       <article class="panel" id="panel-studio" aria-labelledby="heading-studio">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-studio">STUDIO</h2>
+        <h2 class="major" id="heading-studio" data-i18n="navStudio">ESTUDI</h2>
 
         <!-- Locked Login -->
         <div id="admin-login-view">
-          <p class="panel-intro">
-            Enter your studio passcode to upload audio sessions (MP3, WAV, M4A, OGG, FLAC) to Netlify Blobs or add external SoundCloud, Mixcloud, and YouTube links.
+          <p class="panel-intro" data-i18n="studioIntro">
+            Introdueix la contrasenya d'estudi per pujar sessions d'àudio (MP3, WAV, M4A, OGG, FLAC) a Netlify Blobs o afegir enllaços de SoundCloud, Mixcloud i YouTube.
           </p>
           <form id="admin-login-form" class="clean-form">
             <div class="field">
-              <label for="admin-password-input">PASSCODE</label>
+              <label for="admin-password-input" data-i18n="lblPasscode">CONTRASENYA</label>
               <input id="admin-password-input" type="password" autocomplete="current-password" required placeholder="ADMIN_PASSWORD" />
             </div>
             <div class="form-bottom">
-              <button type="submit" class="btn-outline" id="admin-login-submit">UNLOCK STUDIO</button>
+              <button type="submit" class="btn-outline" id="admin-login-submit" data-i18n="btnUnlock">DESBLOQUEJAR ESTUDI</button>
             </div>
             <p class="form-error hidden" id="admin-login-error" role="alert"></p>
           </form>
@@ -243,13 +252,13 @@
         <!-- Unlocked Uploader -->
         <div id="admin-console-view" class="hidden">
           <div class="studio-top-row">
-            <span class="studio-state">STUDIO UNLOCKED</span>
-            <button type="button" class="text-link-btn" id="admin-logout-btn">LOCK</button>
+            <span class="studio-state" data-i18n="studioUnlocked">ESTUDI DESBLOQUEJAT</span>
+            <button type="button" class="text-link-btn" id="admin-logout-btn" data-i18n="btnLock">BLOQUEJAR</button>
           </div>
 
           <div class="mode-switch" role="tablist">
-            <button type="button" class="mode-btn active" data-mode="upload" id="tab-mode-upload">DIRECT AUDIO</button>
-            <button type="button" class="mode-btn" data-mode="embed" id="tab-mode-embed">EXTERNAL LINK</button>
+            <button type="button" class="mode-btn active" data-mode="upload" id="tab-mode-upload" data-i18n="tabDirect">ÀUDIO DIRECTE</button>
+            <button type="button" class="mode-btn" data-mode="embed" id="tab-mode-embed" data-i18n="tabExternal">ENLLAÇ EXTERN</button>
           </div>
 
           <form id="session-upload-form" class="clean-form">
@@ -261,24 +270,24 @@
                   accept="audio/mpeg,audio/wav,audio/x-wav,audio/mp4,audio/ogg,audio/flac,.mp3,.wav,.m4a,.ogg,.flac"
                   class="sr-only"
                 />
-                <span class="dropzone-title" id="audio-file-label">DROP OR SELECT AUDIO FILE</span>
-                <span class="dropzone-sub" id="audio-file-meta">MP3 · WAV · M4A · OGG · FLAC — CHUNKED BLOBS STREAMING</span>
+                <span class="dropzone-title" id="audio-file-label" data-i18n="dropTitle">ARROSSEGA O SELECCIONA L'ÀUDIO</span>
+                <span class="dropzone-sub" id="audio-file-meta" data-i18n="dropSub">MP3 · WAV · M4A · OGG · FLAC — STREAMING PER FRAGMENTS</span>
               </label>
             </div>
 
             <div id="embed-url-group" class="field hidden">
-              <label for="session-embed-url">MIX URL (SOUNDCLOUD / MIXCLOUD / YOUTUBE)</label>
+              <label for="session-embed-url" data-i18n="lblEmbedUrl">URL DE LA SESSIÓ (SOUNDCLOUD / MIXCLOUD / YOUTUBE)</label>
               <input id="session-embed-url" type="url" placeholder="https://soundcloud.com/pol4nski/..." />
             </div>
 
             <div class="field">
-              <label for="session-title">SESSION TITLE *</label>
-              <input id="session-title" type="text" required maxlength="120" placeholder="e.g. Breaking Beats Session 01" />
+              <label for="session-title" data-i18n="lblTitle">TÍTOL DE LA SESSIÓ *</label>
+              <input id="session-title" type="text" required maxlength="120" placeholder="ex. Breaking Beats Session 01" />
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label for="session-genre">GENRE</label>
+                <label for="session-genre" data-i18n="lblGenre">GÈNERE</label>
                 <input id="session-genre" type="text" list="genre-presets" value="Breakbeat / Jungle" maxlength="60" />
                 <datalist id="genre-presets">
                   <option value="Breakbeat / Jungle"></option>
@@ -297,39 +306,39 @@
 
             <div class="field-row">
               <div class="field">
-                <label for="session-venue">VENUE / CREW</label>
+                <label for="session-venue" data-i18n="lblVenue">SALA / COL·LECTIU</label>
                 <input id="session-venue" type="text" maxlength="100" placeholder="Reus / Breaking Beats" />
               </div>
               <div class="field">
-                <label for="session-date">RECORDED DATE</label>
+                <label for="session-date" data-i18n="lblDate">DATA</label>
                 <input id="session-date" type="date" />
               </div>
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label for="session-duration">DURATION</label>
-                <input id="session-duration" type="text" maxlength="24" placeholder="Auto or 01:00:00" />
+                <label for="session-duration" data-i18n="lblDuration">DURADA</label>
+                <input id="session-duration" type="text" maxlength="24" placeholder="Auto o 01:00:00" />
               </div>
               <div class="field">
-                <label for="session-cover-file">COVER (OPTIONAL)</label>
+                <label for="session-cover-file" data-i18n="lblCover">PORTADA (OPCIONAL)</label>
                 <input id="session-cover-file" type="file" accept="image/jpeg,image/png,image/webp" />
               </div>
             </div>
 
             <div class="field">
-              <label for="session-desc">NOTES</label>
-              <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Sound system, lineup, context..."></textarea>
+              <label for="session-desc" data-i18n="lblNotes">NOTES</label>
+              <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Sound system, festa, context..."></textarea>
             </div>
 
             <div class="field">
-              <label for="session-tracklist">TRACKLIST (ONE PER LINE)</label>
-              <textarea id="session-tracklist" rows="3" placeholder="01. Artist - Track&#10;02. Pol4nski - ID"></textarea>
+              <label for="session-tracklist" data-i18n="lblTracklist">TRACKLIST (UN TEMA PER LÍNIA)</label>
+              <textarea id="session-tracklist" rows="3" placeholder="01. Artista - Tema&#10;02. Pol4nski - ID"></textarea>
             </div>
 
             <div class="upload-progress hidden" id="upload-progress">
               <div class="progress-row">
-                <span id="upload-progress-label">Uploading...</span>
+                <span id="upload-progress-label">Pujant...</span>
                 <span id="upload-progress-pct">0%</span>
               </div>
               <div class="progress-track">
@@ -340,7 +349,7 @@
             <p class="form-error hidden" id="upload-error" role="alert"></p>
 
             <div class="form-bottom">
-              <button type="submit" class="btn-outline" id="publish-session-btn">PUBLISH SESSION</button>
+              <button type="submit" class="btn-outline" id="publish-session-btn" data-i18n="btnPublish">PUBLICAR SESSIÓ</button>
             </div>
           </form>
         </div>

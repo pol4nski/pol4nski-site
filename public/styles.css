@@ -118,6 +118,47 @@ body.is-panel-open .bg-atmosphere {
   object-position: center 42%;
 }
 
+/* Discreet Top-Right Language Switcher */
+.lang-switch {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.5rem;
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--line-soft);
+  border-radius: 3px;
+  background: rgba(20, 17, 14, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-size: 0.68rem;
+  letter-spacing: 0.16rem;
+  color: var(--stone);
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  padding: 0.1rem 0.2rem;
+  color: var(--stone);
+  font-size: 0.68rem;
+  letter-spacing: 0.16rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--sand);
+}
+
+.lang-btn.active {
+  color: var(--bone);
+  font-weight: 600;
+  border-bottom: 1px solid var(--bone);
+}
+
 #bg-dust-canvas {
   position: absolute;
   inset: 0;
