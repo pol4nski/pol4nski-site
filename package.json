@@ -1,0 +1,17 @@
+{
+  "name": "pol4nski-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pol4nski — DJ, Producer & Sound Architect official website with Netlify Blobs audio sessions engine.",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^3.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
