@@ -249,13 +249,14 @@ function initVisuals() {
   resizeBg();
   window.addEventListener("resize", resizeBg);
 
-  // About panel subtle horizontal wave
+  // About panel subtle horizontal wave (optional)
   const wave = els.aboutWaveCanvas;
-  const waveCtx = wave.getContext("2d");
+  const waveCtx = wave ? wave.getContext("2d") : null;
   const timeData = new Uint8Array(256);
   let phase = 0;
 
   resizeAboutCanvas = () => {
+    if (!wave) return;
     const r = wave.getBoundingClientRect();
     if (r.width === 0) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -280,8 +281,8 @@ function initVisuals() {
       bgCtx.fill();
     }
 
-    // About waveform (only draw when visible)
-    if (state.activePanel === "about" && wave.width > 0) {
+    // About waveform (only draw when present & visible)
+    if (wave && waveCtx && state.activePanel === "about" && wave.width > 0) {
       const w = wave.width;
       const h = wave.height;
       const mid = h / 2;
@@ -951,19 +952,30 @@ function bindEvents() {
   document.querySelectorAll("[data-panel]").forEach((el) => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
+      e.stopPropagation();
       openPanel(el.dataset.panel);
     });
   });
 
   // Panel close buttons
   document.querySelectorAll("[data-close-panel]").forEach((btn) => {
-    btn.addEventListener("click", () => closePanels());
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      closePanels();
+    });
   });
 
   // Click outside active panel closes it
   $("wrapper").addEventListener("click", (e) => {
     if (!state.activePanel) return;
-    if (e.target.closest(".panel") || e.target.closest(".audio-bar") || e.target.closest(".embed-backdrop")) return;
+    if (
+      e.target.closest(".panel") ||
+      e.target.closest("[data-panel]") ||
+      e.target.closest(".audio-bar") ||
+      e.target.closest(".embed-backdrop")
+    ) {
+      return;
+    }
     closePanels();
   });
 
