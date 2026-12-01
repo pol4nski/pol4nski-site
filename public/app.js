@@ -1,71 +1,54 @@
 const CHUNK_SIZE = 2 * 1024 * 1024; // 2 MB chunks for Netlify Blobs
 
-// Electronic Music & Rave Culture Chronology
+// Electronic Music, Sound System & Rave Culture Lineage
 const ERAS = {
-  "1977": {
-    year: "1977",
-    coords: "51.2277° N / DÜSSELDORF",
-    fig: "FIG. 01 // MOTORIK GRID",
-    title: "The Machine Becomes Language",
-    copy1: "Electronic sound broke with rock nostalgia and embraced strict industrial repetition. Wire, voltage, and discipline replaced guitar mythology.",
-    copy2: "Düsseldorf built the skeleton: minimalist sequences designed not to entertain passively, but to lock the listener into pure rhythmic architecture.",
-    hardware: "CUSTOM SEQUENCERS · TAPE LOOPS · ANALOG OSCILLATORS",
-    legacy: "MINIMALIST DISCIPLINE & HYPNOTIC REPETITION",
+  "1970s": {
+    kicker: "1970s · KINGSTON & DÜSSELDORF",
+    title: "Sound Systems & The First Machines",
+    p1: "Two foundations that still define underground dance music: Jamaican sound systems turning bass into a physical communal ritual in the street, and German pioneers stripping music down to pure synthetic repetition.",
+    p2: "Before clubs existed as we know them, heavy speakers and early sequencers proved that low frequency and rhythm could unite a crowd without hierarchy.",
+    artifacts: "Sound System Stacks · Dub Echo · Analog Sequencers · Tape Loops",
   },
   "1985": {
-    year: "1985",
-    coords: "42.3314° N / DETROIT & CHICAGO",
-    fig: "FIG. 02 // DRUM MACHINE RINGS",
-    title: "Industrial Soul in the Ruins",
-    copy1: "In post-industrial Detroit and late-night Chicago rooms, pioneers turned affordable Japanese drum machines into a radical language of futurist soul.",
-    copy2: "House moved the floor from the waist down; techno wired the nervous system for tomorrow. Together they wrote the blueprint of modern club music.",
-    hardware: "ROLAND TR-808 · TR-909 · TB-303 · 12-INCH VINYL",
-    legacy: "ANALOG WEIGHT, GROOVE & MACHINE FUTURISM",
+    kicker: "1985 · DETROIT & CHICAGO",
+    title: "Drum Machines & Industrial Soul",
+    p1: "In Detroit and Chicago, artists transformed affordable Roland hardware — TR-808, TR-909, TB-303 — into a raw futurist language. House moved the floor; techno opened the horizon.",
+    p2: "Pressed onto 12-inch vinyl and played in dark basements, this was music made with limited tools and total conviction.",
+    artifacts: "TR-808 · TR-909 · TB-303 · 12-Inch Pressings",
   },
   "1988": {
-    year: "1988",
-    coords: "51.5072° N / FIELDS & WAREHOUSES",
-    fig: "FIG. 03 // RAVE INTERFERENCE",
-    title: "All or Nothing — The Rave",
-    copy1: "Sound systems escaped velvet ropes and conquered abandoned hangars and open fields. Pirate radio guided thousands into darkness until sunrise.",
-    copy2: "No VIP barriers, no stages above the crowd — only speakers, strobe flashes, and the radical equality of moving together inside bass.",
-    hardware: "PIRATE FM · ACID HOUSE · SOUND SYSTEM STACKS",
-    legacy: "COLLECTIVE SURRENDER & TOTAL FREEDOM",
+    kicker: "1988 · FIELDS & WAREHOUSES",
+    title: "All or Nothing — The Birth of Rave",
+    p1: "Acid house and rave culture broke out of commercial clubs into abandoned warehouses, fields, and pirate radio frequencies. No velvet ropes, no VIP areas — only darkness, sound, and collective freedom.",
+    p2: "All or nothing: staying until sunrise in an autonomous space built by the people who showed up.",
+    artifacts: "Acid House · Pirate Radio · Warehouse Parties · Collective Ritual",
   },
-  "1991": {
-    year: "1991",
-    coords: "52.5200° N / BERLIN CONCRETE",
-    fig: "FIG. 04 // STANDING WAVES",
-    title: "Bunkers, Vaults & Endurance",
-    copy1: "After the wall fell, empty power stations and underground vaults turned concrete into an instrument. Reverb, steel, and darkness reshaped tempo and texture.",
-    copy2: "Techno became architectural minimalism: stripped of decoration, patient across twelve-hour rooms, built on sub-bass pressure and microscopic shifts.",
-    hardware: "TRESOR VAULT · DUB CHORDS · 4/4 PRESSURE",
-    legacy: "CONCRETE ACOUSTICS & LONG-FORM TENSION",
+  "1992": {
+    kicker: "1992 · UK & EUROPE",
+    title: "Breakbeat, Jungle & Free Party Culture",
+    p1: "Sampled funk breaks sped up to 140–170 BPM collided with heavy reggae sub-bass to birth Breakbeat Hardcore and Jungle — while nomadic crews like Spiral Tribe carried free sound systems across Europe.",
+    p2: "Tribe, Acid Techno, and Free Tekno turned forgotten spaces and rural roads into temporary sound cathedrals.",
+    artifacts: "Amen Break · Jungle · Spiral Tribe · Free Tekno · 23",
   },
-  "1994": {
-    year: "1994",
-    coords: "41.3874° N / GLOBAL UNDERGROUND",
-    fig: "FIG. 05 // CROSS-RHYTHM",
-    title: "Sound Without Borders",
-    copy1: "Across Europe, Britain, and Mediterranean cities like Barcelona, scenes collided — dub techno, raw acid, electro, and broken rhythms merging in sweat-soaked rooms.",
-    copy2: "Independent record shops and white-label pressings turned electronic music into a living borderless archive passed from crate to crate.",
-    hardware: "WHITE LABELS · DUB DELAY · ELECTRO · BREAKS",
-    legacy: "BORDERLESS UNDERGROUND & CRATE CULTURE",
+  "1996": {
+    kicker: "1996—2010s · INDEPENDENT SOUND SYSTEMS",
+    title: "Bass, Concrete & Local Crews",
+    p1: "From Bristol and London to Berlin, Andalusia, and Catalonia, local collectives kept the flame alive — building wooden scoops by hand and blending Breakbeat, DnB, Techno, Acid, and Dub.",
+    p2: "In Reus and Tarragona, independent sound system culture forged a tight-knit underground community driven purely by passion.",
+    artifacts: "Hand-Built Scoops · Breakbeat · Jungle · Techno · Tribe",
   },
   "NOW": {
-    year: "NOW",
-    coords: "PRESENT / POL4NSKI",
-    fig: "FIG. 06 // MONOLITH SIGNAL",
-    title: "Continuation of the Floor",
-    copy1: "Pol4nski stands inside this unbroken line — stripping away digital noise to honor raw earth, rave honesty, and unhurried club pressure.",
-    copy2: "Every session archived here is an unedited transmission: built to be played loud, experienced end-to-end, and kept outside disposable algorithms.",
-    hardware: "4× CDJ · VINYL · ANALOG HARDWARE · BLOBS ARCHIVE",
-    legacy: "POL4NSKI // ALL OR NOTHING",
+    kicker: "PRESENT · POL4NSKI & BREAKING BEATS",
+    title: "World Is Better at 140 BPM",
+    p1: "Pol4nski carries this entire lineage forward alongside the Breaking Beats crew — bridging Breakbeat, Jungle, Techno, Tribe, and heavy bass pressure.",
+    p2: "Every session archived on this site is an unedited transmission: built for the sound system, kept outside algorithms.",
+    artifacts: "Pol4nski · @breakingbeats_ · Reus Sound System Culture · 140 BPM",
   },
 };
 
 const state = {
-  era: "1977",
+  activePanel: null,
+  era: "1970s",
   sessions: [],
   filter: "all",
   isAdmin: false,
@@ -82,26 +65,22 @@ const state = {
 const $ = (id) => document.getElementById(id);
 
 const els = {
-  clock: $("studio-clock"),
-  heroGrooveCanvas: $("hero-groove-canvas"),
-  eraCanvas: $("era-acoustic-canvas"),
-  eraCoords: $("era-coords"),
-  eraPatternTag: $("era-pattern-tag"),
-  heroCountLabel: $("hero-count-label"),
+  bgDustCanvas: $("bg-dust-canvas"),
+  aboutWaveCanvas: $("about-wave-canvas"),
+  footerStudioLink: $("footer-studio-link"),
   lineageTabs: $("lineage-tabs"),
   lineageStage: $("lineage-stage"),
   sessionsGrid: $("sessions-grid"),
   sessionsLoading: $("sessions-loading"),
   emptyArchive: $("empty-archive"),
   filterBar: $("filter-bar"),
-  openAdminBtn: $("open-admin-btn"),
-  adminTriggerLabel: $("admin-trigger-label"),
   sessionsUploadCta: $("sessions-upload-cta"),
   emptyOpenAdminBtn: $("empty-open-admin-btn"),
   emptySignalBtn: $("empty-signal-btn"),
   demoSynthBtn: $("demo-synth-btn"),
   demoSynthLabel: $("demo-synth-label"),
-  // Deck
+  toggleBookingFormBtn: $("toggle-booking-form-btn"),
+  // Bottom player
   audioDeck: $("audio-deck"),
   audio: $("global-audio"),
   deckLiveDot: $("deck-live-dot"),
@@ -118,14 +97,13 @@ const els = {
   deckProgressWrap: $("deck-progress-wrap"),
   deckProgressFill: $("deck-progress-fill"),
   deckProgressBuffered: $("deck-progress-buffered"),
-  // Modal & Drawer
+  // Embed modal
   embedModal: $("embed-modal"),
   embedModalTitle: $("embed-modal-title"),
   embedModalProvider: $("embed-modal-provider"),
   embedFrameContainer: $("embed-frame-container"),
   closeEmbedModal: $("close-embed-modal"),
-  adminDrawer: $("admin-drawer"),
-  closeAdminBtn: $("close-admin-btn"),
+  // Studio panel
   adminLoginView: $("admin-login-view"),
   adminConsoleView: $("admin-console-view"),
   adminLoginForm: $("admin-login-form"),
@@ -158,6 +136,7 @@ const els = {
   uploadProgressFill: $("upload-progress-fill"),
   uploadError: $("upload-error"),
   publishBtn: $("publish-session-btn"),
+  // Booking form
   bookingForm: $("booking-form"),
   bookingStatus: $("booking-status"),
   bookingSubmitBtn: $("booking-submit-btn"),
@@ -165,23 +144,62 @@ const els = {
 };
 
 // ======================================================
-// 1. LIVE CLOCK + AUDIO GRAPH + MONOCHROME CANVAS ART
+// 1. HASH-BASED PANEL NAVIGATION (Dimension Style)
+// ======================================================
+const VALID_PANELS = new Set(["sessions", "culture", "about", "contact", "studio"]);
+
+function openPanel(name, updateHash = true) {
+  if (!VALID_PANELS.has(name)) {
+    closePanels(updateHash);
+    return;
+  }
+
+  state.activePanel = name;
+  document.body.classList.add("is-panel-open");
+
+  document.querySelectorAll(".panel").forEach((p) => {
+    p.classList.toggle("active", p.id === `panel-${name}`);
+  });
+
+  if (updateHash && window.location.hash !== `#${name}`) {
+    history.pushState(null, "", `#${name}`);
+  }
+
+  if (name === "studio" && !state.isAdmin) {
+    setTimeout(() => els.adminPasswordInput.focus(), 80);
+  }
+  if (name === "about") {
+    resizeAboutCanvas();
+  }
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function closePanels(updateHash = true) {
+  state.activePanel = null;
+  document.body.classList.remove("is-panel-open");
+  document.querySelectorAll(".panel").forEach((p) => p.classList.remove("active"));
+  if (updateHash && window.location.hash) {
+    history.pushState(null, "", window.location.pathname);
+  }
+}
+
+function syncFromHash() {
+  const hash = window.location.hash.replace(/^#/, "").toLowerCase();
+  if (VALID_PANELS.has(hash)) {
+    openPanel(hash, false);
+  } else {
+    closePanels(false);
+  }
+}
+
+// ======================================================
+// 2. SUBTLE ATMOSPHERIC DUST & MINIMAL WAVEFORM CANVAS
 // ======================================================
 let audioCtx = null;
 let analyser = null;
 let masterGain = null;
 let mediaSourceNode = null;
 let demoInterval = null;
-
-function startClock() {
-  const tick = () => {
-    const d = new Date();
-    const pad = (n) => String(n).padStart(2, "0");
-    els.clock.textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
-  };
-  tick();
-  setInterval(tick, 1000);
-}
 
 function ensureAudioGraph() {
   if (!audioCtx) {
@@ -209,192 +227,103 @@ function connectAudioElement() {
   } catch {}
 }
 
-// Dual minimalist monochrome canvases: Hero Groove + Era Acoustic Sculpture
-function initCanvases() {
-  const heroCanvas = els.heroGrooveCanvas;
-  const heroCtx = heroCanvas.getContext("2d");
-  const eraCanvas = els.eraCanvas;
-  const eraCtx = eraCanvas.getContext("2d");
+let resizeAboutCanvas = () => {};
 
-  const timeData = new Uint8Array(256);
-  const freqData = new Uint8Array(128);
-  let t = 0;
+function initVisuals() {
+  // Subtle organic earth dust motes in background
+  const bg = els.bgDustCanvas;
+  const bgCtx = bg.getContext("2d");
+  const particles = Array.from({ length: 42 }, () => ({
+    x: Math.random(),
+    y: Math.random(),
+    r: 0.6 + Math.random() * 1.4,
+    vx: (Math.random() - 0.5) * 0.00018,
+    vy: -0.00008 - Math.random() * 0.00015,
+    a: 0.1 + Math.random() * 0.25,
+  }));
 
-  const resize = () => {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    [heroCanvas, eraCanvas].forEach((c) => {
-      const r = c.getBoundingClientRect();
-      c.width = Math.max(1, Math.floor(r.width * dpr));
-      c.height = Math.max(1, Math.floor(r.height * dpr));
-    });
+  const resizeBg = () => {
+    bg.width = window.innerWidth;
+    bg.height = window.innerHeight;
   };
-  resize();
-  window.addEventListener("resize", resize);
+  resizeBg();
+  window.addEventListener("resize", resizeBg);
 
-  const draw = () => {
-    requestAnimationFrame(draw);
-    const active = state.isPlaying || state.isDemoRunning;
+  // About panel subtle horizontal wave
+  const wave = els.aboutWaveCanvas;
+  const waveCtx = wave.getContext("2d");
+  const timeData = new Uint8Array(256);
+  let phase = 0;
 
-    if (analyser && active) {
-      analyser.getByteTimeDomainData(timeData);
-      analyser.getByteFrequencyData(freqData);
-      const low = (freqData[0] + freqData[1] + freqData[2] + freqData[3]) / (4 * 255);
-      state.bassLevel = state.bassLevel * 0.78 + low * 0.22;
-    } else {
-      state.bassLevel *= 0.9;
+  resizeAboutCanvas = () => {
+    const r = wave.getBoundingClientRect();
+    if (r.width === 0) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    wave.width = Math.floor(r.width * dpr);
+    wave.height = Math.floor(r.height * dpr);
+  };
+  resizeAboutCanvas();
+  window.addEventListener("resize", resizeAboutCanvas);
+
+  const frame = () => {
+    requestAnimationFrame(frame);
+    phase += 0.015;
+
+    // Background gentle floating mineral dust
+    bgCtx.clearRect(0, 0, bg.width, bg.height);
+    for (const p of particles) {
+      p.x = (p.x + p.vx + 1) % 1;
+      p.y = (p.y + p.vy + 1) % 1;
+      bgCtx.fillStyle = `rgba(236, 229, 216, ${p.a})`;
+      bgCtx.beginPath();
+      bgCtx.arc(p.x * bg.width, p.y * bg.height, p.r, 0, Math.PI * 2);
+      bgCtx.fill();
     }
 
-    t += 0.014 + state.bassLevel * 0.03;
-
-    // A) Hero Ink Groove on Raw Stone (#100e0c ink)
-    {
-      const w = heroCanvas.width;
-      const h = heroCanvas.height;
+    // About waveform (only draw when visible)
+    if (state.activePanel === "about" && wave.width > 0) {
+      const w = wave.width;
+      const h = wave.height;
       const mid = h / 2;
-      heroCtx.clearRect(0, 0, w, h);
+      waveCtx.clearRect(0, 0, w, h);
 
-      heroCtx.strokeStyle = "rgba(16, 14, 12, 0.2)";
-      heroCtx.lineWidth = 1;
-      heroCtx.beginPath();
-      heroCtx.moveTo(0, mid);
-      heroCtx.lineTo(w, mid);
-      heroCtx.stroke();
+      waveCtx.strokeStyle = "rgba(236, 229, 216, 0.12)";
+      waveCtx.lineWidth = 1;
+      waveCtx.beginPath();
+      waveCtx.moveTo(0, mid);
+      waveCtx.lineTo(w, mid);
+      waveCtx.stroke();
 
-      heroCtx.beginPath();
-      heroCtx.strokeStyle = "#100e0c";
-      heroCtx.lineWidth = active ? 2 : 1.3;
+      const active = state.isPlaying || state.isDemoRunning;
+      waveCtx.beginPath();
+      waveCtx.strokeStyle = "rgba(236, 229, 216, 0.72)";
+      waveCtx.lineWidth = 1.4;
 
       if (analyser && active) {
+        analyser.getByteTimeDomainData(timeData);
         const step = w / timeData.length;
         for (let i = 0; i < timeData.length; i++) {
-          const y = mid + ((timeData[i] - 128) / 128) * (h * 0.44);
-          if (i === 0) heroCtx.moveTo(0, y);
-          else heroCtx.lineTo(i * step, y);
+          const y = mid + ((timeData[i] - 128) / 128) * (h * 0.42);
+          if (i === 0) waveCtx.moveTo(0, y);
+          else waveCtx.lineTo(i * step, y);
         }
       } else {
-        const n = 120;
-        for (let i = 0; i <= n; i++) {
-          const u = i / n;
-          const y = mid + Math.sin(u * 18 + t * 1.4) * Math.sin(u * Math.PI) * (h * 0.22);
-          if (i === 0) heroCtx.moveTo(u * w, y);
-          else heroCtx.lineTo(u * w, y);
+        const pts = 120;
+        for (let i = 0; i <= pts; i++) {
+          const u = i / pts;
+          const y = mid + Math.sin(u * 14 + phase) * Math.sin(u * Math.PI) * (h * 0.22);
+          if (i === 0) waveCtx.moveTo(u * w, y);
+          else waveCtx.lineTo(u * w, y);
         }
       }
-      heroCtx.stroke();
-    }
-
-    // B) Era Acoustic Sculpture on Volcanic Soil (#d6cec0 sand lines)
-    {
-      const w = eraCanvas.width;
-      const h = eraCanvas.height;
-      const cx = w / 2;
-      const cy = h / 2;
-      const amp = 1 + state.bassLevel * 0.9;
-
-      eraCtx.fillStyle = "#0c0a09";
-      eraCtx.fillRect(0, 0, w, h);
-
-      // Architectural hair-crosshair
-      eraCtx.strokeStyle = "rgba(214, 206, 192, 0.08)";
-      eraCtx.lineWidth = 1;
-      eraCtx.beginPath();
-      eraCtx.moveTo(cx, 0);
-      eraCtx.lineTo(cx, h);
-      eraCtx.moveTo(0, cy);
-      eraCtx.lineTo(w, cy);
-      eraCtx.stroke();
-
-      eraCtx.strokeStyle = "rgba(214, 206, 192, 0.78)";
-
-      if (state.era === "1977") {
-        // Düsseldorf: strict horizontal motorik pulse bars
-        const rows = 15;
-        for (let i = 0; i < rows; i++) {
-          const y = (h / (rows + 1)) * (i + 1);
-          const span = (0.35 + 0.35 * Math.sin(t * 2 + i * 0.55)) * (w * 0.42) * amp;
-          eraCtx.lineWidth = i % 3 === 0 ? 1.8 : 0.9;
-          eraCtx.beginPath();
-          eraCtx.moveTo(cx - span, y);
-          eraCtx.lineTo(cx + span, y);
-          eraCtx.stroke();
-        }
-      } else if (state.era === "1985") {
-        // Detroit/Chicago: concentric drum-machine resonance rings
-        const rings = 9;
-        const maxR = Math.min(w, h) * 0.4;
-        for (let i = 1; i <= rings; i++) {
-          const r = ((i / rings) * maxR + ((t * 24) % (maxR / rings))) * (0.92 + state.bassLevel * 0.25);
-          eraCtx.lineWidth = i % 2 === 0 ? 1.5 : 0.8;
-          eraCtx.strokeStyle = `rgba(214, 206, 192, ${Math.max(0.12, 1 - r / (maxR * 1.15))})`;
-          eraCtx.beginPath();
-          eraCtx.arc(cx, cy, r, 0, Math.PI * 2);
-          eraCtx.stroke();
-        }
-      } else if (state.era === "1988") {
-        // Birth of Rave: interfering wave field
-        const lines = 11;
-        for (let l = 0; l < lines; l++) {
-          eraCtx.beginPath();
-          eraCtx.lineWidth = l === 5 ? 2 : 0.85;
-          eraCtx.strokeStyle = `rgba(214, 206, 192, ${0.22 + (1 - Math.abs(l - 5) / 6) * 0.65})`;
-          const baseY = cy + (l - 5) * (h * 0.055);
-          for (let x = 0; x <= w; x += 6) {
-            const u = x / w;
-            const wave =
-              Math.sin(u * 12 + t * 2 + l * 0.4) * 18 * amp +
-              Math.cos(u * 26 - t * 1.3 - l * 0.2) * 8 * amp;
-            const y = baseY + wave * Math.sin(u * Math.PI);
-            if (x === 0) eraCtx.moveTo(x, y);
-            else eraCtx.lineTo(x, y);
-          }
-          eraCtx.stroke();
-        }
-      } else if (state.era === "1991") {
-        // Berlin Concrete: architectural perspective monolith slabs
-        const slabs = 10;
-        for (let i = 0; i < slabs; i++) {
-          const f = (i + 1) / slabs;
-          const rw = w * 0.72 * f * (0.96 + state.bassLevel * 0.08);
-          const rh = h * 0.72 * f * (0.96 + state.bassLevel * 0.08);
-          eraCtx.lineWidth = i === slabs - 1 ? 1.8 : 0.85;
-          eraCtx.strokeStyle = `rgba(214, 206, 192, ${0.15 + f * 0.65})`;
-          eraCtx.strokeRect(cx - rw / 2, cy - rh / 2, rw, rh);
-        }
-      } else if (state.era === "1994") {
-        // Global Underground: cross-rhythm polar harmonic web
-        const spokes = 24;
-        const rad = Math.min(w, h) * 0.36;
-        eraCtx.beginPath();
-        for (let i = 0; i <= spokes * 4; i++) {
-          const a = (i / (spokes * 4)) * Math.PI * 2;
-          const r = rad * (0.68 + 0.28 * Math.sin(a * 5 + t * 2.2) * amp);
-          const x = cx + Math.cos(a) * r;
-          const y = cy + Math.sin(a) * r;
-          if (i === 0) eraCtx.moveTo(x, y);
-          else eraCtx.lineTo(x, y);
-        }
-        eraCtx.closePath();
-        eraCtx.lineWidth = 1.4;
-        eraCtx.stroke();
-      } else {
-        // NOW — Pol4nski: Stark unified earth monolith & live orbital horizon
-        const size = Math.min(w, h) * 0.42;
-        eraCtx.fillStyle = "rgba(214, 206, 192, 0.92)";
-        eraCtx.fillRect(cx - size * 0.28, cy - size * 0.62, size * 0.56, size * 1.24);
-        eraCtx.strokeStyle = "#100e0c";
-        eraCtx.lineWidth = 2;
-        eraCtx.beginPath();
-        eraCtx.moveTo(cx - size * 0.45, cy + Math.sin(t * 2) * 14 * amp);
-        eraCtx.lineTo(cx + size * 0.45, cy - Math.sin(t * 2) * 14 * amp);
-        eraCtx.stroke();
-      }
+      waveCtx.stroke();
     }
   };
-  draw();
+  frame();
 }
 
 // ======================================================
-// 2. DEEP RAW 134 BPM ANALOG WAREHOUSE PULSE
+// 3. 140 BPM BREAKBEAT / BASS SIGNAL TEST
 // ======================================================
 function toggleDemoSynth() {
   if (state.isDemoRunning) {
@@ -405,69 +334,81 @@ function toggleDemoSynth() {
 
   const ctx = ensureAudioGraph();
   if (!ctx || !masterGain) {
-    showToast("Web Audio unavailable in this browser.", true);
+    showToast("Web Audio unavailable.");
     return;
   }
 
   let step = 0;
-  const bpm = 134;
+  const bpm = 140;
   const stepMs = (60 / bpm / 4) * 1000;
+  // Classic 140 BPM broken-beat kick/snare groove
+  const kickSteps = new Set([0, 6, 10]);
+  const snareSteps = new Set([4, 12]);
+  const subNotes = { 0: 46.25, 6: 46.25, 10: 55.0, 14: 41.2 };
 
   const triggerStep = () => {
     const now = ctx.currentTime;
 
-    // Deep sub warehouse kick
-    if (step % 4 === 0) {
+    if (kickSteps.has(step)) {
       const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
+      const g = ctx.createGain();
       osc.type = "sine";
-      osc.frequency.setValueAtTime(126, now);
-      osc.frequency.exponentialRampToValueAtTime(38, now + 0.11);
-      gain.gain.setValueAtTime(0.82, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.27);
-      osc.connect(gain).connect(masterGain);
+      osc.frequency.setValueAtTime(135, now);
+      osc.frequency.exponentialRampToValueAtTime(42, now + 0.09);
+      g.gain.setValueAtTime(0.8, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+      osc.connect(g).connect(masterGain);
       osc.start(now);
-      osc.stop(now + 0.28);
+      osc.stop(now + 0.23);
     }
 
-    // Crisp offbeat hat
-    if (step % 4 === 2) {
-      const len = Math.floor(ctx.sampleRate * 0.045);
+    if (snareSteps.has(step)) {
+      const len = Math.floor(ctx.sampleRate * 0.11);
       const buf = ctx.createBuffer(1, len, ctx.sampleRate);
-      const data = buf.getChannelData(0);
-      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const bp = ctx.createBiquadFilter();
+      bp.type = "bandpass";
+      bp.frequency.value = 1800;
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(0.28, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
+      src.connect(bp).connect(g).connect(masterGain);
+      src.start(now);
+    }
+
+    if (step % 2 === 0) {
+      const len = Math.floor(ctx.sampleRate * 0.03);
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
       const src = ctx.createBufferSource();
       src.buffer = buf;
       const hp = ctx.createBiquadFilter();
       hp.type = "highpass";
-      hp.frequency.value = 6800;
+      hp.frequency.value = 7600;
       const g = ctx.createGain();
-      g.gain.setValueAtTime(0.11, now);
-      g.gain.exponentialRampToValueAtTime(0.001, now + 0.045);
+      g.gain.setValueAtTime(0.09, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.03);
       src.connect(hp).connect(g).connect(masterGain);
       src.start(now);
     }
 
-    // Dark minimal dub chord stab
-    if (step === 6 || step === 14) {
-      const freqs = [130.81, 155.56, 196.0, 233.08]; // Cm7
+    if (subNotes[step]) {
+      const osc = ctx.createOscillator();
       const flt = ctx.createBiquadFilter();
+      const g = ctx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(subNotes[step], now);
       flt.type = "lowpass";
-      flt.frequency.setValueAtTime(step === 6 ? 820 : 540, now);
-      flt.frequency.exponentialRampToValueAtTime(170, now + 0.42);
-      flt.Q.value = 2.8;
-      const env = ctx.createGain();
-      env.gain.setValueAtTime(0.14, now);
-      env.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
-      flt.connect(env).connect(masterGain);
-      freqs.forEach((f) => {
-        const osc = ctx.createOscillator();
-        osc.type = "sawtooth";
-        osc.frequency.setValueAtTime(f, now);
-        osc.connect(flt);
-        osc.start(now);
-        osc.stop(now + 0.46);
-      });
+      flt.frequency.value = 240;
+      g.gain.setValueAtTime(0.35, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+      osc.connect(flt).connect(g).connect(masterGain);
+      osc.start(now);
+      osc.stop(now + 0.3);
     }
 
     step = (step + 1) % 16;
@@ -475,15 +416,14 @@ function toggleDemoSynth() {
 
   state.isDemoRunning = true;
   state.activeSessionId = "__demo__";
-  els.demoSynthBtn.classList.add("active");
-  els.demoSynthLabel.textContent = "STOP SIGNAL";
+  els.demoSynthLabel.textContent = "STOP 140 BPM PULSE";
   els.audioDeck.classList.remove("hidden");
   els.deckLiveDot.classList.add("active");
-  els.deckTitle.textContent = "ANALOG WAREHOUSE PULSE";
-  els.deckSub.textContent = "134 BPM // LIVE PROCEDURAL SIGNAL";
+  els.deckTitle.textContent = "140 BPM Break Signal";
+  els.deckSub.textContent = "POL4NSKI · LIVE SYNTH";
   els.deckPlayText.textContent = "PAUSE";
   els.deckCurrentTime.textContent = "LIVE";
-  els.deckDuration.textContent = "134 BPM";
+  els.deckDuration.textContent = "140 BPM";
   els.deckProgressFill.style.width = "100%";
 
   triggerStep();
@@ -495,8 +435,7 @@ function stopDemoSynth() {
   clearInterval(demoInterval);
   demoInterval = null;
   state.isDemoRunning = false;
-  els.demoSynthBtn.classList.remove("active");
-  els.demoSynthLabel.textContent = "PLAY SIGNAL";
+  els.demoSynthLabel.textContent = "TEST 140 BPM BREAK PULSE";
   if (state.activeSessionId === "__demo__") {
     state.activeSessionId = null;
     els.deckLiveDot.classList.remove("active");
@@ -506,45 +445,34 @@ function stopDemoSynth() {
 }
 
 // ======================================================
-// 3. CHRONOLOGY RENDERER
+// 4. CULTURE LINEAGE & SESSIONS API
 // ======================================================
 function renderLineage() {
-  const era = ERAS[state.era] || ERAS["1977"];
-  els.lineageTabs.querySelectorAll(".era-node").forEach((btn) => {
+  const era = ERAS[state.era] || ERAS["1970s"];
+  els.lineageTabs.querySelectorAll(".era-btn").forEach((btn) => {
     const active = btn.dataset.era === state.era;
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-selected", String(active));
   });
 
-  els.eraCoords.textContent = era.coords;
-  els.eraPatternTag.textContent = era.fig;
-
   els.lineageStage.innerHTML = `
-    <div>
-      <div class="era-big-year">${escapeHtml(era.year)}</div>
-      <h3 class="era-headline">${escapeHtml(era.title)}</h3>
-    </div>
-    <p class="era-copy">${escapeHtml(era.copy1)}</p>
-    <p class="era-copy">${escapeHtml(era.copy2)}</p>
-    <div class="era-specs">
-      <div><span>ARTIFACTS</span><span>${escapeHtml(era.hardware)}</span></div>
-      <div><span>ESSENCE</span><span>${escapeHtml(era.legacy)}</span></div>
-    </div>
+    <div class="era-kicker">${escapeHtml(era.kicker)}</div>
+    <h3>${escapeHtml(era.title)}</h3>
+    <p>${escapeHtml(era.p1)}</p>
+    <p>${escapeHtml(era.p2)}</p>
+    <div class="era-artifacts">${escapeHtml(era.artifacts)}</div>
   `;
 }
 
-// ======================================================
-// 4. HELPERS & ARCHIVE API
-// ======================================================
-function showToast(message) {
+function showToast(msg) {
   const el = document.createElement("div");
   el.className = "toast";
-  el.textContent = message.toUpperCase();
+  el.textContent = msg;
   els.toastContainer.appendChild(el);
   setTimeout(() => {
     el.style.opacity = "0";
-    el.style.transition = "opacity 0.2s ease";
-    setTimeout(() => el.remove(), 220);
+    el.style.transition = "opacity 0.25s ease";
+    setTimeout(() => el.remove(), 260);
   }, 3400);
 }
 
@@ -609,19 +537,19 @@ async function fetchSessions() {
 function renderFilters() {
   const genres = Array.from(
     new Set(state.sessions.map((s) => s.genre).filter(Boolean))
-  ).slice(0, 6);
+  ).slice(0, 5);
 
   const items = [
     { key: "all", label: `ALL (${state.sessions.length})` },
     { key: "upload", label: "DIRECT AUDIO" },
     { key: "embed", label: "EXTERNAL" },
-    ...genres.map((g) => ({ key: `genre:${g}`, label: g.toUpperCase() })),
+    ...genres.map((g) => ({ key: `genre:${g}`, label: g })),
   ];
 
   els.filterBar.innerHTML = items
     .map(
       (c) =>
-        `<button type="button" class="filter-tab ${state.filter === c.key ? "active" : ""}" data-filter="${escapeHtml(c.key)}">${escapeHtml(c.label)}</button>`
+        `<button type="button" class="filter-btn ${state.filter === c.key ? "active" : ""}" data-filter="${escapeHtml(c.key)}">${escapeHtml(c.label)}</button>`
     )
     .join("");
 }
@@ -638,8 +566,6 @@ function getFilteredSessions() {
 }
 
 function renderSessions() {
-  els.heroCountLabel.textContent = `ARCHIVE / ${String(state.sessions.length).padStart(2, "0")}`;
-
   if (state.sessions.length === 0) {
     els.sessionsGrid.innerHTML = "";
     els.emptyArchive.classList.remove("hidden");
@@ -650,63 +576,61 @@ function renderSessions() {
   const list = getFilteredSessions();
 
   if (list.length === 0) {
-    els.sessionsGrid.innerHTML = `<div class="catalog-empty"><p>NO SESSIONS MATCH THIS FILTER.</p></div>`;
+    els.sessionsGrid.innerHTML = `<div class="empty-state"><p class="empty-sub">No sessions match this filter.</p></div>`;
     return;
   }
 
   els.sessionsGrid.innerHTML = list
     .map((s, idx) => {
-      const cat = String(list.length - idx).padStart(2, "0");
+      const num = String(list.length - idx).padStart(2, "0");
       const isCurrent = state.activeSessionId === s.id;
       const isPlayingThis = isCurrent && state.isPlaying;
       const durationText =
         s.durationLabel || (s.durationSeconds ? formatTime(s.durationSeconds) : "");
 
-      const artHtml = s.coverUrl
+      const thumb = s.coverUrl
         ? `<img src="${escapeHtml(s.coverUrl)}" alt="${escapeHtml(s.title)}" loading="lazy" />`
-        : `<span>P4/${cat}</span>`;
+        : `<span>${num}</span>`;
 
       const sourceLabel =
         s.sourceType === "upload"
-          ? "DIRECT STREAM"
+          ? "DIRECT"
           : (s.embedProvider || "EXTERNAL").toUpperCase();
 
       const tracklistHtml =
         Array.isArray(s.tracklist) && s.tracklist.length > 0
-          ? `<details class="cat-details">
+          ? `<details class="session-tracklist">
                <summary>TRACKLIST (${s.tracklist.length})</summary>
-               <ol class="cat-tracklist">${s.tracklist
-                 .map((t) => `<li>${escapeHtml(t)}</li>`)
-                 .join("")}</ol>
+               <ol>${s.tracklist.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ol>
              </details>`
           : "";
 
       const deleteBtn = state.isAdmin
-        ? `<button type="button" class="cat-del-btn" data-delete-id="${escapeHtml(s.id)}">DEL</button>`
+        ? `<button type="button" class="del-pill" data-delete-id="${escapeHtml(s.id)}">×</button>`
         : "";
 
       return `
-        <article class="catalog-row ${isCurrent ? "is-playing" : ""}" data-session-id="${escapeHtml(s.id)}">
-          <div class="catalog-row-main">
-            <span class="cat-num">${cat}</span>
-            <div class="cat-art">${artHtml}</div>
-            <div class="cat-info">
-              <h3 class="cat-title">${escapeHtml(s.title)}</h3>
-              <div class="cat-sub">${escapeHtml(s.venue || "POL4NSKI ARCHIVE")}${s.description ? ` — ${escapeHtml(s.description)}` : ""}</div>
+        <div class="session-item ${isCurrent ? "is-playing" : ""}" data-session-id="${escapeHtml(s.id)}">
+          <div class="session-main">
+            <div class="session-left">
+              <div class="session-thumb">${thumb}</div>
+              <div class="session-info">
+                <h3 class="session-title">${escapeHtml(s.title)}</h3>
+                <div class="session-meta">
+                  ${escapeHtml(s.genre || "Set")}${s.bpm ? ` · ${escapeHtml(s.bpm)} BPM` : ""}${durationText ? ` · ${escapeHtml(durationText)}` : ""} · ${escapeHtml(sourceLabel)}
+                </div>
+                ${s.description || s.venue ? `<p class="session-notes">${escapeHtml([s.venue, s.description].filter(Boolean).join(" — "))}</p>` : ""}
+              </div>
             </div>
-            <div class="cat-meta">
-              <span>${escapeHtml((s.genre || "TECHNO").toUpperCase())}${s.bpm ? ` · ${escapeHtml(s.bpm)} BPM` : ""}</span>
-              <small>${escapeHtml(sourceLabel)}${durationText ? ` · ${escapeHtml(durationText)}` : ""}${s.recordedAt ? ` · ${escapeHtml(s.recordedAt)}` : ""}</small>
-            </div>
-            <div class="cat-actions">
-              <button type="button" class="cat-play-btn" data-play-id="${escapeHtml(s.id)}">
+            <div class="session-actions">
+              <button type="button" class="play-pill" data-play-id="${escapeHtml(s.id)}">
                 ${isPlayingThis ? "PAUSE" : "PLAY"}
               </button>
               ${deleteBtn}
             </div>
           </div>
           ${tracklistHtml}
-        </article>
+        </div>
       `;
     })
     .join("");
@@ -728,7 +652,7 @@ function playSessionById(id) {
 
   if (state.activeSessionId === session.id) {
     if (els.audio.paused) {
-      els.audio.play().catch((e) => showToast(`Playback error: ${e.message}`));
+      els.audio.play().catch((e) => showToast(`Audio error: ${e.message}`));
     } else {
       els.audio.pause();
     }
@@ -738,7 +662,7 @@ function playSessionById(id) {
   state.activeSessionId = session.id;
   els.audioDeck.classList.remove("hidden");
   els.deckTitle.textContent = session.title;
-  els.deckSub.textContent = `${session.genre}${session.bpm ? ` · ${session.bpm} BPM` : ""}${session.venue ? ` · ${session.venue}` : ""}`;
+  els.deckSub.textContent = `${session.genre}${session.bpm ? ` · ${session.bpm} BPM` : ""}`;
   els.deckCurrentTime.textContent = "00:00";
   els.deckDuration.textContent =
     session.durationLabel ||
@@ -759,7 +683,7 @@ function openEmbedModal(session) {
     return;
   }
   els.embedModalProvider.textContent = `${(session.embedProvider || "EXTERNAL").toUpperCase()} STREAM`;
-  els.embedModalTitle.textContent = session.title.toUpperCase();
+  els.embedModalTitle.textContent = session.title;
   els.embedFrameContainer.innerHTML = `<iframe src="${escapeHtml(session.embedSrc)}" allow="autoplay; encrypted-media; fullscreen" loading="lazy" title="${escapeHtml(session.title)}"></iframe>`;
   els.embedModal.classList.remove("hidden");
 }
@@ -771,23 +695,12 @@ function closeEmbedModal() {
 
 // Studio Admin & Chunked Blobs Upload
 function updateAdminUI() {
-  els.openAdminBtn.classList.toggle("is-unlocked", state.isAdmin);
-  els.adminTriggerLabel.textContent = state.isAdmin ? "STUDIO ON" : "STUDIO";
+  els.footerStudioLink.classList.toggle("is-unlocked", state.isAdmin);
+  els.footerStudioLink.textContent = state.isAdmin ? "STUDIO ●" : "STUDIO";
   els.sessionsUploadCta.classList.toggle("hidden", !state.isAdmin);
   els.adminLoginView.classList.toggle("hidden", state.isAdmin);
   els.adminConsoleView.classList.toggle("hidden", !state.isAdmin);
   renderSessions();
-}
-
-function openAdminDrawer() {
-  els.adminDrawer.classList.remove("hidden");
-  els.adminLoginError.classList.add("hidden");
-  els.uploadError.classList.add("hidden");
-  if (!state.isAdmin) setTimeout(() => els.adminPasswordInput.focus(), 60);
-}
-
-function closeAdminDrawer() {
-  els.adminDrawer.classList.add("hidden");
 }
 
 function setUploadMode(mode) {
@@ -822,8 +735,8 @@ async function compressCoverImage(file) {
 function inspectAudioFile(file) {
   state.selectedAudioFile = file;
   state.detectedDurationSeconds = null;
-  els.audioFileLabel.textContent = file.name.toUpperCase();
-  els.audioFileMeta.textContent = `${formatBytes(file.size)} · READY`;
+  els.audioFileLabel.textContent = file.name;
+  els.audioFileMeta.textContent = `${formatBytes(file.size)} · Ready`;
 
   if (!els.titleInput.value.trim()) {
     els.titleInput.value = file.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim();
@@ -857,7 +770,7 @@ async function handlePublishSession(e) {
 
   const title = els.titleInput.value.trim();
   if (!title) {
-    showUploadError("ENTER A SESSION TITLE.");
+    showUploadError("Please enter a session title.");
     return;
   }
 
@@ -876,13 +789,13 @@ async function handlePublishSession(e) {
     if (state.uploadMode === "upload") {
       const file = state.selectedAudioFile;
       if (!file) {
-        showUploadError("SELECT AN AUDIO FILE FIRST.");
+        showUploadError("Select an audio file first.");
         els.publishBtn.disabled = false;
         return;
       }
 
       const chunkCount = Math.ceil(file.size / CHUNK_SIZE);
-      setProgress(true, `UPLOADING CHUNK 1 / ${chunkCount}`, 2);
+      setProgress(true, `Uploading chunk 1 / ${chunkCount}`, 2);
 
       for (let i = 0; i < chunkCount; i++) {
         const start = i * CHUNK_SIZE;
@@ -906,15 +819,15 @@ async function handlePublishSession(e) {
     } else {
       const url = els.embedUrlInput.value.trim();
       if (!url) {
-        showUploadError("PASTE A SOUNDCLOUD, MIXCLOUD, OR YOUTUBE URL.");
+        showUploadError("Paste a SoundCloud, Mixcloud, or YouTube URL.");
         els.publishBtn.disabled = false;
         return;
       }
-      setProgress(true, "VALIDATING URL...", 45);
+      setProgress(true, "Validating URL...", 45);
     }
 
     if (coverFile) {
-      setProgress(true, "UPLOADING ARTWORK...", 92);
+      setProgress(true, "Uploading cover...", 92);
       const compressed = await compressCoverImage(coverFile);
       const coverRes = await fetch(`/api/upload/${sessionId}/cover`, {
         method: "PUT",
@@ -928,12 +841,12 @@ async function handlePublishSession(e) {
       hasCover = true;
     }
 
-    setProgress(true, "ARCHIVING...", 96);
+    setProgress(true, "Publishing...", 96);
 
     const payload = {
       id: sessionId,
       title,
-      genre: els.genreInput.value.trim() || "HYPNOTIC TECHNO",
+      genre: els.genreInput.value.trim() || "Breakbeat / Jungle",
       bpm: els.bpmInput.value ? Number(els.bpmInput.value) : null,
       venue: els.venueInput.value.trim(),
       recordedAt: els.dateInput.value || new Date().toISOString().slice(0, 10),
@@ -963,8 +876,8 @@ async function handlePublishSession(e) {
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error || `Publish failed (${res.status})`);
 
-    setProgress(true, "ARCHIVED", 100);
-    showToast(`ARCHIVED "${title}".`);
+    setProgress(true, "Published", 100);
+    showToast(`Published "${title}"`);
 
     els.uploadForm.reset();
     state.selectedAudioFile = null;
@@ -976,10 +889,10 @@ async function handlePublishSession(e) {
     await fetchSessions();
     setTimeout(() => {
       setProgress(false);
-      closeAdminDrawer();
+      openPanel("sessions");
     }, 450);
   } catch (err) {
-    showUploadError(err.message || "UPLOAD FAILED.");
+    showUploadError(err.message || "Upload failed.");
     setProgress(false);
   } finally {
     els.publishBtn.disabled = false;
@@ -1003,7 +916,7 @@ function showUploadError(msg) {
 async function deleteSessionById(id) {
   const session = state.sessions.find((s) => s.id === id);
   if (!session) return;
-  if (!window.confirm(`Delete "${session.title}" from archive?`)) return;
+  if (!window.confirm(`Delete "${session.title}"?`)) return;
 
   try {
     const res = await fetch(`/api/sessions/${encodeURIComponent(id)}`, {
@@ -1020,7 +933,7 @@ async function deleteSessionById(id) {
       state.activeSessionId = null;
       els.audioDeck.classList.add("hidden");
     }
-    showToast(`DELETED "${session.title}".`);
+    showToast(`Deleted "${session.title}"`);
     await fetchSessions();
   } catch (err) {
     showToast(err.message);
@@ -1034,21 +947,64 @@ function bindEvents() {
   $("footer-year").textContent = String(new Date().getFullYear());
   els.dateInput.value = new Date().toISOString().slice(0, 10);
 
+  // Panel links
+  document.querySelectorAll("[data-panel]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      openPanel(el.dataset.panel);
+    });
+  });
+
+  // Panel close buttons
+  document.querySelectorAll("[data-close-panel]").forEach((btn) => {
+    btn.addEventListener("click", () => closePanels());
+  });
+
+  // Click outside active panel closes it
+  $("wrapper").addEventListener("click", (e) => {
+    if (!state.activePanel) return;
+    if (e.target.closest(".panel") || e.target.closest(".audio-bar") || e.target.closest(".embed-backdrop")) return;
+    closePanels();
+  });
+
+  window.addEventListener("hashchange", syncFromHash);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!els.embedModal.classList.contains("hidden")) {
+        closeEmbedModal();
+      } else if (state.activePanel) {
+        closePanels();
+      }
+    }
+  });
+
+  // Studio shortcuts inside Sessions panel
+  els.sessionsUploadCta.addEventListener("click", () => openPanel("studio"));
+  els.emptyOpenAdminBtn.addEventListener("click", () => openPanel("studio"));
+
+  // Toggle booking form in Contact panel
+  els.toggleBookingFormBtn.addEventListener("click", () => {
+    els.bookingForm.classList.toggle("hidden");
+  });
+
+  // Culture era buttons
   els.lineageTabs.addEventListener("click", (e) => {
-    const btn = e.target.closest(".era-node");
+    const btn = e.target.closest(".era-btn");
     if (!btn) return;
     state.era = btn.dataset.era;
     renderLineage();
   });
 
+  // Filter buttons
   els.filterBar.addEventListener("click", (e) => {
-    const btn = e.target.closest(".filter-tab");
+    const btn = e.target.closest(".filter-btn");
     if (!btn) return;
     state.filter = btn.dataset.filter;
     renderFilters();
     renderSessions();
   });
 
+  // Session actions
   els.sessionsGrid.addEventListener("click", (e) => {
     const playBtn = e.target.closest("[data-play-id]");
     if (playBtn) {
@@ -1059,9 +1015,11 @@ function bindEvents() {
     if (delBtn) deleteSessionById(delBtn.dataset.deleteId);
   });
 
+  // 140 BPM Break synth preview
   els.demoSynthBtn.addEventListener("click", toggleDemoSynth);
   els.emptySignalBtn.addEventListener("click", toggleDemoSynth);
 
+  // Bottom audio player controls
   els.deckPlayBtn.addEventListener("click", () => {
     if (state.isDemoRunning) {
       stopDemoSynth();
@@ -1152,27 +1110,13 @@ function bindEvents() {
     }
   });
 
-  // Admin Drawer
-  els.openAdminBtn.addEventListener("click", openAdminDrawer);
-  els.sessionsUploadCta.addEventListener("click", openAdminDrawer);
-  els.emptyOpenAdminBtn.addEventListener("click", openAdminDrawer);
-  els.closeAdminBtn.addEventListener("click", closeAdminDrawer);
-  els.adminDrawer.addEventListener("click", (e) => {
-    if (e.target === els.adminDrawer) closeAdminDrawer();
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeAdminDrawer();
-      closeEmbedModal();
-    }
-  });
-
+  // Embed modal
   els.closeEmbedModal.addEventListener("click", closeEmbedModal);
   els.embedModal.addEventListener("click", (e) => {
     if (e.target === els.embedModal) closeEmbedModal();
   });
 
+  // Studio auth
   els.adminLoginForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     els.adminLoginError.classList.add("hidden");
@@ -1185,7 +1129,7 @@ function bindEvents() {
         body: JSON.stringify({ password: els.adminPasswordInput.value }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "AUTHENTICATION FAILED.");
+      if (!res.ok) throw new Error(data.error || "Authentication failed.");
       state.isAdmin = true;
       if (data.token) {
         state.adminToken = data.token;
@@ -1193,7 +1137,7 @@ function bindEvents() {
       }
       els.adminPasswordInput.value = "";
       updateAdminUI();
-      showToast("STUDIO UNLOCKED.");
+      showToast("Studio unlocked");
     } catch (err) {
       els.adminLoginError.textContent = err.message;
       els.adminLoginError.classList.remove("hidden");
@@ -1208,7 +1152,7 @@ function bindEvents() {
     state.adminToken = "";
     sessionStorage.removeItem("pol4nski_admin_token");
     updateAdminUI();
-    showToast("STUDIO LOCKED.");
+    showToast("Studio locked");
   });
 
   els.tabModeUpload.addEventListener("click", () => setUploadMode("upload"));
@@ -1240,10 +1184,11 @@ function bindEvents() {
 
   els.uploadForm.addEventListener("submit", handlePublishSession);
 
+  // Netlify Forms Booking
   els.bookingForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     els.bookingSubmitBtn.disabled = true;
-    els.bookingStatus.textContent = "SENDING...";
+    els.bookingStatus.textContent = "Sending...";
 
     try {
       const formData = new FormData(els.bookingForm);
@@ -1255,11 +1200,11 @@ function bindEvents() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       els.bookingForm.reset();
-      els.bookingStatus.textContent = "DISPATCH RECEIVED.";
-      showToast("DISPATCH RECEIVED.");
+      els.bookingStatus.textContent = "Message received.";
+      showToast("Message sent");
     } catch {
-      els.bookingStatus.textContent = "SUBMISSION FAILED.";
-      showToast("SUBMISSION FAILED.");
+      els.bookingStatus.textContent = "Could not send message.";
+      showToast("Submission failed");
     } finally {
       els.bookingSubmitBtn.disabled = false;
     }
@@ -1267,9 +1212,9 @@ function bindEvents() {
 }
 
 // Init
-startClock();
 renderLineage();
-initCanvases();
+initVisuals();
 bindEvents();
+syncFromHash();
 checkAdminStatus();
 fetchSessions();
