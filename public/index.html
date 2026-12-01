@@ -3,269 +3,374 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POL4NSKI — DJ · Producer · Sound Architect</title>
-  <meta name="description" content="Official site of Pol4nski — Electronic DJ, Producer & Sound Architect. Stream dark club sessions, raw techno mixes, and submit booking inquiries." />
-  <meta name="theme-color" content="#060609" />
+  <title>POL4NSKI // RAVE SOUND SYSTEM &amp; ARCHIVE</title>
+  <meta name="description" content="POL4NSKI — DJ &amp; Electronic Producer. Stream raw club sessions, interactive Y2K rave deck, and direct booking dispatch." />
+  <meta name="theme-color" content="#07040d" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="noise-overlay" aria-hidden="true"></div>
+  <!-- Generative Y2K Rave Tunnel / Audio-Reactive Canvas -->
+  <canvas id="rave-bg-canvas" aria-hidden="true"></canvas>
+  <div class="crt-scanlines" aria-hidden="true"></div>
 
-  <!-- Sticky Navigation -->
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Pol4nski Home">
-        <span class="brand-led" aria-hidden="true"></span>
-        <span class="brand-wordmark">POL<span class="accent">4</span>NSKI</span>
-        <span class="brand-tag">SOUND ARCHITECT</span>
+  <!-- Top Rave Flyer Marquee Tape -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <span>★ POL4NSKI SOUND SYSTEM ★</span>
+      <span>RAW TECHNO // ACID // RAVE // BREAKS</span>
+      <span>★ DIRECT MIX ARCHIVE ONLINE ★</span>
+      <span>130–145 BPM CLUB PRESSURE</span>
+      <span>★ WORLDWIDE BOOKINGS OPEN ★</span>
+      <span>★ POL4NSKI SOUND SYSTEM ★</span>
+      <span>RAW TECHNO // ACID // RAVE // BREAKS</span>
+      <span>★ DIRECT MIX ARCHIVE ONLINE ★</span>
+      <span>130–145 BPM CLUB PRESSURE</span>
+      <span>★ WORLDWIDE BOOKINGS OPEN ★</span>
+    </div>
+  </div>
+
+  <!-- Main Poster Frame Container -->
+  <div class="poster-shell" id="top">
+    <!-- Top Bar / Club Wristband Header -->
+    <header class="rave-header">
+      <a href="#top" class="rave-logo">
+        <span class="star-spin" aria-hidden="true">✦</span>
+        <span>POL<span class="pink">4</span>NSKI</span>
+        <span class="ver-chip">SYS.99</span>
       </a>
 
-      <nav class="main-nav" aria-label="Primary">
-        <a href="#sessions">Sessions</a>
-        <a href="#about">Profile</a>
-        <a href="#sound">Sound &amp; Rig</a>
-        <a href="#booking">Bookings</a>
+      <nav class="wristband-nav" aria-label="Primary">
+        <a href="#vault" class="wb-link"><span>01</span> VAULT</a>
+        <a href="#zine" class="wb-link"><span>02</span> MANIFESTO</a>
+        <a href="#booking" class="wb-link"><span>03</span> BOOKING</a>
       </nav>
 
-      <div class="header-actions">
-        <button type="button" class="btn-admin-trigger" id="open-admin-btn" aria-haspopup="dialog">
-          <span class="admin-dot" id="admin-status-dot"></span>
-          <span id="admin-trigger-label">Studio Admin</span>
-        </button>
-      </div>
-    </div>
-  </header>
+      <button type="button" class="admin-btn" id="open-admin-btn" aria-haspopup="dialog">
+        <span class="led-dot" id="admin-status-dot"></span>
+        <span id="admin-trigger-label">UPLOAD / ADMIN</span>
+      </button>
+    </header>
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-media" aria-hidden="true">
-        <img src="/images/hero-pol4nski.jpg" alt="" class="hero-bg-img" />
-        <div class="hero-vignette"></div>
-        <div class="hero-grid"></div>
-      </div>
-
-      <div class="container hero-content">
-        <div class="hero-meta-row">
-          <span class="mono-pill"><span class="pulse-dot"></span> TRANSMITTING LIVE // ARCHIVE ONLINE</span>
-          <span class="mono-coords">SYS.04 // UNDERGROUND ELECTRONIC</span>
-        </div>
-
-        <h1 class="hero-title">
-          POL<span class="accent">4</span>NSKI
-        </h1>
-
-        <p class="hero-subtitle">
-          DJ &amp; Electronic Producer crafting raw, hypnotic club pressure — merging analog hardware grit, warehouse minimalism, and kinetic late-night energy.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="#sessions" class="btn btn-primary" id="hero-listen-btn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
-            Stream Sessions
-          </a>
-          <a href="#booking" class="btn btn-ghost">Bookings &amp; Press</a>
-          <button type="button" class="btn btn-subtle" id="demo-synth-btn" title="Test the live audio deck with a procedural club groove">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            <span id="demo-synth-label">Signal Check</span>
-          </button>
-        </div>
-
-        <div class="telemetry-strip">
-          <div class="telemetry-item">
-            <span class="telemetry-label">SONIC IDENTITY</span>
-            <span class="telemetry-value">Hypnotic Techno · Raw Electronica</span>
+    <!-- Asymmetric Poster Hero + Live Interactive Y2K Deck -->
+    <section class="poster-hero">
+      <!-- Left: Giant Rave Poster + Interactive Hardware Deck -->
+      <div class="hero-left-col">
+        <div class="poster-headline-card">
+          <div class="poster-top-stamps">
+            <span class="stamp stamp-pink">LIVE TRANSMISSION</span>
+            <span class="stamp stamp-cobalt">DJ · PRODUCER</span>
+            <span class="stamp stamp-outline" id="hero-archive-stamp">VAULT: 00 SETS</span>
           </div>
-          <div class="telemetry-item">
-            <span class="telemetry-label">TEMPO RANGE</span>
-            <span class="telemetry-value">128 — 142 BPM</span>
+
+          <div class="title-lockup">
+            <h1 class="chrome-title" data-text="POL4NSKI">
+              POL<span class="glitch-4">4</span>NSKI
+            </h1>
+            <svg class="y2k-orbit" viewBox="0 0 220 90" aria-hidden="true">
+              <ellipse cx="110" cy="45" rx="102" ry="26" fill="none" stroke="url(#y2kGrad)" stroke-width="2.5" transform="rotate(-11 110 45)"/>
+              <ellipse cx="110" cy="45" rx="92" ry="18" fill="none" stroke="#ff007f" stroke-width="1.2" stroke-dasharray="6 5" transform="rotate(9 110 45)"/>
+              <path d="M188 20 L192 31 L203 35 L192 39 L188 50 L184 39 L173 35 L184 31 Z" fill="#ffffff"/>
+              <defs>
+                <linearGradient id="y2kGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#00f0ff"/>
+                  <stop offset="50%" stop-color="#ffffff"/>
+                  <stop offset="100%" stop-color="#ff007f"/>
+                </linearGradient>
+              </defs>
+            </svg>
           </div>
-          <div class="telemetry-item">
-            <span class="telemetry-label">PERFORMANCE</span>
-            <span class="telemetry-value">CDJ · Vinyl · Hybrid Modular</span>
-          </div>
-          <div class="telemetry-item">
-            <span class="telemetry-label">BOOKING STATUS</span>
-            <span class="telemetry-value accent">Open · Worldwide</span>
+
+          <p class="poster-lead">
+            High-voltage club architecture. Raw analog hardware, relentless warehouse grooves, and zero-compromise underground mixes — streamed straight from the <strong>Pol4nski</strong> sound system.
+          </p>
+
+          <div class="poster-cta-bar">
+            <button type="button" class="rave-btn rave-btn-pink" id="demo-synth-btn">
+              <span class="btn-icon">▶</span>
+              <span id="demo-synth-label">FIRE 138 BPM RAVE LOOP</span>
+            </button>
+            <a href="#vault" class="rave-btn rave-btn-cobalt">OPEN MIX VAULT ↓</a>
+            <a href="#booking" class="rave-btn rave-btn-outline">BOOKING TICKET</a>
           </div>
         </div>
+
+        <!-- Embedded Y2K Hardware DJ Deck (Winamp × CDJ-1000 vibe) -->
+        <div class="y2k-deck" id="y2k-deck" aria-label="Interactive DJ Audio Deck">
+          <div class="win-titlebar">
+            <div class="win-title-left">
+              <span class="win-led" id="deck-live-led"></span>
+              <span>POL4NSKI_DECK_V2.0 // AUDIO ENGINE</span>
+            </div>
+            <div class="win-controls" aria-hidden="true">
+              <span>_</span><span>□</span><span>×</span>
+            </div>
+          </div>
+
+          <div class="deck-body">
+            <!-- Spinning Holographic CDJ Disc -->
+            <div class="cdj-platter-wrap">
+              <div class="cdj-disc" id="cdj-disc">
+                <div class="cdj-grooves"></div>
+                <div class="cdj-label" id="cdj-label">
+                  <span>P4</span>
+                </div>
+              </div>
+              <span class="platter-tag" id="platter-rpm">STANDBY</span>
+            </div>
+
+            <!-- LCD Readout + Real-Time Visualizer + Scrubber -->
+            <div class="deck-center">
+              <div class="lcd-screen">
+                <div class="lcd-top-row">
+                  <div class="lcd-track-info">
+                    <span class="lcd-mode" id="deck-mode-badge">IDLE</span>
+                    <strong class="lcd-title" id="deck-title">LOAD A SESSION OR HIT RAVE LOOP</strong>
+                  </div>
+                  <div class="lcd-time">
+                    <span id="deck-current-time">00:00</span>/<span id="deck-duration">00:00</span>
+                  </div>
+                </div>
+                <div class="lcd-sub" id="deck-sub">NETLIFY BLOBS 206 RANGE STREAMER · READY</div>
+                <canvas id="deck-visualizer" width="440" height="58" aria-hidden="true"></canvas>
+              </div>
+
+              <!-- Seek Bar -->
+              <div class="deck-scrubber" id="deck-progress-wrap" role="slider" aria-label="Seek track" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="scrubber-buffered" id="deck-progress-buffered"></div>
+                <div class="scrubber-fill" id="deck-progress-fill"></div>
+              </div>
+
+              <!-- Tactile Transport + Real Live DJ Filter FX -->
+              <div class="deck-controls-row">
+                <div class="transport-group">
+                  <button type="button" class="hw-btn" id="deck-rew-btn" title="Rewind 15s">&lt;&lt;15</button>
+                  <button type="button" class="hw-btn hw-btn-play" id="deck-play-btn" aria-label="Play or pause">
+                    <span id="deck-play-text">▶ PLAY</span>
+                  </button>
+                  <button type="button" class="hw-btn" id="deck-fwd-btn" title="Forward 30s">30&gt;&gt;</button>
+                  <button type="button" class="hw-btn" id="viz-mode-btn" title="Switch visualizer mode">SCOPE</button>
+                </div>
+
+                <div class="fx-group">
+                  <label class="fx-slider-wrap" title="Live DJ Low-Pass Filter FX">
+                    <span>DJ FILTER</span>
+                    <input type="range" id="deck-filter-slider" min="180" max="18000" step="20" value="18000" />
+                  </label>
+                  <label class="fx-slider-wrap" title="Master Volume">
+                    <span>VOL</span>
+                    <input type="range" id="deck-volume-slider" min="0" max="1" step="0.02" value="0.9" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <audio id="global-audio" preload="metadata" crossorigin="anonymous"></audio>
+        </div>
       </div>
+
+      <!-- Right: Rave Flyer Info Stack & Instant Queue -->
+      <aside class="hero-right-col">
+        <!-- Flyer Poster Spec Card -->
+        <div class="flyer-card flyer-cobalt">
+          <div class="flyer-card-head">
+            <span>LINEUP // SPECS</span>
+            <span>2026–2027</span>
+          </div>
+          <div class="flyer-big-stat">138<small>BPM</small></div>
+          <ul class="flyer-spec-list">
+            <li><span>STYLE</span><strong>TECHNO · ACID · RAVE · BREAKS</strong></li>
+            <li><span>FORMAT</span><strong>4× CDJ / HYBRID MODULAR</strong></li>
+            <li><span>BASE</span><strong>BARCELONA // EU</strong></li>
+            <li><span>STATUS</span><strong class="hot-tag">BOOKING OPEN</strong></li>
+          </ul>
+        </div>
+
+        <!-- Quick Playlist / Instant Vault Preview -->
+        <div class="flyer-card flyer-queue">
+          <div class="flyer-card-head">
+            <span>QUICK CRATE // LATEST MIXES</span>
+            <button type="button" class="mini-upload-link hidden" id="quick-upload-btn">+ ADD</button>
+          </div>
+          <div class="quick-crate-list" id="quick-crate-list">
+            <div class="quick-crate-empty">
+              <span>NO TAPES YET</span>
+              <small>Unlock Admin to drop your first MP3/WAV or link.</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brutalist Sticker Strip -->
+        <div class="sticker-cluster">
+          <span class="sticker st-1">★ NO ALGORITHMS</span>
+          <span class="sticker st-2">100% RAW PRESSURE</span>
+          <span class="sticker st-3">DIRECT BLOB STREAM</span>
+        </div>
+      </aside>
     </section>
 
-    <!-- Sessions Archive Section -->
-    <section class="section sessions-section" id="sessions">
-      <div class="container">
-        <div class="section-header">
+    <!-- Section 01: THE VAULT (Music Sessions Archive) -->
+    <section class="rave-section" id="vault">
+      <div class="section-banner">
+        <div class="section-banner-left">
+          <span class="section-num">01</span>
           <div>
-            <span class="eyebrow">01 // RECORDED TRANSMISSIONS</span>
-            <h2 class="section-title">Music Sessions</h2>
-            <p class="section-desc">
-              Full-length club recordings, studio mixes, and live hardware sessions streamed directly from the Pol4nski archive.
-            </p>
+            <span class="section-kicker">RECORDED CLUB TRANSMISSIONS &amp; STUDIO TAPES</span>
+            <h2 class="section-heading">THE MIX VAULT</h2>
           </div>
-          <div class="section-header-actions">
-            <button type="button" class="btn btn-primary btn-sm hidden" id="sessions-upload-cta">
-              + Upload Session
+        </div>
+        <div class="section-banner-right">
+          <button type="button" class="rave-btn rave-btn-pink btn-sm hidden" id="sessions-upload-cta">
+            + UPLOAD NEW MIX
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-strip" id="filter-bar" role="tablist" aria-label="Filter mixes">
+        <button type="button" class="filter-pill active" data-filter="all">ALL TAPES</button>
+        <button type="button" class="filter-pill" data-filter="upload">DIRECT AUDIO</button>
+        <button type="button" class="filter-pill" data-filter="embed">EXTERNAL EMBEDS</button>
+      </div>
+
+      <!-- Loading State -->
+      <div class="vault-loading" id="sessions-loading">
+        <div class="vault-skeleton"></div>
+        <div class="vault-skeleton"></div>
+        <div class="vault-skeleton"></div>
+      </div>
+
+      <!-- Sessions Grid -->
+      <div class="vault-grid" id="sessions-grid" aria-live="polite"></div>
+
+      <!-- Empty State Flyer -->
+      <div class="empty-flyer hidden" id="empty-archive">
+        <div class="empty-disc-art" aria-hidden="true">
+          <div class="empty-disc-ring">
+            <span>INSERT<br/>MIX 01</span>
+          </div>
+        </div>
+        <div class="empty-flyer-copy">
+          <span class="stamp stamp-pink">VAULT ARMED // 00 RELEASES</span>
+          <h3>DROP YOUR FIRST SESSION INTO THE SYSTEM</h3>
+          <p>
+            No sessions uploaded yet. Open <strong>UPLOAD / ADMIN</strong> with your studio passcode to upload full-length MP3/WAV/FLAC club sets directly to Netlify Blobs (chunked upload + instant seek), or embed SoundCloud, Mixcloud &amp; YouTube mixes.
+          </p>
+          <div class="empty-actions">
+            <button type="button" class="rave-btn rave-btn-pink" id="empty-open-admin-btn">
+              UNLOCK ADMIN &amp; UPLOAD MIX
+            </button>
+            <button type="button" class="rave-btn rave-btn-outline" id="empty-signal-btn">
+              TEST 138 BPM RAVE LOOP
             </button>
           </div>
         </div>
-
-        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter sessions">
-          <button type="button" class="filter-chip active" data-filter="all">All Sessions</button>
-          <button type="button" class="filter-chip" data-filter="upload">Direct Audio</button>
-          <button type="button" class="filter-chip" data-filter="embed">External Mixes</button>
-        </div>
-
-        <!-- Sessions Grid -->
-        <div class="sessions-grid" id="sessions-grid" aria-live="polite">
-          <!-- Populated dynamically from /api/sessions -->
-        </div>
-
-        <!-- Loading Skeleton -->
-        <div class="sessions-loading" id="sessions-loading">
-          <div class="skeleton-card"></div>
-          <div class="skeleton-card"></div>
-          <div class="skeleton-card"></div>
-        </div>
-
-        <!-- Empty State -->
-        <div class="empty-archive hidden" id="empty-archive">
-          <div class="empty-archive-art">
-            <img src="/images/cover-session-default.jpg" alt="Pol4nski Archive" />
-          </div>
-          <div class="empty-archive-body">
-            <span class="eyebrow">ARCHIVE READY // 0 TRANSMISSIONS</span>
-            <h3>Your DJ Vault is Armed &amp; Ready</h3>
-            <p>
-              No sessions have been published yet. Unlock <strong>Studio Admin</strong> with your passcode to upload full MP3/WAV club mixes directly to Netlify Blobs or link SoundCloud, Mixcloud, and YouTube sets.
-            </p>
-            <div class="empty-archive-actions">
-              <button type="button" class="btn btn-primary" id="empty-open-admin-btn">
-                Unlock Studio &amp; Upload First Set
-              </button>
-              <button type="button" class="btn btn-ghost" id="empty-signal-btn">
-                Preview Live Visualizer
-              </button>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- Artist Profile Section -->
-    <section class="section about-section" id="about">
-      <div class="container about-grid">
-        <div class="about-media">
-          <div class="media-frame">
-            <img src="/images/studio-pol4nski.jpg" alt="Pol4nski analog synthesizer and studio desk" loading="lazy" />
-            <div class="media-caption">
-              <span>STUDIO // HARDWARE SIGNAL PATH</span>
-              <span>ANALOG + DIGITAL</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-copy">
-          <span class="eyebrow">02 // ARTIST PROFILE</span>
-          <h2 class="section-title">Built for Dark Rooms &amp; High-Impact Sound Systems</h2>
-          <p class="lead">
-            <strong>Pol4nski</strong> operates at the intersection of stripped-back techno discipline and tactile electronic sound design.
-          </p>
-          <p>
-            Focused on long-form tension, rolling sub-bass architecture, and unexpected modular textures, every set is constructed as a continuous narrative — shifting effortlessly from deep hypnotic grooves into high-voltage warehouse peak-time pressure.
-          </p>
-          <p>
-            In the studio, Pol4nski blends hardware drum machines, raw tape saturation, and precision digital synthesis to forge club-ready weapons and atmospheric late-night productions.
-          </p>
-
-          <div class="stats-row">
-            <div class="stat-box">
-              <span class="stat-num" id="stat-sessions-count">00</span>
-              <span class="stat-label">ARCHIVED SETS</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-num">4H+</span>
-              <span class="stat-label">EXTENDED SETS</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-num">RAW</span>
-              <span class="stat-label">CLUB ENERGY</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sound & Formats Section -->
-    <section class="section sound-section" id="sound">
-      <div class="container">
-        <div class="section-header">
+    <!-- Section 02: ZINE MANIFESTO (About Pol4nski) -->
+    <section class="rave-section" id="zine">
+      <div class="section-banner banner-cobalt">
+        <div class="section-banner-left">
+          <span class="section-num">02</span>
           <div>
-            <span class="eyebrow">03 // SONIC ARCHITECTURE</span>
-            <h2 class="section-title">Performance &amp; Production</h2>
+            <span class="section-kicker">UNDERGROUND ZINE // ARTIST DOSSIER</span>
+            <h2 class="section-heading">WHO IS POL<span class="pink">4</span>NSKI</h2>
           </div>
         </div>
+      </div>
 
-        <div class="cards-grid">
-          <article class="feature-card">
-            <span class="feature-idx">01</span>
-            <h3>Club &amp; Warehouse Sets</h3>
-            <p>Precision-mixed 2 to 4+ hour journeys engineered for big-room sound systems — tight transitions, layered percussion, and relentless forward momentum.</p>
-            <span class="feature-meta">4× CDJ-3000 · DJM-A9 / V10</span>
-          </article>
+      <div class="zine-grid">
+        <div class="zine-quote-panel">
+          <span class="stamp stamp-black">SOUND SYSTEM PHILOSOPHY</span>
+          <blockquote>
+            "SWEATY WALLS, DISTORTED SUB-BASS, STROBE FLASHES AT 05:00 AM — BUILT FOR THE FLOOR, NEVER FOR BACKGROUND NOISE."
+          </blockquote>
+          <div class="zine-barcode" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="zine-serial">CAT // POL4NSKI-BCN-2026 // STEREO</div>
+        </div>
 
-          <article class="feature-card">
-            <span class="feature-idx">02</span>
-            <h3>Original Production</h3>
-            <p>Analog-inflected techno, electro, and dub-leaning club cuts sculpted from modular patches, hardware percussion, and raw spatial processing.</p>
-            <span class="feature-meta">EPs · REMIXES · PROMOS</span>
-          </article>
+        <div class="zine-bio-panel">
+          <p class="zine-lead">
+            <strong>POL4NSKI</strong> is a DJ and electronic producer channeling raw 90s rave adrenaline, hypnotic techno precision, and gritty analog hardware textures into high-impact club sets.
+          </p>
+          <p>
+            Every session is mixed as an escalating physical trip — weaving rolling warehouse percussion, acid squelches, broken rhythms, and dark euphoric breaks into one continuous pulse.
+          </p>
+          <p>
+            In the studio, drum machines, overdriven mixers, and modular synths collide to create unapologetic club weapons, edits, and full-length recorded transmissions hosted directly here.
+          </p>
 
-          <article class="feature-card">
-            <span class="feature-idx">03</span>
-            <h3>Recorded Mix Series</h3>
-            <p>Direct high-bitrate audio sessions hosted right on this platform with instant seeking, tracklists, and real-time frequency telemetry.</p>
-            <span class="feature-meta">LOSSLESS STREAMING · ARCHIVE</span>
-          </article>
+          <div class="zine-rig-grid">
+            <div class="rig-box">
+              <span>01 // BOOTH</span>
+              <strong>CLUB &amp; RAVE SETS</strong>
+              <small>2H to 5H extended journeys · 4× CDJ-3000 + analog FX</small>
+            </div>
+            <div class="rig-box">
+              <span>02 // STUDIO</span>
+              <strong>PRODUCTION &amp; REMIXES</strong>
+              <small>Hardware-driven techno, electro, acid &amp; rave cuts</small>
+            </div>
+            <div class="rig-box">
+              <span>03 // ARCHIVE</span>
+              <strong>SELF-HOSTED VAULT</strong>
+              <small>Direct audio streaming + tracklists + zero compression</small>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Booking & Contact Section (Netlify Forms) -->
-    <section class="section booking-section" id="booking">
-      <div class="container booking-grid">
-        <div class="booking-info">
-          <span class="eyebrow">04 // BOOKINGS &amp; PROMOS</span>
-          <h2 class="section-title">Bring Pol<span class="accent">4</span>nski to Your Booth</h2>
-          <p class="section-desc">
-            For club nights, festivals, guest radio mixes, remixes, or promo exchanges, use the direct dispatch form. Every request lands straight in management.
-          </p>
+    <!-- Section 03: VIP RAVE TICKET BOOKING FORM (Netlify Forms) -->
+    <section class="rave-section" id="booking">
+      <div class="section-banner banner-pink">
+        <div class="section-banner-left">
+          <span class="section-num">03</span>
+          <div>
+            <span class="section-kicker">CLUBS · FESTIVALS · RADIO · REMIXES</span>
+            <h2 class="section-heading">BOOKING TICKET</h2>
+          </div>
+        </div>
+      </div>
 
-          <div class="contact-blocks">
-            <div class="contact-block">
-              <span class="contact-label">MANAGEMENT &amp; BOOKING</span>
-              <span class="contact-value">Direct Dispatch via Netlify Forms</span>
-            </div>
-            <div class="contact-block">
-              <span class="contact-label">PRESS KIT &amp; TECH RIDER</span>
-              <span class="contact-value">Available upon booking request</span>
+      <div class="ticket-layout">
+        <!-- Left Ticket Stub -->
+        <div class="ticket-stub">
+          <div class="stub-top">
+            <span class="stamp stamp-black">ADMIT ONE // DISPATCH</span>
+            <h3>BRING POL4NSKI TO YOUR CLUB</h3>
+            <p>
+              Direct booking &amp; promo dispatch routed straight to management via Netlify Forms. Tech rider &amp; press kit sent on confirmation.
+            </p>
+          </div>
+
+          <div class="stub-socials">
+            <span class="stub-label">CONNECT // PLATFORMS</span>
+            <div class="social-grid">
+              <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="soc-btn">SOUNDCLOUD ↗</a>
+              <a href="https://www.mixcloud.com" target="_blank" rel="noopener noreferrer" class="soc-btn">MIXCLOUD ↗</a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="soc-btn">INSTAGRAM ↗</a>
+              <a href="https://ra.co" target="_blank" rel="noopener noreferrer" class="soc-btn">RESIDENT ADVISOR ↗</a>
             </div>
           </div>
 
-          <div class="social-links" aria-label="Music platforms">
-            <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="social-pill">SoundCloud</a>
-            <a href="https://www.mixcloud.com" target="_blank" rel="noopener noreferrer" class="social-pill">Mixcloud</a>
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
-            <a href="https://ra.co" target="_blank" rel="noopener noreferrer" class="social-pill">Resident Advisor</a>
+          <div class="stub-footer">
+            <span>NO. 004099</span>
+            <span>PRIORITY LINE</span>
           </div>
         </div>
 
+        <!-- Right Ticket Form -->
         <form
-          class="booking-form"
+          class="ticket-form"
           id="booking-form"
           name="booking"
           method="POST"
@@ -274,149 +379,96 @@
         >
           <input type="hidden" name="form-name" value="booking" />
           <p class="hidden">
-            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+            <label>Bot check: <input name="bot-field" /></label>
           </p>
 
           <div class="form-row">
             <div class="field">
-              <label for="bk-name">Name / Promoter</label>
-              <input id="bk-name" name="name" type="text" required placeholder="Alex / Club Promoter" />
+              <label for="bk-name">PROMOTER / NAME *</label>
+              <input id="bk-name" name="name" type="text" required placeholder="Alex // Warehouse Club" />
             </div>
             <div class="field">
-              <label for="bk-email">Email</label>
-              <input id="bk-email" name="email" type="email" required placeholder="booking@club.com" />
+              <label for="bk-email">EMAIL *</label>
+              <input id="bk-email" name="email" type="email" required placeholder="bookings@club.com" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="bk-inquiry">Inquiry Type</label>
+              <label for="bk-inquiry">REQUEST TYPE</label>
               <select id="bk-inquiry" name="inquiryType">
-                <option value="Club Booking">Club Booking</option>
+                <option value="Club Booking">Club / Rave Booking</option>
                 <option value="Festival / Showcase">Festival / Showcase</option>
-                <option value="Guest Mix / Radio">Guest Mix / Radio</option>
+                <option value="Guest Mix / Radio">Guest Mix / Pirate Radio</option>
                 <option value="Remix / Production">Remix / Production</option>
                 <option value="Press / Promo">Press / Promo</option>
               </select>
             </div>
             <div class="field">
-              <label for="bk-date">Proposed Date &amp; City</label>
-              <input id="bk-date" name="eventDetails" type="text" placeholder="e.g. Oct 2026 · Barcelona" />
+              <label for="bk-date">DATE &amp; CITY</label>
+              <input id="bk-date" name="eventDetails" type="text" placeholder="e.g. Nov 2026 · Barcelona" />
             </div>
           </div>
 
           <div class="field">
-            <label for="bk-message">Details</label>
-            <textarea id="bk-message" name="message" rows="4" required placeholder="Venue capacity, set duration, sound system, lineup context..."></textarea>
+            <label for="bk-message">EVENT / PROMO DETAILS *</label>
+            <textarea id="bk-message" name="message" rows="4" required placeholder="Club capacity, set length, lineup, sound system..."></textarea>
           </div>
 
-          <div class="form-footer">
-            <button type="submit" class="btn btn-primary" id="booking-submit-btn">Send Dispatch</button>
+          <div class="form-submit-row">
+            <button type="submit" class="rave-btn rave-btn-pink" id="booking-submit-btn">
+              TRANSMIT DISPATCH →
+            </button>
             <span class="form-status" id="booking-status" role="status"></span>
           </div>
         </form>
       </div>
     </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-wordmark">POL<span class="accent">4</span>NSKI</span>
-        <span class="footer-copy">© <span id="footer-year"></span> Pol4nski. All rights reserved.</span>
-      </div>
-      <div class="footer-meta">
-        <span>POWERED BY NETLIFY BLOBS &amp; FUNCTIONS</span>
-      </div>
-    </div>
-  </footer>
+    <footer class="rave-footer">
+      <div><strong>POL<span class="pink">4</span>NSKI</strong> // © <span id="footer-year"></span> ALL RIGHTS RESERVED</div>
+      <div>BUILT ON NETLIFY BLOBS &amp; FUNCTIONS // Y2K RAVE EDITION</div>
+    </footer>
+  </div>
 
-  <!-- Persistent Sticky Audio Player Deck -->
-  <aside class="audio-deck hidden" id="audio-deck" aria-label="Audio player">
-    <div class="deck-progress-wrap" id="deck-progress-wrap" role="slider" aria-label="Seek audio" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-      <div class="deck-progress-bg">
-        <div class="deck-progress-buffered" id="deck-progress-buffered"></div>
-        <div class="deck-progress-fill" id="deck-progress-fill"></div>
-      </div>
-    </div>
-
-    <div class="container deck-inner">
-      <div class="deck-track">
-        <img src="/images/cover-session-default.jpg" alt="" class="deck-cover" id="deck-cover" />
-        <div class="deck-track-meta">
-          <div class="deck-title" id="deck-title">No session loaded</div>
-          <div class="deck-sub" id="deck-sub">POL4NSKI ARCHIVE</div>
-        </div>
-      </div>
-
-      <div class="deck-controls">
-        <button type="button" class="deck-btn" id="deck-rew-btn" title="Rewind 15s" aria-label="Rewind 15 seconds">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
-        </button>
-        <button type="button" class="deck-btn deck-play-btn" id="deck-play-btn" aria-label="Play or pause">
-          <svg id="deck-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
-          <svg id="deck-icon-pause" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-        </button>
-        <button type="button" class="deck-btn" id="deck-fwd-btn" title="Forward 30s" aria-label="Forward 30 seconds">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 17l5-5-5-5"/><path d="M6 17l5-5-5-5"/></svg>
-        </button>
-      </div>
-
-      <div class="deck-visualizer-wrap">
-        <canvas id="deck-visualizer" width="220" height="36" aria-hidden="true"></canvas>
-      </div>
-
-      <div class="deck-right">
-        <div class="deck-time">
-          <span id="deck-current-time">00:00</span>
-          <span class="sep">/</span>
-          <span id="deck-duration">00:00</span>
-        </div>
-        <div class="deck-volume">
-          <button type="button" class="deck-btn" id="deck-mute-btn" aria-label="Toggle mute">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-          </button>
-          <input type="range" id="deck-volume-slider" min="0" max="1" step="0.02" value="0.9" aria-label="Volume" />
-        </div>
-        <button type="button" class="deck-btn deck-close-btn" id="deck-close-btn" title="Close player" aria-label="Close player">×</button>
-      </div>
-    </div>
-    <audio id="global-audio" preload="metadata" crossorigin="anonymous"></audio>
-  </aside>
-
-  <!-- Embed Modal (SoundCloud / Mixcloud / YouTube) -->
+  <!-- External Embed Modal (SoundCloud / Mixcloud / YouTube) -->
   <div class="modal-backdrop hidden" id="embed-modal" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
-    <div class="modal-panel embed-modal-panel">
-      <div class="modal-header">
-        <div>
-          <span class="eyebrow" id="embed-modal-provider">EXTERNAL STREAM</span>
-          <h3 id="embed-modal-title">Session</h3>
+    <div class="y2k-window embed-window">
+      <div class="win-titlebar">
+        <div class="win-title-left">
+          <span class="win-led active"></span>
+          <span id="embed-modal-provider">EXTERNAL_STREAM.EXE</span>
         </div>
-        <button type="button" class="icon-close-btn" id="close-embed-modal" aria-label="Close">×</button>
+        <button type="button" class="win-close-btn" id="close-embed-modal" aria-label="Close">×</button>
       </div>
-      <div class="embed-frame-container" id="embed-frame-container"></div>
+      <div class="embed-modal-body">
+        <h3 id="embed-modal-title">Session</h3>
+        <div class="embed-frame-container" id="embed-frame-container"></div>
+      </div>
     </div>
   </div>
 
-  <!-- Studio Admin Slide-Over Drawer -->
+  <!-- Studio Admin Slide-Over Console (Retro Cyber-OS Window) -->
   <div class="drawer-backdrop hidden" id="admin-drawer" role="dialog" aria-modal="true" aria-labelledby="admin-drawer-title">
-    <div class="drawer-panel">
-      <div class="drawer-header">
-        <div>
-          <span class="eyebrow">POL4NSKI // STUDIO CONSOLE</span>
-          <h3 id="admin-drawer-title">Session Manager</h3>
+    <div class="y2k-window drawer-window">
+      <div class="win-titlebar">
+        <div class="win-title-left">
+          <span class="win-led active"></span>
+          <span id="admin-drawer-title">POL4NSKI_STUDIO_UPLOADER.EXE</span>
         </div>
-        <button type="button" class="icon-close-btn" id="close-admin-btn" aria-label="Close Studio Admin">×</button>
+        <button type="button" class="win-close-btn" id="close-admin-btn" aria-label="Close Admin">×</button>
       </div>
 
-      <!-- Locked Login View -->
+      <!-- Locked View -->
       <div class="drawer-body" id="admin-login-view">
-        <p class="admin-hint">
-          Enter your studio passcode to upload direct audio sessions (MP3, WAV, M4A, OGG) to Netlify Blobs or publish SoundCloud, Mixcloud &amp; YouTube mixes.
-        </p>
+        <div class="admin-banner">
+          <strong>RESTRICTED BOOTH ACCESS</strong>
+          <p>Enter your studio passcode to upload direct audio mixes (MP3, WAV, M4A, OGG, FLAC) to Netlify Blobs or publish SoundCloud / Mixcloud / YouTube links.</p>
+        </div>
+
         <form id="admin-login-form" class="admin-form">
           <div class="field">
-            <label for="admin-password-input">Studio Passcode</label>
+            <label for="admin-password-input">STUDIO PASSCODE</label>
             <input
               id="admin-password-input"
               type="password"
@@ -425,31 +477,30 @@
               placeholder="Enter ADMIN_PASSWORD"
             />
           </div>
-          <button type="submit" class="btn btn-primary btn-full" id="admin-login-submit">
-            Unlock Studio Console
+          <button type="submit" class="rave-btn rave-btn-pink btn-full" id="admin-login-submit">
+            UNLOCK UPLOAD TERMINAL →
           </button>
           <p class="form-error hidden" id="admin-login-error" role="alert"></p>
         </form>
       </div>
 
-      <!-- Unlocked Upload View -->
+      <!-- Unlocked Uploader View -->
       <div class="drawer-body hidden" id="admin-console-view">
-        <div class="admin-session-bar">
-          <span class="mono-pill"><span class="pulse-dot"></span> STUDIO UNLOCKED</span>
-          <button type="button" class="btn-link" id="admin-logout-btn">Lock Console</button>
+        <div class="admin-status-row">
+          <span class="stamp stamp-pink">★ BOOTH UNLOCKED</span>
+          <button type="button" class="logout-btn" id="admin-logout-btn">LOCK [×]</button>
         </div>
 
         <div class="mode-tabs" role="tablist">
           <button type="button" class="mode-tab active" data-mode="upload" id="tab-mode-upload">
-            Direct Audio Upload
+            DIRECT AUDIO (BLOBS)
           </button>
           <button type="button" class="mode-tab" data-mode="embed" id="tab-mode-embed">
-            External Link / Embed
+            EXTERNAL LINK / EMBED
           </button>
         </div>
 
         <form id="session-upload-form" class="admin-form">
-          <!-- Direct Audio File Picker -->
           <div id="upload-file-group">
             <label class="dropzone" id="audio-dropzone" for="session-audio-file">
               <input
@@ -458,82 +509,80 @@
                 accept="audio/mpeg,audio/wav,audio/x-wav,audio/mp4,audio/ogg,audio/flac,.mp3,.wav,.m4a,.ogg,.flac"
                 class="sr-only"
               />
-              <div class="dropzone-icon" aria-hidden="true">▲</div>
-              <div class="dropzone-title" id="audio-file-label">Drop DJ set audio here or click to browse</div>
-              <div class="dropzone-sub" id="audio-file-meta">MP3, WAV, M4A, OGG, FLAC · Supports full 2h+ sets via chunked Blobs streaming</div>
+              <div class="dropzone-badge">▲ DROP AUDIO FILE</div>
+              <div class="dropzone-title" id="audio-file-label">Click or drop your DJ session here</div>
+              <div class="dropzone-sub" id="audio-file-meta">MP3 · WAV · M4A · OGG · FLAC — Chunked Blobs streaming for full 2h+ sets</div>
             </label>
           </div>
 
-          <!-- External URL Input -->
           <div id="embed-url-group" class="field hidden">
-            <label for="session-embed-url">Mix URL (SoundCloud, Mixcloud, or YouTube)</label>
+            <label for="session-embed-url">MIX URL (SOUNDCLOUD / MIXCLOUD / YOUTUBE)</label>
             <input
               id="session-embed-url"
               type="url"
-              placeholder="https://soundcloud.com/pol4nski/warehouse-session-01"
+              placeholder="https://soundcloud.com/pol4nski/rave-tape-01"
             />
           </div>
 
           <div class="field">
-            <label for="session-title">Session Title *</label>
-            <input id="session-title" type="text" required maxlength="120" placeholder="e.g. Warehouse Transmission 001" />
+            <label for="session-title">SESSION TITLE *</label>
+            <input id="session-title" type="text" required maxlength="120" placeholder="e.g. RAVE TAPE 001 // WAREHOUSE BCN" />
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="session-genre">Genre / Vibe</label>
-              <input id="session-genre" type="text" list="genre-presets" value="Hypnotic Techno" maxlength="60" />
+              <label for="session-genre">GENRE / STYLE</label>
+              <input id="session-genre" type="text" list="genre-presets" value="Hard / Rave Techno" maxlength="60" />
               <datalist id="genre-presets">
+                <option value="Hard / Rave Techno"></option>
+                <option value="Acid / 90s Rave"></option>
                 <option value="Hypnotic Techno"></option>
-                <option value="Raw / Industrial Techno"></option>
-                <option value="Deep Techno"></option>
-                <option value="Acid / Electro"></option>
-                <option value="Dark Melodic"></option>
-                <option value="Live Modular"></option>
+                <option value="Electro / Breaks"></option>
+                <option value="Trance / Euro-Rave"></option>
+                <option value="Live Hardware Set"></option>
               </datalist>
             </div>
             <div class="field">
-              <label for="session-bpm">Avg BPM</label>
-              <input id="session-bpm" type="number" min="60" max="220" placeholder="136" />
+              <label for="session-bpm">AVG BPM</label>
+              <input id="session-bpm" type="number" min="60" max="220" placeholder="138" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="session-venue">Venue / Series</label>
-              <input id="session-venue" type="text" maxlength="100" placeholder="e.g. Barcelona Studio / Club Set" />
+              <label for="session-venue">CLUB / SERIES</label>
+              <input id="session-venue" type="text" maxlength="100" placeholder="e.g. Barcelona Warehouse / Studio" />
             </div>
             <div class="field">
-              <label for="session-date">Recorded Date</label>
+              <label for="session-date">RECORDED DATE</label>
               <input id="session-date" type="date" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="session-duration">Duration Label</label>
-              <input id="session-duration" type="text" maxlength="24" placeholder="Auto-detected or e.g. 01:14:20" />
+              <label for="session-duration">DURATION</label>
+              <input id="session-duration" type="text" maxlength="24" placeholder="Auto-detected or 01:15:00" />
             </div>
             <div class="field">
-              <label for="session-cover-file">Cover Artwork (optional)</label>
+              <label for="session-cover-file">COVER ART (OPTIONAL)</label>
               <input id="session-cover-file" type="file" accept="image/jpeg,image/png,image/webp" />
             </div>
           </div>
 
           <div class="field">
-            <label for="session-desc">Notes / Context</label>
-            <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Recorded live on 3x CDJ + analog delay..."></textarea>
+            <label for="session-desc">LINER NOTES</label>
+            <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Recorded live on 3x CDJ + analog overdrive..."></textarea>
           </div>
 
           <div class="field">
-            <label for="session-tracklist">Tracklist (optional, one track per line)</label>
-            <textarea id="session-tracklist" rows="3" placeholder="01. Artist - Track Name&#10;02. Pol4nski - ID (Unreleased)"></textarea>
+            <label for="session-tracklist">TRACKLIST (ONE PER LINE)</label>
+            <textarea id="session-tracklist" rows="3" placeholder="01. Artist - Track&#10;02. Pol4nski - ID (Unreleased)"></textarea>
           </div>
 
-          <!-- Upload Progress -->
           <div class="upload-progress hidden" id="upload-progress">
             <div class="upload-progress-top">
-              <span id="upload-progress-label">Uploading chunks...</span>
+              <span id="upload-progress-label">UPLOADING...</span>
               <span id="upload-progress-pct">0%</span>
             </div>
             <div class="upload-progress-bar">
@@ -543,15 +592,15 @@
 
           <p class="form-error hidden" id="upload-error" role="alert"></p>
 
-          <button type="submit" class="btn btn-primary btn-full" id="publish-session-btn">
-            Publish Session to Archive
+          <button type="submit" class="rave-btn rave-btn-pink btn-full" id="publish-session-btn">
+            PUBLISH TO VAULT ★
           </button>
         </form>
       </div>
     </div>
   </div>
 
-  <!-- Toast Notifications -->
+  <!-- Toast Container -->
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <script type="module" src="/app.js"></script>
