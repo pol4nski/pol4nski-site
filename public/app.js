@@ -1,53 +1,55 @@
 const CHUNK_SIZE = 2 * 1024 * 1024; // 2 MB chunks for Netlify Blobs
 
-// Full Trilingual Copy (Catalan · Spanish · English)
+// Full Trilingual Copy (Catalan · Spanish · English) — Grounded, Honest, Verified
 const I18N = {
   ca: {
-    pageTitle: "Pol4nski — DJ, Productor i Fundador de Breaking Beats",
-    heroRole: "DJ & PRODUCTOR · FUNDADOR DE",
+    pageTitle: "Pol4nski — Sound Selector · Breakbeat & Techno",
+    heroLine1: "SOUND SELECTOR · BREAKBEAT · TECHNO · ACID",
     navSessions: "SESSIONS",
-    navCulture: "CULTURA",
     navAbout: "SOBRE MI",
+    navStory: "HISTÒRIA",
     navContact: "CONTACTE",
     navStudio: "ESTUDI",
     btnUpload: "+ PUJAR",
     sessionsIntro:
-      "Sessions enregistrades, sets de sound system i transmissions d'estudi — allotjades directament a l'arxiu o enllaçades des de plataformes externes.",
+      "Sessions enregistrades i seleccions musicals — allotjades directament aquí o enllaçades des de plataformes externes.",
     filterAll: "TOT",
     filterDirect: "ÀUDIO DIRECTE",
     filterExternal: "EXTERN",
-    emptyLead: "Encara no hi ha cap sessió arxivada.",
+    emptyLead: "Encara no hi ha cap sessió publicada.",
     emptySub:
-      "Obre <strong>Estudi</strong> a sota per pujar sets sencers en MP3, WAV, M4A, OGG o FLAC directament via Netlify Blobs, o enllaçar sessions de SoundCloud, Mixcloud i YouTube.",
+      "Obre <strong>Estudi</strong> al peu de pàgina per pujar sessions en MP3, WAV, M4A, OGG o FLAC via Netlify Blobs, o enllaçar sets de SoundCloud, Mixcloud i YouTube.",
     emptyFilter: "Cap sessió coincideix amb aquest filtre.",
     btnOpenStudio: "OBRIR ESTUDI",
-    btnSignalShort: "SENYAL 140 BPM",
-    cultureIntro:
-      "De tot o res. Un recorregut per l'herència dels sound systems, les free parties i l'evolució de la música electrònica underground.",
-    eraNow: "ARA",
+    btnSignalShort: "PROVA 140 BPM",
     aboutP1:
-      '<strong>Pol4nski</strong> és DJ, productor electrònic i <strong>fundador de <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a></strong>, col·lectiu arrelat a la cultura underground de rave i sound system de Reus i Tarragona.',
+      "No soc ningú especial: faig les coses perquè les sento, i si no les sento, no les faig. Hi ha moltíssima gent a Reus, Tarragona i arreu que ha treballat i treballa molt més que jo per l'escena sense esperar res a canvi, i tot el meu respecte va per a ells.",
     aboutP2:
-      "Movent-se amb llibertat entre el <strong>Breakbeat, Jungle, Techno, Tribe, Acid i Drum &amp; Bass</strong>, cada sessió es construeix al voltant de la pressió de greus, ritmes trencats i l'energia de tot o res dels sound systems independents.",
-    sonicPalette: "PALETA SONORA",
-    btnDemoStart: "PROVAR POLS BREAK 140 BPM",
+      "El que sempre m'ha definit de debò és ser <strong>Sound Selector</strong>: llegir la pista i connectar amb la gent. Sempre he sigut més de punxar —sobretot en digital— i també he fet directes i performances amb <strong>iPad i configuracions a distància</strong> per controlar el live, a més d'una etapa produint alguns temes jugant amb una <strong>Korg Electribe</strong>.",
+    aboutP3:
+      "Segons l'època vital m'he deixat portar per uns estils o uns altres, però al fons sempre hi han predominat el <strong>Breakbeat</strong> i el <strong>Techno amb tocs d'Acid</strong> al voltant dels <strong>140 BPM</strong>, seguits d'estils com el Tribe, el Jungle o el Hardtek.",
+    coreSoundTitle: "SO PRINCIPAL I SETUP",
+    btnDemoStart: "PROVAR POLS 140 BPM",
     btnDemoStop: "ATURAR POLS 140 BPM",
-    contactCollective: "FUNDADOR · @BREAKINGBEATS_",
-    contactDirectBtn: "BOOKING / MISSATGE DIRECTE",
+    storyIntro:
+      "Una aventura compartida on tots hem après molt: des dels inicis a Reus fins al col·lectiu i el sound system.",
+    tabCrew: "COL·LECTIU",
+    contactCollective: "BREAKING BEATS · @BREAKINGBEATS_",
+    contactDirectBtn: "MISSATGE DIRECTE / BOOKING",
     lblName: "NOM",
     lblEmail: "CORREU",
     lblSubject: "ASSUMPTE",
     lblDatePlace: "DATA I LLOC",
     lblMessage: "MISSATGE",
-    optBooking: "Booking / Sound System",
-    optRadio: "Guest Mix / Ràdio",
-    optCollab: "Col·laboració / Remix",
+    optBooking: "Booking / Festa",
+    optRadio: "Sound System / Ràdio",
+    optCollab: "Col·laboració",
     optOther: "Altres",
-    btnSend: "ENVIAR MISSATGE",
+    btnSend: "ENVIAR",
     studioIntro:
       "Introdueix la contrasenya d'estudi per pujar sessions d'àudio (MP3, WAV, M4A, OGG, FLAC) a Netlify Blobs o afegir enllaços de SoundCloud, Mixcloud i YouTube.",
     lblPasscode: "CONTRASENYA",
-    btnUnlock: "DESBLOQUEJAR ESTUDI",
+    btnUnlock: "DESBLOQUEJAR",
     studioUnlocked: "ESTUDI DESBLOQUEJAT",
     btnLock: "BLOQUEJAR",
     tabDirect: "ÀUDIO DIRECTE",
@@ -56,8 +58,8 @@ const I18N = {
     dropSub: "MP3 · WAV · M4A · OGG · FLAC — STREAMING PER FRAGMENTS",
     lblEmbedUrl: "URL DE LA SESSIÓ (SOUNDCLOUD / MIXCLOUD / YOUTUBE)",
     lblTitle: "TÍTOL DE LA SESSIÓ *",
-    lblGenre: "GÈNERE",
-    lblVenue: "SALA / COL·LECTIU",
+    lblGenre: "ESTIL",
+    lblVenue: "LLOC / COL·LECTIU",
     lblDate: "DATA",
     lblDuration: "DURADA",
     lblCover: "PORTADA (OPCIONAL)",
@@ -72,97 +74,97 @@ const I18N = {
     sentErr: "No s'ha pogut enviar.",
     studioUnlockedToast: "Estudi desbloquejat",
     studioLockedToast: "Estudi bloquejat",
-    eras: {
-      "1970s": {
-        kicker: "ANYS 70 · KINGSTON I DÜSSELDORF",
-        title: "Sound Systems i les primeres màquines",
-        p1: "Dos pilars que encara defineixen la música electrònica underground: els sound systems jamaicans convertint els greus en un ritual comunitari al carrer, i els pioners alemanys reduint el so a repetició sintètica pura.",
-        p2: "Abans dels clubs moderns, les torres d'altaveus i els primers seqüenciadors ja van demostrar que la baixa freqüència i el ritme uneixen la pista sense jerarquies.",
-        artifacts: "Torres de Sound System · Dub Echo · Seqüenciadors Analògics · Tape Loops",
+    chapters: {
+      "2015": {
+        image: "/images/soterrani-2015.jpg",
+        imageClass: "is-contain",
+        caption: "Cartell original · 08.10.2015 · Soterrani Culture Club (Reus)",
+        kicker: "08 D'OCTUBRE DE 2015 · EL SOTERRANI, REUS",
+        title: "L'inici de Breaking Beats",
+        p1: "La idea del col·lectiu i del sound system va néixer a la sala El Soterrani (C/ Llovera 56 – Amargura 44, Reus) el 8 d'octubre de 2015, amb aquell primer cartell juntament amb Rapapunkas i Nexium que durant molt temps també va ser el nostre logotip.",
+        p2: "Al començament érem el Pardo i jo, fent-ho simplement per ganes de compartir música i crear un espai honest a Reus.",
+        artifacts: "08.10.2015 · Sala El Soterrani (Reus) · El Pardo & Pol4nski",
       },
-      "1985": {
-        kicker: "1985 · DETROIT I CHICAGO",
-        title: "Caixes de ritmes i ànima industrial",
-        p1: "A Detroit i Chicago, els pioners van transformar màquines Roland assequibles —TR-808, TR-909, TB-303— en un llenguatge futurista cru i visceral. El house va encendre el cos; el techno va obrir l'horitzó.",
-        p2: "Premsat en vinils de 12 polzades i punxat en soterranis foscos: música feta amb eines limitades i convicció absoluta.",
-        artifacts: "TR-808 · TR-909 · TB-303 · Vinils 12\"",
+      crew: {
+        image: "/images/breaking-beats-logo.jpg",
+        imageClass: "is-contain",
+        caption: "Logo oficial actual de Breaking Beats",
+        kicker: "EL COL·LECTIU · UNA AVENTURA COMPARTIDA",
+        title: "Les persones darrere de Breaking Beats",
+        p1: "Després dels inicis amb el Pardo, es va sumar l'Àlex (DJ Slice), que més endavant va engegar el seu propi projecte, La Kultural — sempre amb molt bona onda i respecte mutu.",
+        p2: "Finalment s'hi van unir l'Èric GBN (Signal Noise) i el Burlo (Burlo23), formant el col·lectiu actual juntament amb el Pardo i jo. En realitat, tots hem après moltíssim junts en aquesta aventura.",
+        artifacts: "El Pardo · Burlo23 · Signal Noise · Pol4nski · Respecte a La Kultural",
       },
-      "1988": {
-        kicker: "1988 · CAMPS I NAUS INDUSTRIALS",
-        title: "De tot o res — El naixement de la Rave",
-        p1: "L'acid house i la cultura rave van sortir dels clubs comercials per conquerir naus abandonades, camps oberts i ràdios pirates. Sense reservats ni VIPs: només foscor, so i llibertat col·lectiva.",
-        p2: "De tot o res: quedar-se fins a la sortida del sol en un espai autònom construït per qui hi és present.",
-        artifacts: "Acid House · Ràdio Pirata · Naus Industrials · Ritual Col·lectiu",
+      martin: {
+        image: "/images/martin-audio-stack.jpg",
+        imageClass: "is-contain",
+        caption: "Equip de so Martin Audio de Breaking Beats",
+        kicker: "EL SOUND SYSTEM · MARTIN AUDIO",
+        title: "Fer créixer el so propi",
+        p1: "Amb el temps vam fer un pas important com a col·lectiu: ampliar el projecte comprant un Sound System de Martin Audio que sona brutal.",
+        p2: "Tenir equip propi ens va permetre portar la nostra manera d'entendre el so a cada festa i seguir aprenent sobre acústica, muntatge i cultura de sound system.",
+        artifacts: "Martin Audio Sound System · Reus / Tarragona · Autogestió",
       },
-      "1992": {
-        kicker: "1992 · REGNE UNIT I EUROPA",
-        title: "Breakbeat, Jungle i cultura Free Party",
-        p1: "Els breaks samplejats accelerats a 140–170 BPM van xocar amb el sub-bass del reggae per fer néixer el Breakbeat Hardcore i el Jungle, mentre col·lectius nòmades com Spiral Tribe portaven sound systems lliures per tot Europa.",
-        p2: "El Tribe, l'Acid Techno i el Free Tekno van convertir espais oblidats i camins rurals en catedrals sonores temporals.",
-        artifacts: "Amen Break · Jungle · Spiral Tribe · Free Tekno · 23",
-      },
-      "1996": {
-        kicker: "1996—2010s · SOUND SYSTEMS INDEPENDENTS",
-        title: "Greus, formigó i col·lectius locals",
-        p1: "Des de Bristol i Londres fins a Berlín, Andalusia i Catalunya, els col·lectius independents van mantenir viva la flama — construint caixes de greus a mà i barrejant Breakbeat, DnB, Techno, Acid i Dub.",
-        p2: "A Reus i Tarragona, la cultura de sound system independent va forjar una escena underground autèntica moguda només per la passió.",
-        artifacts: "Scoops fets a mà · Breakbeat · Jungle · Techno · Tribe",
-      },
-      "NOW": {
-        kicker: "ARA · POL4NSKI — FUNDADOR DE BREAKING BEATS",
-        title: "World Is Better at 140 BPM",
-        p1: "Com a fundador de Breaking Beats (@breakingbeats_), Pol4nski manté viva tota aquesta herència a Reus i Tarragona, connectant Breakbeat, Jungle, Techno, Tribe i pressió de sound system.",
-        p2: "Cada sessió arxivada en aquesta web és una transmissió sense talls: pensada per sonar fort i fora dels algoritmes.",
-        artifacts: "Pol4nski · Fundador de @breakingbeats_ · Reus Sound System Culture · 140 BPM",
+      selector: {
+        image: "/images/pol4nski-dj-bw.jpg",
+        imageClass: "is-bw",
+        caption: "En directe · Digital, mesclador i control remot amb iPad",
+        kicker: "POL4NSKI · CABINA I DIRECTE",
+        title: "Sound Selector, digital i experimentació",
+        p1: "Més enllà d'una etapa en què vaig produir alguns temes jugant amb una Korg Electribe, on realment em sento a casa és davant la pista seleccionant música i llegint el moment.",
+        p2: "Treballo principalment en digital i també he muntat directes i performances controlats a distància amb iPad, movent-me sobretot pel Breakbeat, el Techno i l'Acid al voltant dels 140 BPM.",
+        artifacts: "Sound Selector · Digital DJ · iPad Live Control · Korg Electribe · 140 BPM",
       },
     },
   },
   es: {
-    pageTitle: "Pol4nski — DJ, Productor y Fundador de Breaking Beats",
-    heroRole: "DJ & PRODUCTOR · FUNDADOR DE",
+    pageTitle: "Pol4nski — Sound Selector · Breakbeat & Techno",
+    heroLine1: "SOUND SELECTOR · BREAKBEAT · TECHNO · ACID",
     navSessions: "SESIONES",
-    navCulture: "CULTURA",
     navAbout: "SOBRE MÍ",
+    navStory: "HISTORIA",
     navContact: "CONTACTO",
     navStudio: "ESTUDIO",
     btnUpload: "+ SUBIR",
     sessionsIntro:
-      "Sesiones grabadas, sets de sound system y transmisiones de estudio — alojadas directamente en el archivo o enlazadas desde plataformas externas.",
+      "Sesiones grabadas y selecciones musicales — alojadas directamente aquí o enlazadas desde plataformas externas.",
     filterAll: "TODO",
     filterDirect: "AUDIO DIRECTO",
     filterExternal: "EXTERNO",
-    emptyLead: "Todavía no hay sesiones archivadas.",
+    emptyLead: "Todavía no hay ninguna sesión publicada.",
     emptySub:
-      "Abre <strong>Estudio</strong> abajo para subir sets completos en MP3, WAV, M4A, OGG o FLAC directamente mediante Netlify Blobs, o enlazar mezclas de SoundCloud, Mixcloud y YouTube.",
+      "Abre <strong>Estudio</strong> al pie de página para subir sesiones en MP3, WAV, M4A, OGG o FLAC mediante Netlify Blobs, o enlazar sets de SoundCloud, Mixcloud y YouTube.",
     emptyFilter: "Ninguna sesión coincide con este filtro.",
     btnOpenStudio: "ABRIR ESTUDIO",
-    btnSignalShort: "SEÑAL 140 BPM",
-    cultureIntro:
-      "A todo o nada. Un viaje por la herencia de los sound systems, las free parties y la evolución de la música electrónica underground.",
-    eraNow: "AHORA",
+    btnSignalShort: "PRUEBA 140 BPM",
     aboutP1:
-      '<strong>Pol4nski</strong> es DJ, productor electrónico y <strong>fundador de <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a></strong>, colectivo arraigado en la cultura underground de rave y sound system de Reus y Tarragona.',
+      "No soy nadie especial: hago las cosas porque las siento, y si no las siento, no las hago. Hay muchísima gente en Reus, Tarragona y otros lugares que hace mucho más que yo por la escena sin esperar nada a cambio, y todo mi respeto es para ellos.",
     aboutP2:
-      "Moviéndose con libertad entre el <strong>Breakbeat, Jungle, Techno, Tribe, Acid y Drum &amp; Bass</strong>, cada sesión se construye alrededor de la presión de graves, ritmos rotos y la energía a todo o nada de los sound systems independientes.",
-    sonicPalette: "PALETA SONORA",
-    btnDemoStart: "PROBAR PULSO BREAK 140 BPM",
+      "Lo que siempre me ha definido de verdad es ser <strong>Sound Selector</strong>: leer la pista y conectar con la gente. Siempre he sido más de pinchar —sobre todo en digital— y también he hecho directos y performances con <strong>iPad y configuraciones a distancia</strong> para controlar el live, además de una etapa produciendo algunos temas jugando con una <strong>Korg Electribe</strong>.",
+    aboutP3:
+      "Aunque según la época que he ido viviendo me he dejado guiar por distintos estilos, en el fondo siempre han predominado el <strong>Breakbeat</strong> y el <strong>Techno con toques de Acid</strong> alrededor de los <strong>140 BPM</strong>, seguidos de estilos como el Tribe, el Jungle o el Hardtek.",
+    coreSoundTitle: "SONIDO PRINCIPAL Y SETUP",
+    btnDemoStart: "PROBAR PULSO 140 BPM",
     btnDemoStop: "DETENER PULSO 140 BPM",
-    contactCollective: "FUNDADOR · @BREAKINGBEATS_",
-    contactDirectBtn: "BOOKING / MENSAJE DIRECTO",
+    storyIntro:
+      "Una aventura compartida en la que todos hemos aprendido mucho: desde los inicios en Reus hasta el colectivo y el sound system.",
+    tabCrew: "COLECTIVO",
+    contactCollective: "BREAKING BEATS · @BREAKINGBEATS_",
+    contactDirectBtn: "MENSAJE DIRECTO / BOOKING",
     lblName: "NOMBRE",
     lblEmail: "CORREO",
     lblSubject: "ASUNTO",
     lblDatePlace: "FECHA Y LUGAR",
     lblMessage: "MENSAJE",
-    optBooking: "Booking / Sound System",
-    optRadio: "Guest Mix / Radio",
-    optCollab: "Colaboración / Remix",
+    optBooking: "Booking / Fiesta",
+    optRadio: "Sound System / Radio",
+    optCollab: "Colaboración",
     optOther: "Otros",
-    btnSend: "ENVIAR MENSAJE",
+    btnSend: "ENVIAR",
     studioIntro:
       "Introduce tu contraseña de estudio para subir sesiones de audio (MP3, WAV, M4A, OGG, FLAC) a Netlify Blobs o añadir enlaces de SoundCloud, Mixcloud y YouTube.",
     lblPasscode: "CONTRASEÑA",
-    btnUnlock: "DESBLOQUEAR ESTUDIO",
+    btnUnlock: "DESBLOQUEAR",
     studioUnlocked: "ESTUDIO DESBLOQUEADO",
     btnLock: "BLOQUEAR",
     tabDirect: "AUDIO DIRECTO",
@@ -171,8 +173,8 @@ const I18N = {
     dropSub: "MP3 · WAV · M4A · OGG · FLAC — STREAMING POR FRAGMENTOS",
     lblEmbedUrl: "URL DE LA SESIÓN (SOUNDCLOUD / MIXCLOUD / YOUTUBE)",
     lblTitle: "TÍTULO DE LA SESIÓN *",
-    lblGenre: "GÉNERO",
-    lblVenue: "SALA / COLECTIVO",
+    lblGenre: "ESTILO",
+    lblVenue: "LUGAR / COLECTIVO",
     lblDate: "FECHA",
     lblDuration: "DURACIÓN",
     lblCover: "PORTADA (OPCIONAL)",
@@ -187,108 +189,108 @@ const I18N = {
     sentErr: "No se pudo enviar.",
     studioUnlockedToast: "Estudio desbloqueado",
     studioLockedToast: "Estudio bloqueado",
-    eras: {
-      "1970s": {
-        kicker: "AÑOS 70 · KINGSTON Y DÜSSELDORF",
-        title: "Sound Systems y las primeras máquinas",
-        p1: "Dos pilares que aún definen la música electrónica underground: los sound systems jamaicanos convirtiendo el grave en un ritual comunitario en la calle, y los pioneros alemanes reduciendo el sonido a repetición sintética pura.",
-        p2: "Antes de los clubes modernos, las torres de altavoces y los primeros secuenciadores demostraron que la baja frecuencia y el ritmo unen a la pista sin jerarquías.",
-        artifacts: "Torres de Sound System · Dub Echo · Secuenciadores Analógicos · Tape Loops",
+    chapters: {
+      "2015": {
+        image: "/images/soterrani-2015.jpg",
+        imageClass: "is-contain",
+        caption: "Cartel original · 08.10.2015 · Soterrani Culture Club (Reus)",
+        kicker: "8 DE OCTUBRE DE 2015 · EL SOTERRANI, REUS",
+        title: "El inicio de Breaking Beats",
+        p1: "La idea del colectivo y del sound system nació en la sala El Soterrani (C/ Llovera 56 – Amargura 44, Reus) el 8 de octubre de 2015, con aquel primer cartel junto a Rapapunkas y Nexium que durante mucho tiempo fue también nuestro logo oficial.",
+        p2: "Al principio éramos el Pardo y yo, haciéndolo simplemente por ganas de compartir música y crear un espacio honesto en Reus.",
+        artifacts: "08.10.2015 · Sala El Soterrani (Reus) · El Pardo & Pol4nski",
       },
-      "1985": {
-        kicker: "1985 · DETROIT Y CHICAGO",
-        title: "Cajas de ritmos y alma industrial",
-        p1: "En Detroit y Chicago, los pioneros transformaron hardware Roland asequible —TR-808, TR-909, TB-303— en un lenguaje futurista crudo y visceral. El house encendió el cuerpo; el techno abrió el horizonte.",
-        p2: "Prensado en vinilos de 12 pulgadas y pinchado en sótanos oscuros: música hecha con herramientas limitadas y convicción total.",
-        artifacts: "TR-808 · TR-909 · TB-303 · Vinilos 12\"",
+      crew: {
+        image: "/images/breaking-beats-logo.jpg",
+        imageClass: "is-contain",
+        caption: "Logo oficial actual de Breaking Beats",
+        kicker: "EL COLECTIVO · UNA AVENTURA COMPARTIDA",
+        title: "Las personas detrás de Breaking Beats",
+        p1: "Tras los inicios con el Pardo, se sumó Àlex (DJ Slice), que más adelante pasó a crear su propio proyecto, La Kultural — siempre con muy buena onda y respeto mutuo.",
+        p2: "Finalmente se unieron Èric GBN (Signal Noise) y Burlo (Burlo23), formando el colectivo actual junto al Pardo y a mí. En realidad, todos hemos aprendido muchísimo juntos en esta aventura.",
+        artifacts: "El Pardo · Burlo23 · Signal Noise · Pol4nski · Respeto a La Kultural",
       },
-      "1988": {
-        kicker: "1988 · CAMPOS Y NAVES INDUSTRIALES",
-        title: "A todo o nada — El nacimiento de la Rave",
-        p1: "El acid house y la cultura rave escaparon de los clubes comerciales para tomar naves abandonadas, campos abiertos y radios piratas. Sin reservados ni VIPs: solo oscuridad, sonido y libertad colectiva.",
-        p2: "A todo o nada: quedarse hasta el amanecer en un espacio autónomo levantado por quienes están ahí.",
-        artifacts: "Acid House · Radio Pirata · Naves Industriales · Ritual Colectivo",
+      martin: {
+        image: "/images/martin-audio-stack.jpg",
+        imageClass: "is-contain",
+        caption: "Equipo de sonido Martin Audio de Breaking Beats",
+        kicker: "EL SOUND SYSTEM · MARTIN AUDIO",
+        title: "Hacer crecer el sonido propio",
+        p1: "Con el tiempo dimos un paso importante como colectivo: ampliar el proyecto comprando un Sound System de Martin Audio que suena increíble.",
+        p2: "Contar con equipo propio nos permitió llevar nuestra forma de sentir el sonido a cada fiesta y seguir aprendiendo sobre acústica, montaje y cultura de sound system.",
+        artifacts: "Martin Audio Sound System · Reus / Tarragona · Autogestión",
       },
-      "1992": {
-        kicker: "1992 · REINO UNIDO Y EUROPA",
-        title: "Breakbeat, Jungle y cultura Free Party",
-        p1: "Los breaks sampleados acelerados a 140–170 BPM chocaron con el sub-bass del reggae para alumbrar el Breakbeat Hardcore y el Jungle, mientras colectivos nómadas como Spiral Tribe llevaban sound systems libres por toda Europa.",
-        p2: "El Tribe, el Acid Techno y el Free Tekno convirtieron espacios olvidados y caminos rurales en catedrales sonoras temporales.",
-        artifacts: "Amen Break · Jungle · Spiral Tribe · Free Tekno · 23",
-      },
-      "1996": {
-        kicker: "1996—2010s · SOUND SYSTEMS INDEPENDIENTES",
-        title: "Graves, hormigón y colectivos locales",
-        p1: "Desde Bristol y Londres hasta Berlín, Andalucía y Cataluña, los colectivos independientes mantuvieron viva la llama — construyendo cajas de graves a mano y mezclando Breakbeat, DnB, Techno, Acid y Dub.",
-        p2: "En Reus y Tarragona, la cultura de sound system independiente forjó una escena underground auténtica impulsada únicamente por la pasión.",
-        artifacts: "Scoops artesanales · Breakbeat · Jungle · Techno · Tribe",
-      },
-      "NOW": {
-        kicker: "AHORA · POL4NSKI — FUNDADOR DE BREAKING BEATS",
-        title: "World Is Better at 140 BPM",
-        p1: "Como fundador de Breaking Beats (@breakingbeats_), Pol4nski mantiene viva toda esta herencia en Reus y Tarragona, conectando Breakbeat, Jungle, Techno, Tribe y presión de sound system.",
-        p2: "Cada sesión archivada en esta web es una transmisión sin cortes: pensada para sonar fuerte y fuera de los algoritmos.",
-        artifacts: "Pol4nski · Fundador de @breakingbeats_ · Reus Sound System Culture · 140 BPM",
+      selector: {
+        image: "/images/pol4nski-dj-bw.jpg",
+        imageClass: "is-bw",
+        caption: "En directo · Digital, mesa y control remoto con iPad",
+        kicker: "POL4NSKI · CABINA Y DIRECTO",
+        title: "Sound Selector, digital y experimentación",
+        p1: "Más allá de una etapa en la que produje algunos temas jugando con una Korg Electribe, donde realmente me siento en casa es frente a la pista seleccionando música y leyendo el momento.",
+        p2: "Pincho principalmente en digital y también he realizado directos y performances controlados a distancia con iPad, moviéndome sobre todo entre el Breakbeat, el Techno y el Acid en torno a los 140 BPM.",
+        artifacts: "Sound Selector · Digital DJ · iPad Live Control · Korg Electribe · 140 BPM",
       },
     },
   },
   en: {
-    pageTitle: "Pol4nski — DJ, Producer & Founder of Breaking Beats",
-    heroRole: "DJ & PRODUCER · FOUNDER OF",
+    pageTitle: "Pol4nski — Sound Selector · Breakbeat & Techno",
+    heroLine1: "SOUND SELECTOR · BREAKBEAT · TECHNO · ACID",
     navSessions: "SESSIONS",
-    navCulture: "CULTURE",
     navAbout: "ABOUT",
+    navStory: "STORY",
     navContact: "CONTACT",
     navStudio: "STUDIO",
     btnUpload: "+ UPLOAD",
     sessionsIntro:
-      "Recorded sets, sound system sessions, and studio transmissions — hosted directly on the archive or linked from external platforms.",
+      "Recorded sessions and selections — hosted directly on this archive or linked from external platforms.",
     filterAll: "ALL",
     filterDirect: "DIRECT AUDIO",
     filterExternal: "EXTERNAL",
-    emptyLead: "No sessions archived yet.",
+    emptyLead: "No sessions published yet.",
     emptySub:
-      "Open <strong>Studio</strong> below to upload full-length MP3, WAV, M4A, OGG, or FLAC sets directly via Netlify Blobs, or link SoundCloud, Mixcloud &amp; YouTube mixes.",
+      "Open <strong>Studio</strong> in the footer to upload MP3, WAV, M4A, OGG, or FLAC sets via Netlify Blobs, or link SoundCloud, Mixcloud, and YouTube mixes.",
     emptyFilter: "No sessions match this filter.",
     btnOpenStudio: "OPEN STUDIO",
-    btnSignalShort: "140 BPM SIGNAL",
-    cultureIntro:
-      "All or nothing. A lineage through sound system heritage, free parties, and the evolution of underground electronic music.",
-    eraNow: "NOW",
+    btnSignalShort: "140 BPM TEST",
     aboutP1:
-      '<strong>Pol4nski</strong> is a DJ, electronic producer, and <strong>founder of <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a></strong>, an underground rave and sound system collective rooted in Reus &amp; Tarragona.',
+      "I'm nobody special — I only do things when I genuinely feel them, otherwise I don't do them. There are many people in Reus, Tarragona, and elsewhere who do far more for the scene than I have without expecting anything in return, and they have all my respect.",
     aboutP2:
-      "Moving freely across <strong>Breakbeat, Jungle, Techno, Tribe, Acid, and Drum &amp; Bass</strong>, every set is built around raw sub-bass pressure, broken rhythms, and the all-or-nothing energy of independent sound systems.",
-    sonicPalette: "SONIC PALETTE",
-    btnDemoStart: "TEST 140 BPM BREAK PULSE",
+      "What has always defined me most is being a <strong>Sound Selector</strong>: reading the room and connecting with the floor. I've always been more focused on DJing — mainly digital — alongside live performances using an <strong>iPad and remote-control setups</strong> to drive the live rig, plus a creative phase producing tracks on a <strong>Korg Electribe</strong>.",
+    aboutP3:
+      "Different chapters of life have brought different influences, yet at the core it has always been <strong>Breakbeat</strong> and <strong>Techno with Acid touches</strong> around <strong>140 BPM</strong>, followed closely by Tribe, Jungle, and Hardtek.",
+    coreSoundTitle: "CORE SOUND & SETUP",
+    btnDemoStart: "TEST 140 BPM PULSE",
     btnDemoStop: "STOP 140 BPM PULSE",
-    contactCollective: "FOUNDER · @BREAKINGBEATS_",
-    contactDirectBtn: "BOOKING / DIRECT MESSAGE",
+    storyIntro:
+      "A shared journey where everyone learned along the way — from the first night in Reus to the crew and sound system.",
+    tabCrew: "COLLECTIVE",
+    contactCollective: "BREAKING BEATS · @BREAKINGBEATS_",
+    contactDirectBtn: "DIRECT MESSAGE / BOOKING",
     lblName: "NAME",
     lblEmail: "EMAIL",
     lblSubject: "SUBJECT",
     lblDatePlace: "DATE & LOCATION",
     lblMessage: "MESSAGE",
-    optBooking: "Booking / Sound System",
-    optRadio: "Guest Mix / Radio",
-    optCollab: "Collaboration / Remix",
+    optBooking: "Booking / Party",
+    optRadio: "Sound System / Radio",
+    optCollab: "Collaboration",
     optOther: "Other",
-    btnSend: "SEND MESSAGE",
+    btnSend: "SEND",
     studioIntro:
-      "Enter your studio passcode to upload audio sessions (MP3, WAV, M4A, OGG, FLAC) to Netlify Blobs or add external SoundCloud, Mixcloud, and YouTube links.",
+      "Enter your studio passcode to upload audio sessions (MP3, WAV, M4A, OGG, FLAC) to Netlify Blobs or add SoundCloud, Mixcloud, and YouTube links.",
     lblPasscode: "PASSCODE",
-    btnUnlock: "UNLOCK STUDIO",
+    btnUnlock: "UNLOCK",
     studioUnlocked: "STUDIO UNLOCKED",
     btnLock: "LOCK",
     tabDirect: "DIRECT AUDIO",
     tabExternal: "EXTERNAL LINK",
     dropTitle: "DROP OR SELECT AUDIO FILE",
     dropSub: "MP3 · WAV · M4A · OGG · FLAC — CHUNKED BLOBS STREAMING",
-    lblEmbedUrl: "MIX URL (SOUNDCLOUD / MIXCLOUD / YOUTUBE)",
+    lblEmbedUrl: "SESSION URL (SOUNDCLOUD / MIXCLOUD / YOUTUBE)",
     lblTitle: "SESSION TITLE *",
-    lblGenre: "GENRE",
+    lblGenre: "STYLE",
     lblVenue: "VENUE / CREW",
-    lblDate: "RECORDED DATE",
+    lblDate: "DATE",
     lblDuration: "DURATION",
     lblCover: "COVER (OPTIONAL)",
     lblNotes: "NOTES",
@@ -302,48 +304,46 @@ const I18N = {
     sentErr: "Could not send message.",
     studioUnlockedToast: "Studio unlocked",
     studioLockedToast: "Studio locked",
-    eras: {
-      "1970s": {
-        kicker: "1970s · KINGSTON & DÜSSELDORF",
-        title: "Sound Systems & The First Machines",
-        p1: "Two foundations that still define underground dance music: Jamaican sound systems turning bass into a physical communal ritual in the street, and German pioneers stripping music down to pure synthetic repetition.",
-        p2: "Before modern clubs existed, towering speaker stacks and early sequencers proved that low frequency and rhythm unite a crowd without hierarchy.",
-        artifacts: "Sound System Stacks · Dub Echo · Analog Sequencers · Tape Loops",
+    chapters: {
+      "2015": {
+        image: "/images/soterrani-2015.jpg",
+        imageClass: "is-contain",
+        caption: "Original flyer · 08.10.2015 · Soterrani Culture Club (Reus)",
+        kicker: "OCTOBER 8, 2015 · EL SOTERRANI, REUS",
+        title: "Where Breaking Beats Started",
+        p1: "The idea for the collective and sound system began at Sala El Soterrani (C/ Llovera 56 – Amargura 44, Reus) on October 8, 2015, with that first flyer alongside Rapapunkas and Nexium — artwork that also served as our official logo for a long time.",
+        p2: "In the beginning it was just El Pardo and me, doing it out of pure love for sharing music and building an honest space in Reus.",
+        artifacts: "08.10.2015 · Sala El Soterrani (Reus) · El Pardo & Pol4nski",
       },
-      "1985": {
-        kicker: "1985 · DETROIT & CHICAGO",
-        title: "Drum Machines & Industrial Soul",
-        p1: "In Detroit and Chicago, artists transformed affordable Roland hardware — TR-808, TR-909, TB-303 — into a raw futurist language. House moved the floor; techno opened the horizon.",
-        p2: "Pressed onto 12-inch vinyl and played in dark basements, this was music made with limited tools and total conviction.",
-        artifacts: "TR-808 · TR-909 · TB-303 · 12-Inch Pressings",
+      crew: {
+        image: "/images/breaking-beats-logo.jpg",
+        imageClass: "is-contain",
+        caption: "Current official Breaking Beats logo",
+        kicker: "THE COLLECTIVE · A SHARED ADVENTURE",
+        title: "The People Behind Breaking Beats",
+        p1: "After the early days with El Pardo, Àlex (DJ Slice) joined the crew before later going on to launch his own project, La Kultural — always with great energy and mutual respect.",
+        p2: "Then Èric GBN (Signal Noise) and Burlo (Burlo23) joined alongside El Pardo and me. Truthfully, we've all learned a huge amount together throughout this adventure.",
+        artifacts: "El Pardo · Burlo23 · Signal Noise · Pol4nski · Respect to La Kultural",
       },
-      "1988": {
-        kicker: "1988 · FIELDS & WAREHOUSES",
-        title: "All or Nothing — The Birth of Rave",
-        p1: "Acid house and rave culture broke out of commercial clubs into abandoned warehouses, fields, and pirate radio frequencies. No velvet ropes, no VIP areas — only darkness, sound, and collective freedom.",
-        p2: "All or nothing: staying until sunrise in an autonomous space built by the people who showed up.",
-        artifacts: "Acid House · Pirate Radio · Warehouse Parties · Collective Ritual",
+      martin: {
+        image: "/images/martin-audio-stack.jpg",
+        imageClass: "is-contain",
+        caption: "Breaking Beats Martin Audio sound system stack",
+        kicker: "THE SOUND SYSTEM · MARTIN AUDIO",
+        title: "Building Our Own Sound",
+        p1: "Along the way the collective took a huge step forward by acquiring a Martin Audio sound system stack that hits clean and sounds incredible.",
+        p2: "Having our own rig let us bring our sound directly to every session and keep learning about acoustics, setup, and sound system culture.",
+        artifacts: "Martin Audio Sound System · Reus / Tarragona · Independent",
       },
-      "1992": {
-        kicker: "1992 · UK & EUROPE",
-        title: "Breakbeat, Jungle & Free Party Culture",
-        p1: "Sampled funk breaks sped up to 140–170 BPM collided with heavy reggae sub-bass to birth Breakbeat Hardcore and Jungle — while nomadic crews like Spiral Tribe carried free sound systems across Europe.",
-        p2: "Tribe, Acid Techno, and Free Tekno turned forgotten spaces and rural roads into temporary sound cathedrals.",
-        artifacts: "Amen Break · Jungle · Spiral Tribe · Free Tekno · 23",
-      },
-      "1996": {
-        kicker: "1996—2010s · INDEPENDENT SOUND SYSTEMS",
-        title: "Bass, Concrete & Local Crews",
-        p1: "From Bristol and London to Berlin, Andalusia, and Catalonia, local collectives kept the flame alive — building wooden scoops by hand and blending Breakbeat, DnB, Techno, Acid, and Dub.",
-        p2: "In Reus and Tarragona, independent sound system culture forged a tight-knit underground community driven purely by passion.",
-        artifacts: "Hand-Built Scoops · Breakbeat · Jungle · Techno · Tribe",
-      },
-      "NOW": {
-        kicker: "PRESENT · POL4NSKI — FOUNDER OF BREAKING BEATS",
-        title: "World Is Better at 140 BPM",
-        p1: "As founder of Breaking Beats (@breakingbeats_), Pol4nski carries this entire lineage forward in Reus & Tarragona — bridging Breakbeat, Jungle, Techno, Tribe, and heavy bass pressure.",
-        p2: "Every session archived on this site is an unedited transmission: built for the sound system, kept outside algorithms.",
-        artifacts: "Pol4nski · Founder of @breakingbeats_ · Reus Sound System Culture · 140 BPM",
+      selector: {
+        image: "/images/pol4nski-dj-bw.jpg",
+        imageClass: "is-bw",
+        caption: "Live booth · Digital decks, mixer & iPad remote control",
+        kicker: "POL4NSKI · BOOTH & LIVE SETUP",
+        title: "Sound Selector, Digital & Experimentation",
+        p1: "Beyond a phase producing tracks on a Korg Electribe, where I truly belong is behind the decks — reading the floor and connecting with the people in front of the speakers.",
+        p2: "I mainly DJ digitally and have also built live performances using iPad remote setups, anchored in Breakbeat, Techno, and Acid around 140 BPM.",
+        artifacts: "Sound Selector · Digital DJ · iPad Live Control · Korg Electribe · 140 BPM",
       },
     },
   },
@@ -361,7 +361,7 @@ function detectInitialLang() {
 const state = {
   lang: detectInitialLang(),
   activePanel: null,
-  era: "1970s",
+  era: "2015",
   sessions: [],
   filter: "all",
   isAdmin: false,
@@ -493,28 +493,29 @@ function applyLanguage(lang) {
 }
 
 // ======================================================
-// 1. HASH-BASED PANEL NAVIGATION (Dimension Style)
+// 1. HASH-BASED PANEL NAVIGATION
 // ======================================================
-const VALID_PANELS = new Set(["sessions", "culture", "about", "contact", "studio"]);
+const VALID_PANELS = new Set(["sessions", "about", "story", "contact", "studio"]);
 
 function openPanel(name, updateHash = true) {
-  if (!VALID_PANELS.has(name)) {
+  const normalized = name === "culture" ? "story" : name;
+  if (!VALID_PANELS.has(normalized)) {
     closePanels(updateHash);
     return;
   }
 
-  state.activePanel = name;
+  state.activePanel = normalized;
   document.body.classList.add("is-panel-open");
 
   document.querySelectorAll(".panel").forEach((p) => {
-    p.classList.toggle("active", p.id === `panel-${name}`);
+    p.classList.toggle("active", p.id === `panel-${normalized}`);
   });
 
-  if (updateHash && window.location.hash !== `#${name}`) {
-    history.pushState(null, "", `#${name}`);
+  if (updateHash && window.location.hash !== `#${normalized}`) {
+    history.pushState(null, "", `#${normalized}`);
   }
 
-  if (name === "studio" && !state.isAdmin) {
+  if (normalized === "studio" && !state.isAdmin) {
     setTimeout(() => els.adminPasswordInput.focus(), 80);
   }
   window.scrollTo({ top: 0, behavior: "instant" });
@@ -531,7 +532,7 @@ function closePanels(updateHash = true) {
 
 function syncFromHash() {
   const hash = window.location.hash.replace(/^#/, "").toLowerCase();
-  if (VALID_PANELS.has(hash)) {
+  if (hash === "culture" || VALID_PANELS.has(hash)) {
     openPanel(hash, false);
   } else {
     closePanels(false);
@@ -571,13 +572,13 @@ function connectAudioElement() {
 function initVisuals() {
   const bg = els.bgDustCanvas;
   const bgCtx = bg.getContext("2d");
-  const particles = Array.from({ length: 36 }, () => ({
+  const particles = Array.from({ length: 34 }, () => ({
     x: Math.random(),
     y: Math.random(),
-    r: 0.6 + Math.random() * 1.3,
-    vx: (Math.random() - 0.5) * 0.00016,
-    vy: -0.00007 - Math.random() * 0.00014,
-    a: 0.08 + Math.random() * 0.22,
+    r: 0.6 + Math.random() * 1.2,
+    vx: (Math.random() - 0.5) * 0.00015,
+    vy: -0.00007 - Math.random() * 0.00013,
+    a: 0.07 + Math.random() * 0.2,
   }));
 
   const resizeBg = () => {
@@ -603,7 +604,7 @@ function initVisuals() {
 }
 
 // ======================================================
-// 3. 140 BPM BREAKBEAT / BASS SIGNAL TEST
+// 3. 140 BPM BREAKBEAT / ACID SIGNAL TEST
 // ======================================================
 function toggleDemoSynth() {
   if (state.isDemoRunning) {
@@ -623,7 +624,7 @@ function toggleDemoSynth() {
   const stepMs = (60 / bpm / 4) * 1000;
   const kickSteps = new Set([0, 6, 10]);
   const snareSteps = new Set([4, 12]);
-  const subNotes = { 0: 46.25, 6: 46.25, 10: 55.0, 14: 41.2 };
+  const acidNotes = [55, 0, 55, 65.41, 0, 55, 73.42, 0, 55, 0, 82.41, 55, 0, 65.41, 49, 0];
 
   const triggerStep = () => {
     const now = ctx.currentTime;
@@ -652,7 +653,7 @@ function toggleDemoSynth() {
       bp.type = "bandpass";
       bp.frequency.value = 1800;
       const g = ctx.createGain();
-      g.gain.setValueAtTime(0.28, now);
+      g.gain.setValueAtTime(0.26, now);
       g.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
       src.connect(bp).connect(g).connect(masterGain);
       src.start(now);
@@ -669,25 +670,28 @@ function toggleDemoSynth() {
       hp.type = "highpass";
       hp.frequency.value = 7600;
       const g = ctx.createGain();
-      g.gain.setValueAtTime(0.09, now);
+      g.gain.setValueAtTime(0.08, now);
       g.gain.exponentialRampToValueAtTime(0.001, now + 0.03);
       src.connect(hp).connect(g).connect(masterGain);
       src.start(now);
     }
 
-    if (subNotes[step]) {
+    const note = acidNotes[step % acidNotes.length];
+    if (note > 0) {
       const osc = ctx.createOscillator();
       const flt = ctx.createBiquadFilter();
       const g = ctx.createGain();
-      osc.type = "triangle";
-      osc.frequency.setValueAtTime(subNotes[step], now);
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(note, now);
       flt.type = "lowpass";
-      flt.frequency.value = 240;
-      g.gain.setValueAtTime(0.35, now);
-      g.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+      flt.frequency.setValueAtTime(step === 6 || step === 10 ? 1100 : 540, now);
+      flt.frequency.exponentialRampToValueAtTime(160, now + 0.14);
+      flt.Q.value = 6.5;
+      g.gain.setValueAtTime(0.2, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
       osc.connect(flt).connect(g).connect(masterGain);
       osc.start(now);
-      osc.stop(now + 0.3);
+      osc.stop(now + 0.16);
     }
 
     step = (step + 1) % 16;
@@ -698,7 +702,7 @@ function toggleDemoSynth() {
   els.demoSynthLabel.textContent = t("btnDemoStop");
   els.audioDeck.classList.remove("hidden");
   els.deckLiveDot.classList.add("active");
-  els.deckTitle.textContent = "140 BPM Break Signal";
+  els.deckTitle.textContent = "140 BPM Break / Acid Signal";
   els.deckSub.textContent = "POL4NSKI · LIVE SYNTH";
   els.deckPlayText.textContent = t("pause");
   els.deckCurrentTime.textContent = "LIVE";
@@ -724,11 +728,11 @@ function stopDemoSynth() {
 }
 
 // ======================================================
-// 4. CULTURE LINEAGE & SESSIONS API
+// 4. STORY CHAPTERS & SESSIONS API
 // ======================================================
 function renderLineage() {
-  const eras = I18N[state.lang].eras;
-  const era = eras[state.era] || eras["1970s"];
+  const chapters = I18N[state.lang].chapters;
+  const ch = chapters[state.era] || chapters["2015"];
   els.lineageTabs.querySelectorAll(".era-btn").forEach((btn) => {
     const active = btn.dataset.era === state.era;
     btn.classList.toggle("active", active);
@@ -736,11 +740,15 @@ function renderLineage() {
   });
 
   els.lineageStage.innerHTML = `
-    <div class="era-kicker">${escapeHtml(era.kicker)}</div>
-    <h3>${escapeHtml(era.title)}</h3>
-    <p>${escapeHtml(era.p1)}</p>
-    <p>${escapeHtml(era.p2)}</p>
-    <div class="era-artifacts">${escapeHtml(era.artifacts)}</div>
+    <figure class="story-figure ${escapeHtml(ch.imageClass || "")}">
+      <img src="${escapeHtml(ch.image)}" alt="${escapeHtml(ch.caption)}" loading="lazy" />
+      <figcaption>${escapeHtml(ch.caption)}</figcaption>
+    </figure>
+    <div class="era-kicker">${escapeHtml(ch.kicker)}</div>
+    <h3>${escapeHtml(ch.title)}</h3>
+    <p>${escapeHtml(ch.p1)}</p>
+    <p>${escapeHtml(ch.p2)}</p>
+    <div class="era-artifacts">${escapeHtml(ch.artifacts)}</div>
   `;
 }
 
@@ -1126,7 +1134,7 @@ async function handlePublishSession(e) {
     const payload = {
       id: sessionId,
       title,
-      genre: els.genreInput.value.trim() || "Breakbeat / Jungle",
+      genre: els.genreInput.value.trim() || "Breakbeat / Techno",
       bpm: els.bpmInput.value ? Number(els.bpmInput.value) : null,
       venue: els.venueInput.value.trim(),
       recordedAt: els.dateInput.value || new Date().toISOString().slice(0, 10),

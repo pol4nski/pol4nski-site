@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pol4nski — DJ &amp; Producer</title>
-  <meta name="description" content="Pol4nski — DJ &amp; Producer. Breaking Beats crew · Reus Sound System Culture · World is better at 140 BPM." />
-  <meta name="theme-color" content="#171411" />
+  <title>Pol4nski — Sound Selector · Breakbeat &amp; Techno</title>
+  <meta name="description" content="Pol4nski — Sound Selector &amp; DJ. Breakbeat, Techno, Acid · 140 BPM · Breaking Beats (Reus)." />
+  <meta name="theme-color" content="#15120f" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,9 +13,9 @@
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Subtle Earth-Tone Atmospheric Background (Pol4nski Festival Photo) -->
+  <!-- Atmospheric Background: Pol4nski DJing in B&W (Warm Earth Monochrome) -->
   <div class="bg-atmosphere" aria-hidden="true">
-    <img src="/images/pol4nski-festival.jpg" alt="" class="bg-photo" />
+    <img src="/images/pol4nski-dj-bw.jpg" alt="" class="bg-photo" />
     <div class="bg-scrim"></div>
     <canvas id="bg-dust-canvas"></canvas>
     <div class="bg-vignette"></div>
@@ -30,9 +30,9 @@
     <button type="button" class="lang-btn" data-lang="en">EN</button>
   </div>
 
-  <!-- Main Centered Wrapper (Dimension-inspired Single-Screen Architecture) -->
+  <!-- Main Centered Wrapper -->
   <div class="wrapper" id="wrapper">
-    <!-- Home Header (fades smoothly when a panel is open) -->
+    <!-- Home Header -->
     <header class="hero-header" id="hero-header">
       <div class="emblem" aria-hidden="true">
         <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35">
@@ -49,7 +49,7 @@
         <div class="hero-content-inner">
           <h1>POL4NSKI</h1>
           <p>
-            <span data-i18n="heroRole">DJ &amp; PRODUCTOR · FUNDADOR DE</span> <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer">@BREAKINGBEATS_</a><br />
+            <span data-i18n="heroLine1">SOUND SELECTOR · BREAKBEAT · TECHNO · ACID</span><br />
             WORLD IS BETTER AT 140 BPM.
           </p>
         </div>
@@ -58,14 +58,14 @@
       <nav class="hero-nav" aria-label="Primary">
         <ul>
           <li><a href="#sessions" data-panel="sessions" data-i18n="navSessions">SESSIONS</a></li>
-          <li><a href="#culture" data-panel="culture" data-i18n="navCulture">CULTURA</a></li>
           <li><a href="#about" data-panel="about" data-i18n="navAbout">SOBRE MI</a></li>
+          <li><a href="#story" data-panel="story" data-i18n="navStory">HISTÒRIA</a></li>
           <li><a href="#contact" data-panel="contact" data-i18n="navContact">CONTACTE</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- Focused Centered Panels (opened via hash / nav clicks) -->
+    <!-- Focused Centered Panels -->
     <main class="panels" id="panels">
 
       <!-- PANEL: SESSIONS -->
@@ -77,7 +77,7 @@
         </div>
 
         <p class="panel-intro" data-i18n="sessionsIntro">
-          Sessions enregistrades, sets de sound system i transmissions d'estudi — allotjades directament a l'arxiu o enllaçades des de plataformes externes.
+          Sessions enregistrades i seleccions musicals — allotjades directament aquí o enllaçades des de plataformes externes.
         </p>
 
         <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter sessions">
@@ -94,75 +94,67 @@
         <div class="sessions-list" id="sessions-grid" aria-live="polite"></div>
 
         <div class="empty-state hidden" id="empty-archive">
-          <p class="empty-lead" data-i18n="emptyLead">Encara no hi ha cap sessió arxivada.</p>
+          <p class="empty-lead" data-i18n="emptyLead">Encara no hi ha cap sessió publicada.</p>
           <p class="empty-sub" data-i18n-html="emptySub">
-            Obre <strong>Estudi</strong> a sota per pujar sets sencers en MP3, WAV, M4A, OGG o FLAC directament via Netlify Blobs, o enllaçar sessions de SoundCloud, Mixcloud i YouTube.
+            Obre <strong>Estudi</strong> al peu de pàgina per pujar sessions en MP3, WAV, M4A, OGG o FLAC via Netlify Blobs, o enllaçar sets de SoundCloud, Mixcloud i YouTube.
           </p>
           <div class="action-row">
             <button type="button" class="btn-outline" id="empty-open-admin-btn" data-i18n="btnOpenStudio">OBRIR ESTUDI</button>
-            <button type="button" class="btn-outline btn-quiet" id="empty-signal-btn" data-i18n="btnSignalShort">SENYAL 140 BPM</button>
+            <button type="button" class="btn-outline btn-quiet" id="empty-signal-btn" data-i18n="btnSignalShort">PROVA 140 BPM</button>
           </div>
         </div>
       </article>
 
-      <!-- PANEL: CULTURE (Journey through Electronic Music & Rave History) -->
-      <article class="panel" id="panel-culture" aria-labelledby="heading-culture">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-culture" data-i18n="navCulture">CULTURA</h2>
-
-        <figure class="panel-photo">
-          <img src="/images/pol4nski-festival.jpg" alt="Pol4nski in front of the festival sound system stage" loading="lazy" />
-        </figure>
-
-        <p class="panel-intro" data-i18n="cultureIntro">
-          De tot o res. Un recorregut per l'herència dels sound systems, les free parties i l'evolució de la música electrònica underground.
-        </p>
-
-        <div class="era-nav" id="lineage-tabs" role="tablist" aria-label="Electronic music eras">
-          <button type="button" class="era-btn active" data-era="1970s" role="tab" aria-selected="true">70s</button>
-          <button type="button" class="era-btn" data-era="1985" role="tab" aria-selected="false">1985</button>
-          <button type="button" class="era-btn" data-era="1988" role="tab" aria-selected="false">1988</button>
-          <button type="button" class="era-btn" data-era="1992" role="tab" aria-selected="false">1992</button>
-          <button type="button" class="era-btn" data-era="1996" role="tab" aria-selected="false">1996</button>
-          <button type="button" class="era-btn" data-era="NOW" role="tab" aria-selected="false" data-i18n="eraNow">ARA</button>
-        </div>
-
-        <div class="era-stage" id="lineage-stage" aria-live="polite"></div>
-      </article>
-
-      <!-- PANEL: ABOUT -->
+      <!-- PANEL: ABOUT (SOBRE MI) -->
       <article class="panel" id="panel-about" aria-labelledby="heading-about">
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
         <h2 class="major" id="heading-about" data-i18n="navAbout">SOBRE MI</h2>
 
         <figure class="panel-photo panel-photo-portrait">
-          <img src="/images/pol4nski-portrait.jpg" alt="Pol4nski portrait under winter branches" loading="lazy" />
+          <img src="/images/pol4nski-portrait.jpg" alt="Pol4nski" loading="lazy" />
         </figure>
 
-        <p data-i18n-html="aboutP1">
-          <strong>Pol4nski</strong> és DJ, productor electrònic i <strong>fundador de <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="underline-link">@breakingbeats_</a></strong>, col·lectiu arrelat a la cultura underground de rave i sound system de Reus i Tarragona.
-        </p>
-        <p data-i18n-html="aboutP2">
-          Movent-se amb llibertat entre el <strong>Breakbeat, Jungle, Techno, Tribe, Acid i Drum &amp; Bass</strong>, cada sessió es construeix al voltant de la pressió de greus, ritmes trencats i l'energia de tot o res dels sound systems independents.
-        </p>
+        <p data-i18n-html="aboutP1"></p>
+        <p data-i18n-html="aboutP2"></p>
+        <p data-i18n-html="aboutP3"></p>
 
-        <h3 class="sub-heading" data-i18n="sonicPalette">PALETA SONORA</h3>
+        <h3 class="sub-heading" data-i18n="coreSoundTitle">SO PRINCIPAL I SETUP</h3>
         <ul class="tag-grid">
-          <li>Breakbeat</li>
+          <li class="tag-core">Breakbeat</li>
+          <li class="tag-core">Techno</li>
+          <li class="tag-core">Acid</li>
+          <li class="tag-core">140 BPM</li>
+          <li>Sound Selector</li>
+          <li>Digital DJ</li>
+          <li>iPad / Live Control</li>
+          <li>Korg Electribe</li>
+          <li>Tribe</li>
           <li>Jungle</li>
-          <li>Techno</li>
-          <li>Tribe / Free Tekno</li>
-          <li>Acid</li>
-          <li>Drum &amp; Bass</li>
-          <li>UK Garage / Bassline</li>
-          <li>Sound System Culture</li>
+          <li>Hardtek</li>
         </ul>
 
         <div class="about-footer-row">
           <button type="button" class="btn-outline btn-quiet" id="demo-synth-btn">
-            <span id="demo-synth-label" data-i18n="btnDemoStart">PROVAR POLS BREAK 140 BPM</span>
+            <span id="demo-synth-label" data-i18n="btnDemoStart">PROVAR POLS 140 BPM</span>
           </button>
         </div>
+      </article>
+
+      <!-- PANEL: STORY (HISTÒRIA — Personal Path & Breaking Beats) -->
+      <article class="panel" id="panel-story" aria-labelledby="heading-story">
+        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
+        <h2 class="major" id="heading-story" data-i18n="navStory">HISTÒRIA</h2>
+
+        <p class="panel-intro" data-i18n="storyIntro"></p>
+
+        <div class="era-nav era-nav-4" id="lineage-tabs" role="tablist" aria-label="Chapters">
+          <button type="button" class="era-btn active" data-era="2015" role="tab" aria-selected="true">08.10.2015</button>
+          <button type="button" class="era-btn" data-era="crew" role="tab" aria-selected="false" data-i18n="tabCrew">COL·LECTIU</button>
+          <button type="button" class="era-btn" data-era="martin" role="tab" aria-selected="false">MARTIN AUDIO</button>
+          <button type="button" class="era-btn" data-era="selector" role="tab" aria-selected="false">SELECTOR</button>
+        </div>
+
+        <div class="era-stage" id="lineage-stage" aria-live="polite"></div>
       </article>
 
       <!-- PANEL: CONTACT -->
@@ -174,7 +166,7 @@
           <a href="https://www.instagram.com/pol4nski/" target="_blank" rel="noopener noreferrer" class="wide-btn">INSTAGRAM · @POL4NSKI</a>
           <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="wide-btn" data-i18n="contactCollective">BREAKING BEATS · @BREAKINGBEATS_</a>
           <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="wide-btn">SOUNDCLOUD</a>
-          <button type="button" class="wide-btn" id="toggle-booking-form-btn" data-i18n="contactDirectBtn">BOOKING / MISSATGE DIRECTE</button>
+          <button type="button" class="wide-btn" id="toggle-booking-form-btn" data-i18n="contactDirectBtn">MISSATGE DIRECTE / BOOKING</button>
         </div>
 
         <form
@@ -191,7 +183,7 @@
           <div class="field-row">
             <div class="field">
               <label for="bk-name" data-i18n="lblName">NOM</label>
-              <input id="bk-name" name="name" type="text" required placeholder="Promotor / Col·lectiu" />
+              <input id="bk-name" name="name" type="text" required placeholder="Nom / Col·lectiu" />
             </div>
             <div class="field">
               <label for="bk-email" data-i18n="lblEmail">CORREU</label>
@@ -203,25 +195,25 @@
             <div class="field">
               <label for="bk-inquiry" data-i18n="lblSubject">ASSUMPTE</label>
               <select id="bk-inquiry" name="inquiryType">
-                <option value="Booking" data-i18n="optBooking">Booking / Sound System</option>
-                <option value="Guest Mix / Radio" data-i18n="optRadio">Guest Mix / Ràdio</option>
-                <option value="Collaboration / Remix" data-i18n="optCollab">Col·laboració / Remix</option>
-                <option value="Other" data-i18n="optOther">Altres</option>
+                <option value="Booking" data-i18n="optBooking">Booking / Festa</option>
+                <option value="Sound System" data-i18n="optRadio">Sound System / Ràdio</option>
+                <option value="Col·laboració" data-i18n="optCollab">Col·laboració</option>
+                <option value="Altres" data-i18n="optOther">Altres</option>
               </select>
             </div>
             <div class="field">
               <label for="bk-date" data-i18n="lblDatePlace">DATA I LLOC</label>
-              <input id="bk-date" name="eventDetails" type="text" placeholder="Data / Ciutat" />
+              <input id="bk-date" name="eventDetails" type="text" placeholder="Data / Lloc" />
             </div>
           </div>
 
           <div class="field">
             <label for="bk-message" data-i18n="lblMessage">MISSATGE</label>
-            <textarea id="bk-message" name="message" rows="4" required placeholder="Detalls de l'esdeveniment, sound system, dates..."></textarea>
+            <textarea id="bk-message" name="message" rows="4" required placeholder="Escriu aquí..."></textarea>
           </div>
 
           <div class="form-bottom">
-            <button type="submit" class="btn-outline" id="booking-submit-btn" data-i18n="btnSend">ENVIAR MISSATGE</button>
+            <button type="submit" class="btn-outline" id="booking-submit-btn" data-i18n="btnSend">ENVIAR</button>
             <span class="form-status" id="booking-status" role="status"></span>
           </div>
         </form>
@@ -232,24 +224,20 @@
         <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
         <h2 class="major" id="heading-studio" data-i18n="navStudio">ESTUDI</h2>
 
-        <!-- Locked Login -->
         <div id="admin-login-view">
-          <p class="panel-intro" data-i18n="studioIntro">
-            Introdueix la contrasenya d'estudi per pujar sessions d'àudio (MP3, WAV, M4A, OGG, FLAC) a Netlify Blobs o afegir enllaços de SoundCloud, Mixcloud i YouTube.
-          </p>
+          <p class="panel-intro" data-i18n="studioIntro"></p>
           <form id="admin-login-form" class="clean-form">
             <div class="field">
               <label for="admin-password-input" data-i18n="lblPasscode">CONTRASENYA</label>
               <input id="admin-password-input" type="password" autocomplete="current-password" required placeholder="ADMIN_PASSWORD" />
             </div>
             <div class="form-bottom">
-              <button type="submit" class="btn-outline" id="admin-login-submit" data-i18n="btnUnlock">DESBLOQUEJAR ESTUDI</button>
+              <button type="submit" class="btn-outline" id="admin-login-submit" data-i18n="btnUnlock">DESBLOQUEJAR</button>
             </div>
             <p class="form-error hidden" id="admin-login-error" role="alert"></p>
           </form>
         </div>
 
-        <!-- Unlocked Uploader -->
         <div id="admin-console-view" class="hidden">
           <div class="studio-top-row">
             <span class="studio-state" data-i18n="studioUnlocked">ESTUDI DESBLOQUEJAT</span>
@@ -271,31 +259,31 @@
                   class="sr-only"
                 />
                 <span class="dropzone-title" id="audio-file-label" data-i18n="dropTitle">ARROSSEGA O SELECCIONA L'ÀUDIO</span>
-                <span class="dropzone-sub" id="audio-file-meta" data-i18n="dropSub">MP3 · WAV · M4A · OGG · FLAC — STREAMING PER FRAGMENTS</span>
+                <span class="dropzone-sub" id="audio-file-meta" data-i18n="dropSub">MP3 · WAV · M4A · OGG · FLAC</span>
               </label>
             </div>
 
             <div id="embed-url-group" class="field hidden">
-              <label for="session-embed-url" data-i18n="lblEmbedUrl">URL DE LA SESSIÓ (SOUNDCLOUD / MIXCLOUD / YOUTUBE)</label>
-              <input id="session-embed-url" type="url" placeholder="https://soundcloud.com/pol4nski/..." />
+              <label for="session-embed-url" data-i18n="lblEmbedUrl">URL DE LA SESSIÓ</label>
+              <input id="session-embed-url" type="url" placeholder="https://soundcloud.com/..." />
             </div>
 
             <div class="field">
-              <label for="session-title" data-i18n="lblTitle">TÍTOL DE LA SESSIÓ *</label>
-              <input id="session-title" type="text" required maxlength="120" placeholder="ex. Breaking Beats Session 01" />
+              <label for="session-title" data-i18n="lblTitle">TÍTOL *</label>
+              <input id="session-title" type="text" required maxlength="120" placeholder="ex. Session 01 — 140 BPM" />
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label for="session-genre" data-i18n="lblGenre">GÈNERE</label>
-                <input id="session-genre" type="text" list="genre-presets" value="Breakbeat / Jungle" maxlength="60" />
+                <label for="session-genre" data-i18n="lblGenre">ESTIL</label>
+                <input id="session-genre" type="text" list="genre-presets" value="Breakbeat / Techno" maxlength="60" />
                 <datalist id="genre-presets">
-                  <option value="Breakbeat / Jungle"></option>
-                  <option value="Techno / Acid"></option>
-                  <option value="Tribe / Free Tekno"></option>
-                  <option value="Drum & Bass"></option>
-                  <option value="UK Garage / Bassline"></option>
-                  <option value="Sound System Set"></option>
+                  <option value="Breakbeat / Techno"></option>
+                  <option value="Acid Techno"></option>
+                  <option value="Breakbeat"></option>
+                  <option value="Tribe / Hardtek"></option>
+                  <option value="Jungle"></option>
+                  <option value="Live / iPad Set"></option>
                 </datalist>
               </div>
               <div class="field">
@@ -306,7 +294,7 @@
 
             <div class="field-row">
               <div class="field">
-                <label for="session-venue" data-i18n="lblVenue">SALA / COL·LECTIU</label>
+                <label for="session-venue" data-i18n="lblVenue">LLOC / COL·LECTIU</label>
                 <input id="session-venue" type="text" maxlength="100" placeholder="Reus / Breaking Beats" />
               </div>
               <div class="field">
@@ -328,12 +316,12 @@
 
             <div class="field">
               <label for="session-desc" data-i18n="lblNotes">NOTES</label>
-              <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Sound system, festa, context..."></textarea>
+              <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Context, equip, festa..."></textarea>
             </div>
 
             <div class="field">
               <label for="session-tracklist" data-i18n="lblTracklist">TRACKLIST (UN TEMA PER LÍNIA)</label>
-              <textarea id="session-tracklist" rows="3" placeholder="01. Artista - Tema&#10;02. Pol4nski - ID"></textarea>
+              <textarea id="session-tracklist" rows="3" placeholder="01. Artista - Tema"></textarea>
             </div>
 
             <div class="upload-progress hidden" id="upload-progress">
@@ -356,16 +344,16 @@
       </article>
     </main>
 
-    <!-- Quiet Minimal Footer -->
+    <!-- Minimal Footer -->
     <footer class="site-footer" id="site-footer">
       <p>
         © POL4NSKI <span id="footer-year"></span>.
-        <a href="#studio" data-panel="studio" id="footer-studio-link">STUDIO</a>
+        <a href="#studio" data-panel="studio" id="footer-studio-link">ESTUDI</a>
       </p>
     </footer>
   </div>
 
-  <!-- Quiet Bottom Audio Playback Bar (stays active across panels) -->
+  <!-- Quiet Bottom Audio Playback Bar -->
   <aside class="audio-bar hidden" id="audio-deck" aria-label="Audio player">
     <div class="audio-progress" id="deck-progress-wrap" role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
       <div class="audio-buffered" id="deck-progress-buffered"></div>
@@ -393,7 +381,7 @@
     <audio id="global-audio" preload="metadata" crossorigin="anonymous"></audio>
   </aside>
 
-  <!-- External Embed Overlay (SoundCloud / Mixcloud / YouTube) -->
+  <!-- External Embed Overlay -->
   <div class="embed-backdrop hidden" id="embed-modal" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
     <div class="embed-box">
       <button type="button" class="panel-close" id="close-embed-modal" aria-label="Close">×</button>
