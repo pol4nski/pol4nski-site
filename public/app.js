@@ -2,15 +2,15 @@ const CHUNK_SIZE = 2 * 1024 * 1024;
 
 const I18N = {
   ca: {
-    pageTitle: "Pol4nski — Breaks · Tekno · Acid",
+    pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "Durant anys he punxat a Reus i Tarragona —des del 2015 amb <strong>Breaking Beats</strong>— aprenent de la pista i de molta gent que s'hi deixa la pell sense esperar res a canvi. Ara canvio d'etapa: vull centrar-me a <strong>produir la meva pròpia música</strong> i tocar-la en directe.",
+      "Porto una dècada punxant i creixent amb <strong>Breaking Beats</strong> des del 2015. Ara obro una nova etapa: deixar de posar música d'altres per produir només la meva i defensar-la en directe.",
     bioP2:
-      "Un setup reduït i sense distraccions: una <strong>Korg Electribe blava</strong>, una <strong>vermella</strong> i un <strong>PO-33</strong> de butxaca. Directes propis de <strong>Breaks, Tekno i Acid</strong> —i potser algun toc de jungle, ja es veurà.",
+      "Un live 100% hardware sobre dues Korg Electribe (síntesi i sampler) i un PO-33. Sense ordinador ni dreceres: breaks, tekno i acid en cru, amb marge obert al jungle i al que demani cada sessió.",
     musicTitle: "LIVES I MÚSICA",
     btnUpload: "+ PUJAR",
-    emptyText: "Pròximament primers lives i música pròpia gravada amb les màquines.",
-    telegramLabel: "CONTACTE PER TELEGRAM",
+    emptyText: "Pròximament els primers directes i referències pròpies.",
+    telegramLabel: "TELEGRAM · CONTACTE",
     play: "PLAY",
     pause: "PAUSA",
     buy: "COMPRAR",
@@ -33,15 +33,15 @@ const I18N = {
     btnPublish: "PUBLICAR",
   },
   es: {
-    pageTitle: "Pol4nski — Breaks · Tekno · Acid",
+    pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "Durante años he pinchado en Reus y Tarragona —desde 2015 con <strong>Breaking Beats</strong>— aprendiendo de la pista y de mucha gente que se deja la piel sin esperar nada a cambio. Ahora abro nueva etapa: centrarme en <strong>producir mi propia música</strong> y llevarla al directo.",
+      "Llevo una década pinchando y creciendo junto a <strong>Breaking Beats</strong> desde 2015. Ahora toca cambiar de enfoque: dejar de poner música de otros para producir únicamente la mía y llevarla al directo.",
     bioP2:
-      "Un equipo concreto y sin rodeos: una <strong>Korg Electribe azul</strong>, una <strong>roja</strong> y un <strong>PO-33</strong> de bolsillo. Directos propios de <strong>Breaks, Tekno y Acid</strong> —y quizá algún toque de jungle, ya se verá.",
+      "Un live 100% hardware sobre dos Korg Electribe (síntesis y sampler) y un PO-33. Sin ordenador ni atajos: breaks, tekno y acid en crudo, con margen abierto al jungle y a lo que pida cada sesión.",
     musicTitle: "LIVES Y MÚSICA",
     btnUpload: "+ SUBIR",
-    emptyText: "Muy pronto los primeros lives y música propia grabada con las máquinas.",
-    telegramLabel: "CONTACTO POR TELEGRAM",
+    emptyText: "Próximamente los primeros directos y referencias propias.",
+    telegramLabel: "TELEGRAM · CONTACTO",
     play: "PLAY",
     pause: "PAUSA",
     buy: "COMPRAR",
@@ -64,15 +64,15 @@ const I18N = {
     btnPublish: "PUBLICAR",
   },
   en: {
-    pageTitle: "Pol4nski — Breaks · Tekno · Acid",
+    pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "For years I DJed around Reus and Tarragona — since 2015 with <strong>Breaking Beats</strong> — learning from the floor and from plenty of people who give everything to the scene expecting nothing back. Now it's a new chapter: focusing solely on <strong>producing my own music</strong> and playing it live.",
+      "After a decade behind the decks growing alongside <strong>Breaking Beats</strong> since 2015, the focus shifts: stepping away from playing other people's records to write my own music and perform it live.",
     bioP2:
-      "A stripped-back hardware rig: a <strong>blue Korg Electribe</strong>, a <strong>red one</strong>, and a pocket-sized <strong>PO-33</strong>. Live sets built on <strong>Breaks, Tekno, and Acid</strong> — maybe a touch of jungle along the way, we'll see.",
+      "A 100% hardware live setup built around two Korg Electribes (synth and sampler) and a PO-33. No laptop, no backing tracks: raw breaks, tekno, and acid, leaving room for jungle and whatever mutates on the machines.",
     musicTitle: "LIVE & MUSIC",
     btnUpload: "+ UPLOAD",
-    emptyText: "First hardware live sets and original tracks coming soon.",
-    telegramLabel: "CONTACT ON TELEGRAM",
+    emptyText: "First live recordings and original releases coming soon.",
+    telegramLabel: "TELEGRAM · CONTACT",
     play: "PLAY",
     pause: "PAUSE",
     buy: "BUY",
