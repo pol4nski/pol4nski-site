@@ -3,25 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pol4nski — Breakbeat · Techno · Acid</title>
-  <meta name="description" content="Pol4nski — DJ &amp; Producer. Breakbeat, Techno, Acid · 140 BPM · Breaking Beats (Reus)." />
+  <title>Pol4nski — Live Hardware · Breaks · Tekno · Acid</title>
+  <meta name="description" content="Pol4nski — Música pròpia en directe amb Korg Electribe i PO-33. Breaks, Tekno i Acid." />
   <meta name="theme-color" content="#15120f" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Atmospheric Background: Pol4nski DJing in B&W (Warm Earth Monochrome) -->
+  <!-- Monochrome Earth Atmospheric Background -->
   <div class="bg-atmosphere" aria-hidden="true">
     <img src="/images/pol4nski-dj-bw.jpg" alt="" class="bg-photo" />
     <div class="bg-scrim"></div>
-    <canvas id="bg-dust-canvas"></canvas>
     <div class="bg-vignette"></div>
   </div>
 
-  <!-- Discreet Monochrome Language Switcher -->
+  <!-- Discreet Language Switch -->
   <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
     <button type="button" class="lang-btn active" data-lang="ca">CA</button>
     <span aria-hidden="true">/</span>
@@ -30,340 +29,79 @@
     <button type="button" class="lang-btn" data-lang="en">EN</button>
   </div>
 
-  <!-- Main Centered Wrapper -->
-  <div class="wrapper" id="wrapper">
-    <!-- Home Header -->
-    <header class="hero-header" id="hero-header">
-      <div class="emblem" aria-hidden="true">
-        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35">
-          <circle cx="18" cy="18" r="11" stroke-opacity="0.45"/>
-          <circle cx="18" cy="18" r="3"/>
-          <line x1="6" y1="18" x2="11" y2="18"/>
-          <line x1="25" y1="18" x2="30" y2="18"/>
-          <path d="M12.5 12.5 A8 8 0 0 1 23.5 12.5" stroke-opacity="0.8"/>
-          <path d="M23.5 23.5 A8 8 0 0 1 12.5 23.5" stroke-opacity="0.8"/>
-        </svg>
-      </div>
-
-      <div class="hero-content">
-        <div class="hero-content-inner">
+  <!-- Single Centered Main Window -->
+  <div class="stage">
+    <main class="card">
+      <!-- Identity -->
+      <header class="card-header">
+        <img src="/images/pol4nski-portrait.jpg" alt="Pol4nski" class="avatar" />
+        <div class="identity">
           <h1>POL4NSKI</h1>
-          <p>
-            <span data-i18n="heroLine1">BREAKBEAT · TECHNO · ACID</span><br />
-            WORLD IS BETTER AT 140 BPM.
-          </p>
+          <p class="subtitle">BREAKS · TEKNO · ACID</p>
         </div>
-      </div>
+      </header>
 
-      <nav class="hero-nav" aria-label="Primary">
-        <ul>
-          <li><a href="#sessions" data-panel="sessions" data-i18n="navSessions">SESSIONS</a></li>
-          <li><a href="#about" data-panel="about" data-i18n="navAbout">SOBRE MI</a></li>
-          <li><a href="#story" data-panel="story" data-i18n="navStory">HISTÒRIA</a></li>
-          <li><a href="#contact" data-panel="contact" data-i18n="navContact">CONTACTE</a></li>
-        </ul>
-      </nav>
-    </header>
+      <!-- Story: Who I was, who I am, what's next -->
+      <section class="block block-bio">
+        <p data-i18n-html="bioP1"></p>
+        <p data-i18n-html="bioP2"></p>
+        <div class="gear-line" aria-label="Hardware setup">
+          <span>KORG ELECTRIBE 2 (BLUE)</span>
+          <span>·</span>
+          <span>KORG ELECTRIBE SAMPLER (RED)</span>
+          <span>·</span>
+          <span>PO-33 K.O!</span>
+        </div>
+      </section>
 
-    <!-- Focused Centered Panels -->
-    <main class="panels" id="panels">
-
-      <!-- PANEL: SESSIONS -->
-      <article class="panel" id="panel-sessions" aria-labelledby="heading-sessions">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <div class="panel-head-row">
-          <h2 class="major" id="heading-sessions" data-i18n="navSessions">SESSIONS</h2>
-          <button type="button" class="btn-outline btn-xs hidden" id="sessions-upload-cta" data-i18n="btnUpload">+ PUJAR</button>
+      <!-- Live & Music Archive -->
+      <section class="block block-music" aria-labelledby="music-heading">
+        <div class="block-head">
+          <h2 id="music-heading" data-i18n="musicTitle">LIVES I MÚSICA</h2>
+          <button type="button" class="btn-mini hidden" id="quick-upload-btn" data-i18n="btnUpload">+ PUJAR</button>
         </div>
 
-        <p class="panel-intro" data-i18n="sessionsIntro">
-          Sessions enregistrades i seleccions musicals — allotjades directament aquí o enllaçades des de plataformes externes.
-        </p>
-
-        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter sessions">
-          <button type="button" class="filter-btn active" data-filter="all">TOT</button>
-          <button type="button" class="filter-btn" data-filter="upload">ÀUDIO DIRECTE</button>
-          <button type="button" class="filter-btn" data-filter="embed">EXTERN</button>
+        <div class="loading-rows" id="sessions-loading">
+          <div class="skel-row"></div>
         </div>
 
-        <div class="loading-list" id="sessions-loading">
-          <div class="skeleton-row"></div>
-          <div class="skeleton-row"></div>
+        <div class="tracks-list" id="sessions-grid" aria-live="polite"></div>
+
+        <div class="empty-msg hidden" id="empty-archive">
+          <p data-i18n="emptyText"></p>
         </div>
+      </section>
 
-        <div class="sessions-list" id="sessions-grid" aria-live="polite"></div>
-
-        <div class="empty-state hidden" id="empty-archive">
-          <p class="empty-lead" data-i18n="emptyLead">Encara no hi ha cap sessió publicada.</p>
-          <p class="empty-sub" data-i18n-html="emptySub">
-            Obre <strong>Estudi</strong> al peu de pàgina per pujar sessions en MP3, WAV, M4A, OGG o FLAC via Netlify Blobs, o enllaçar sets de SoundCloud, Mixcloud i YouTube.
-          </p>
-          <div class="action-row">
-            <button type="button" class="btn-outline" id="empty-open-admin-btn" data-i18n="btnOpenStudio">OBRIR ESTUDI</button>
-            <button type="button" class="btn-outline btn-quiet" id="empty-signal-btn" data-i18n="btnSignalShort">PROVA 140 BPM</button>
-          </div>
-        </div>
-      </article>
-
-      <!-- PANEL: ABOUT (SOBRE MI) -->
-      <article class="panel" id="panel-about" aria-labelledby="heading-about">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-about" data-i18n="navAbout">SOBRE MI</h2>
-
-        <figure class="panel-photo panel-photo-portrait">
-          <img src="/images/pol4nski-portrait.jpg" alt="Pol4nski" loading="lazy" />
-        </figure>
-
-        <p data-i18n-html="aboutP1"></p>
-        <p data-i18n-html="aboutP2"></p>
-        <p data-i18n-html="aboutP3"></p>
-
-        <h3 class="sub-heading" data-i18n="coreSoundTitle">SO PRINCIPAL I SETUP</h3>
-        <ul class="tag-grid">
-          <li class="tag-core">Breakbeat</li>
-          <li class="tag-core">Techno</li>
-          <li class="tag-core">Acid</li>
-          <li class="tag-core">140 BPM</li>
-          <li>Sound Selector</li>
-          <li>Digital DJ</li>
-          <li>iPad / Live Control</li>
-          <li>Korg Electribe</li>
-          <li>Tribe</li>
-          <li>Jungle</li>
-          <li>Hardtek</li>
-        </ul>
-
-        <div class="about-footer-row">
-          <button type="button" class="btn-outline btn-quiet" id="demo-synth-btn">
-            <span id="demo-synth-label" data-i18n="btnDemoStart">PROVAR POLS 140 BPM</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- PANEL: STORY (HISTÒRIA — Personal Path & Breaking Beats) -->
-      <article class="panel" id="panel-story" aria-labelledby="heading-story">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-story" data-i18n="navStory">HISTÒRIA</h2>
-
-        <p class="panel-intro" data-i18n="storyIntro"></p>
-
-        <div class="era-nav era-nav-4" id="lineage-tabs" role="tablist" aria-label="Chapters">
-          <button type="button" class="era-btn active" data-era="2015" role="tab" aria-selected="true">08.10.2015</button>
-          <button type="button" class="era-btn" data-era="crew" role="tab" aria-selected="false" data-i18n="tabCrew">COL·LECTIU</button>
-          <button type="button" class="era-btn" data-era="martin" role="tab" aria-selected="false">MARTIN AUDIO</button>
-          <button type="button" class="era-btn" data-era="selector" role="tab" aria-selected="false" data-i18n="tabLive">EN DIRECTE</button>
-        </div>
-
-        <div class="era-stage" id="lineage-stage" aria-live="polite"></div>
-      </article>
-
-      <!-- PANEL: CONTACT -->
-      <article class="panel" id="panel-contact" aria-labelledby="heading-contact">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-contact" data-i18n="navContact">CONTACTE</h2>
-
-        <div class="contact-links-stack">
-          <a href="https://www.instagram.com/pol4nski/" target="_blank" rel="noopener noreferrer" class="wide-btn">INSTAGRAM · @POL4NSKI</a>
-          <a href="https://www.instagram.com/breakingbeats_/" target="_blank" rel="noopener noreferrer" class="wide-btn" data-i18n="contactCollective">BREAKING BEATS · @BREAKINGBEATS_</a>
-          <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="wide-btn">SOUNDCLOUD</a>
-          <button type="button" class="wide-btn" id="toggle-booking-form-btn" data-i18n="contactDirectBtn">MISSATGE DIRECTE / BOOKING</button>
-        </div>
-
-        <form
-          class="clean-form hidden"
-          id="booking-form"
-          name="booking"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-        >
-          <input type="hidden" name="form-name" value="booking" />
-          <p class="hidden"><label>Bot: <input name="bot-field" /></label></p>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="bk-name" data-i18n="lblName">NOM</label>
-              <input id="bk-name" name="name" type="text" required placeholder="Nom / Col·lectiu" />
-            </div>
-            <div class="field">
-              <label for="bk-email" data-i18n="lblEmail">CORREU</label>
-              <input id="bk-email" name="email" type="email" required placeholder="email@domini.cat" />
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="bk-inquiry" data-i18n="lblSubject">ASSUMPTE</label>
-              <select id="bk-inquiry" name="inquiryType">
-                <option value="Booking" data-i18n="optBooking">Booking / Festa</option>
-                <option value="Sound System" data-i18n="optRadio">Sound System / Ràdio</option>
-                <option value="Col·laboració" data-i18n="optCollab">Col·laboració</option>
-                <option value="Altres" data-i18n="optOther">Altres</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="bk-date" data-i18n="lblDatePlace">DATA I LLOC</label>
-              <input id="bk-date" name="eventDetails" type="text" placeholder="Data / Lloc" />
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="bk-message" data-i18n="lblMessage">MISSATGE</label>
-            <textarea id="bk-message" name="message" rows="4" required placeholder="Escriu aquí..."></textarea>
-          </div>
-
-          <div class="form-bottom">
-            <button type="submit" class="btn-outline" id="booking-submit-btn" data-i18n="btnSend">ENVIAR</button>
-            <span class="form-status" id="booking-status" role="status"></span>
-          </div>
-        </form>
-      </article>
-
-      <!-- PANEL: STUDIO (Admin Session Uploader) -->
-      <article class="panel" id="panel-studio" aria-labelledby="heading-studio">
-        <button type="button" class="panel-close" data-close-panel aria-label="Close">×</button>
-        <h2 class="major" id="heading-studio" data-i18n="navStudio">ESTUDI</h2>
-
-        <div id="admin-login-view">
-          <p class="panel-intro" data-i18n="studioIntro"></p>
-          <form id="admin-login-form" class="clean-form">
-            <div class="field">
-              <label for="admin-password-input" data-i18n="lblPasscode">CONTRASENYA</label>
-              <input id="admin-password-input" type="password" autocomplete="current-password" required placeholder="ADMIN_PASSWORD" />
-            </div>
-            <div class="form-bottom">
-              <button type="submit" class="btn-outline" id="admin-login-submit" data-i18n="btnUnlock">DESBLOQUEJAR</button>
-            </div>
-            <p class="form-error hidden" id="admin-login-error" role="alert"></p>
-          </form>
-        </div>
-
-        <div id="admin-console-view" class="hidden">
-          <div class="studio-top-row">
-            <span class="studio-state" data-i18n="studioUnlocked">ESTUDI DESBLOQUEJAT</span>
-            <button type="button" class="text-link-btn" id="admin-logout-btn" data-i18n="btnLock">BLOQUEJAR</button>
-          </div>
-
-          <div class="mode-switch" role="tablist">
-            <button type="button" class="mode-btn active" data-mode="upload" id="tab-mode-upload" data-i18n="tabDirect">ÀUDIO DIRECTE</button>
-            <button type="button" class="mode-btn" data-mode="embed" id="tab-mode-embed" data-i18n="tabExternal">ENLLAÇ EXTERN</button>
-          </div>
-
-          <form id="session-upload-form" class="clean-form">
-            <div id="upload-file-group">
-              <label class="dropzone" id="audio-dropzone" for="session-audio-file">
-                <input
-                  type="file"
-                  id="session-audio-file"
-                  accept="audio/mpeg,audio/wav,audio/x-wav,audio/mp4,audio/ogg,audio/flac,.mp3,.wav,.m4a,.ogg,.flac"
-                  class="sr-only"
-                />
-                <span class="dropzone-title" id="audio-file-label" data-i18n="dropTitle">ARROSSEGA O SELECCIONA L'ÀUDIO</span>
-                <span class="dropzone-sub" id="audio-file-meta" data-i18n="dropSub">MP3 · WAV · M4A · OGG · FLAC</span>
-              </label>
-            </div>
-
-            <div id="embed-url-group" class="field hidden">
-              <label for="session-embed-url" data-i18n="lblEmbedUrl">URL DE LA SESSIÓ</label>
-              <input id="session-embed-url" type="url" placeholder="https://soundcloud.com/..." />
-            </div>
-
-            <div class="field">
-              <label for="session-title" data-i18n="lblTitle">TÍTOL *</label>
-              <input id="session-title" type="text" required maxlength="120" placeholder="ex. Session 01 — 140 BPM" />
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="session-genre" data-i18n="lblGenre">ESTIL</label>
-                <input id="session-genre" type="text" list="genre-presets" value="Breakbeat / Techno" maxlength="60" />
-                <datalist id="genre-presets">
-                  <option value="Breakbeat / Techno"></option>
-                  <option value="Acid Techno"></option>
-                  <option value="Breakbeat"></option>
-                  <option value="Tribe / Hardtek"></option>
-                  <option value="Jungle"></option>
-                  <option value="Live / iPad Set"></option>
-                </datalist>
-              </div>
-              <div class="field">
-                <label for="session-bpm">BPM</label>
-                <input id="session-bpm" type="number" min="60" max="220" placeholder="140" />
-              </div>
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="session-venue" data-i18n="lblVenue">LLOC / COL·LECTIU</label>
-                <input id="session-venue" type="text" maxlength="100" placeholder="Reus / Breaking Beats" />
-              </div>
-              <div class="field">
-                <label for="session-date" data-i18n="lblDate">DATA</label>
-                <input id="session-date" type="date" />
-              </div>
-            </div>
-
-            <div class="field-row">
-              <div class="field">
-                <label for="session-duration" data-i18n="lblDuration">DURADA</label>
-                <input id="session-duration" type="text" maxlength="24" placeholder="Auto o 01:00:00" />
-              </div>
-              <div class="field">
-                <label for="session-cover-file" data-i18n="lblCover">PORTADA (OPCIONAL)</label>
-                <input id="session-cover-file" type="file" accept="image/jpeg,image/png,image/webp" />
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="session-desc" data-i18n="lblNotes">NOTES</label>
-              <textarea id="session-desc" rows="2" maxlength="1000" placeholder="Context, equip, festa..."></textarea>
-            </div>
-
-            <div class="field">
-              <label for="session-tracklist" data-i18n="lblTracklist">TRACKLIST (UN TEMA PER LÍNIA)</label>
-              <textarea id="session-tracklist" rows="3" placeholder="01. Artista - Tema"></textarea>
-            </div>
-
-            <div class="upload-progress hidden" id="upload-progress">
-              <div class="progress-row">
-                <span id="upload-progress-label">Pujant...</span>
-                <span id="upload-progress-pct">0%</span>
-              </div>
-              <div class="progress-track">
-                <div class="progress-fill" id="upload-progress-fill"></div>
-              </div>
-            </div>
-
-            <p class="form-error hidden" id="upload-error" role="alert"></p>
-
-            <div class="form-bottom">
-              <button type="submit" class="btn-outline" id="publish-session-btn" data-i18n="btnPublish">PUBLICAR SESSIÓ</button>
-            </div>
-          </form>
-        </div>
-      </article>
+      <!-- Direct Contact: Telegram only -->
+      <section class="block block-contact">
+        <a href="https://t.me/pol4nski" target="_blank" rel="noopener noreferrer" class="telegram-btn">
+          <span data-i18n="telegramLabel">CONTACTE PER TELEGRAM</span>
+          <strong>@pol4nski ↗</strong>
+        </a>
+      </section>
     </main>
 
-    <!-- Minimal Footer -->
-    <footer class="site-footer" id="site-footer">
+    <!-- Quiet Footer + Discreet Studio Access -->
+    <footer class="site-footer">
       <p>
-        © POL4NSKI <span id="footer-year"></span>.
-        <a href="#studio" data-panel="studio" id="footer-studio-link">ESTUDI</a>
+        © POL4NSKI <span id="footer-year"></span>
+        <span class="sep">·</span>
+        <button type="button" class="studio-trigger" id="open-admin-btn">STUDIO</button>
       </p>
     </footer>
   </div>
 
-  <!-- Quiet Bottom Audio Playback Bar -->
+  <!-- Quiet Bottom Audio Bar -->
   <aside class="audio-bar hidden" id="audio-deck" aria-label="Audio player">
     <div class="audio-progress" id="deck-progress-wrap" role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
       <div class="audio-buffered" id="deck-progress-buffered"></div>
       <div class="audio-fill" id="deck-progress-fill"></div>
     </div>
-    <div class="audio-bar-inner">
+    <div class="audio-inner">
       <div class="audio-meta">
         <span class="audio-dot" id="deck-live-dot"></span>
         <div class="audio-titles">
-          <strong id="deck-title">No track</strong>
+          <strong id="deck-title">Track</strong>
           <small id="deck-sub">POL4NSKI</small>
         </div>
       </div>
@@ -375,19 +113,139 @@
       <div class="audio-right">
         <span class="audio-time"><span id="deck-current-time">00:00</span> / <span id="deck-duration">00:00</span></span>
         <input type="range" class="vol-range" id="deck-volume-slider" min="0" max="1" step="0.02" value="0.9" aria-label="Volume" />
-        <button type="button" class="mini-close" id="deck-close-btn" aria-label="Close player">×</button>
+        <button type="button" class="mini-close" id="deck-close-btn" aria-label="Close">×</button>
       </div>
     </div>
     <audio id="global-audio" preload="metadata" crossorigin="anonymous"></audio>
   </aside>
 
-  <!-- External Embed Overlay -->
-  <div class="embed-backdrop hidden" id="embed-modal" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
-    <div class="embed-box">
-      <button type="button" class="panel-close" id="close-embed-modal" aria-label="Close">×</button>
-      <h2 class="major" id="embed-modal-title">STREAM</h2>
-      <p class="embed-provider-label" id="embed-modal-provider">EXTERNAL</p>
+  <!-- External Embed Overlay (only if an external link is played) -->
+  <div class="modal-backdrop hidden" id="embed-modal" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
+    <div class="modal-box">
+      <button type="button" class="close-btn" id="close-embed-modal" aria-label="Close">×</button>
+      <h2 class="modal-title" id="embed-modal-title">LIVE</h2>
+      <p class="modal-sub" id="embed-modal-provider">STREAM</p>
       <div class="embed-frame-wrap" id="embed-frame-container"></div>
+    </div>
+  </div>
+
+  <!-- Discreet Studio Admin Modal (only for Pol4nski to upload lives/tracks) -->
+  <div class="modal-backdrop hidden" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+    <div class="modal-box modal-studio">
+      <button type="button" class="close-btn" id="close-admin-btn" aria-label="Close">×</button>
+      <h2 class="modal-title" id="admin-modal-title">STUDIO</h2>
+
+      <!-- Login -->
+      <div id="admin-login-view">
+        <p class="modal-note" data-i18n="studioNote">
+          Accés per pujar lives, temes propis (MP3/WAV/M4A/OGG/FLAC) o enllaços de compra i escolta.
+        </p>
+        <form id="admin-login-form" class="studio-form">
+          <div class="field">
+            <label for="admin-password-input" data-i18n="lblPass">CONTRASENYA</label>
+            <input id="admin-password-input" type="password" autocomplete="current-password" required placeholder="ADMIN_PASSWORD" />
+          </div>
+          <button type="submit" class="btn-outline" id="admin-login-submit" data-i18n="btnEnter">ENTRAR</button>
+          <p class="form-error hidden" id="admin-login-error" role="alert"></p>
+        </form>
+      </div>
+
+      <!-- Uploader -->
+      <div id="admin-console-view" class="hidden">
+        <div class="studio-bar">
+          <span class="studio-ok" data-i18n="studioOpen">ESTUDI OBERT</span>
+          <button type="button" class="text-btn" id="admin-logout-btn" data-i18n="btnLock">TANCAR</button>
+        </div>
+
+        <div class="mode-switch" role="tablist">
+          <button type="button" class="mode-btn active" data-mode="upload" id="tab-mode-upload" data-i18n="tabDirect">ÀUDIO DIRECTE</button>
+          <button type="button" class="mode-btn" data-mode="embed" id="tab-mode-embed" data-i18n="tabExternal">ENLLAÇ EXTERN</button>
+        </div>
+
+        <form id="session-upload-form" class="studio-form">
+          <div id="upload-file-group">
+            <label class="dropzone" id="audio-dropzone" for="session-audio-file">
+              <input
+                type="file"
+                id="session-audio-file"
+                accept="audio/mpeg,audio/wav,audio/x-wav,audio/mp4,audio/ogg,audio/flac,.mp3,.wav,.m4a,.ogg,.flac"
+                class="sr-only"
+              />
+              <span class="dropzone-title" id="audio-file-label" data-i18n="dropTitle">TRIA O ARROSSEGA L'ÀUDIO</span>
+              <span class="dropzone-sub" id="audio-file-meta">MP3 · WAV · M4A · OGG · FLAC</span>
+            </label>
+          </div>
+
+          <div id="embed-url-group" class="field hidden">
+            <label for="session-embed-url">URL (SoundCloud / Mixcloud / YouTube)</label>
+            <input id="session-embed-url" type="url" placeholder="https://soundcloud.com/..." />
+          </div>
+
+          <div class="field">
+            <label for="session-title" data-i18n="lblTitle">TÍTOL *</label>
+            <input id="session-title" type="text" required maxlength="120" placeholder="ex. Live 01 — Electribe + PO-33" />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="session-genre" data-i18n="lblGenre">ESTIL</label>
+              <input id="session-genre" type="text" list="genre-presets" value="Breaks / Tekno / Acid" maxlength="60" />
+              <datalist id="genre-presets">
+                <option value="Breaks / Tekno / Acid"></option>
+                <option value="Live Hardware"></option>
+                <option value="Breaks"></option>
+                <option value="Tekno / Acid"></option>
+                <option value="Jungle / Breaks"></option>
+              </datalist>
+            </div>
+            <div class="field">
+              <label for="session-bpm">BPM</label>
+              <input id="session-bpm" type="number" min="60" max="220" placeholder="140" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="session-buy-url" data-i18n="lblBuyUrl">ENLLAÇ COMPRA (BANDCAMP / OPCIONAL)</label>
+              <input id="session-buy-url" type="url" placeholder="https://pol4nski.bandcamp.com/..." />
+            </div>
+            <div class="field">
+              <label for="session-price" data-i18n="lblPrice">PREU (OPCIONAL)</label>
+              <input id="session-price" type="text" maxlength="24" placeholder="ex. 3 € / Bandcamp" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="session-duration" data-i18n="lblDuration">DURADA</label>
+              <input id="session-duration" type="text" maxlength="24" placeholder="Auto" />
+            </div>
+            <div class="field">
+              <label for="session-date" data-i18n="lblDate">DATA</label>
+              <input id="session-date" type="date" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="session-desc" data-i18n="lblNotes">NOTES (OPCIONAL)</label>
+            <input id="session-desc" type="text" maxlength="200" placeholder="Gravat en directe amb Electribe + PO-33" />
+          </div>
+
+          <div class="upload-progress hidden" id="upload-progress">
+            <div class="progress-row">
+              <span id="upload-progress-label">Pujant...</span>
+              <span id="upload-progress-pct">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="upload-progress-fill"></div>
+            </div>
+          </div>
+
+          <p class="form-error hidden" id="upload-error" role="alert"></p>
+
+          <button type="submit" class="btn-outline" id="publish-session-btn" data-i18n="btnPublish">PUBLICAR</button>
+        </form>
+      </div>
     </div>
   </div>
 

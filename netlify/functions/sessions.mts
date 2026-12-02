@@ -111,6 +111,20 @@ export default async (req: Request, context: Context) => {
     const hasCover = Boolean(payload.hasCover);
     const featured = Boolean(payload.featured);
 
+    const rawBuyUrl = sanitizeString(payload.buyUrl, 400);
+    let buyUrl: string | undefined;
+    if (rawBuyUrl) {
+      try {
+        const parsedBuy = new URL(rawBuyUrl);
+        if (parsedBuy.protocol === "https:" || parsedBuy.protocol === "http:") {
+          buyUrl = parsedBuy.toString();
+        }
+      } catch {
+        // ignore invalid optional buyUrl
+      }
+    }
+    const priceLabel = sanitizeString(payload.priceLabel, 24) || undefined;
+
     const record: SessionRecord = {
       id,
       title,
@@ -126,6 +140,8 @@ export default async (req: Request, context: Context) => {
       sourceType,
       hasCover,
       coverUrl: hasCover ? `/api/cover/${id}` : undefined,
+      buyUrl,
+      priceLabel,
       featured,
       createdAt: new Date().toISOString(),
     };

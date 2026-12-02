@@ -25,9 +25,11 @@ export interface SessionRecord {
   embedUrl?: string;
   embedProvider?: EmbedProvider;
   embedSrc?: string;
-  // Artwork
+  // Artwork & purchase link
   hasCover?: boolean;
   coverUrl?: string;
+  buyUrl?: string;
+  priceLabel?: string;
   featured?: boolean;
   createdAt: string;
 }
