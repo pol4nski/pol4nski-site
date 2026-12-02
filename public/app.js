@@ -4,18 +4,20 @@ const I18N = {
   ca: {
     pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "Porto una dècada punxant i creixent amb <strong>Breaking Beats</strong> des del 2015. Ara obro una nova etapa: deixar de posar música d'altres per produir només la meva i defensar-la en directe.",
+      "Pol4nski va entrar a l'electrònica atret per la contundència del hardtechno i el schranz, fins trobar el seu terreny en els ritmes trencats, el breakbeat, el jungle i la cultura freetekno. Des de Reus i impulsant el col·lectiu <strong>Breaking Beats</strong> des del 2015, porta una dècada punxant i creixent dins l'escena underground de Tarragona.",
     bioP2:
-      "Un live 100% hardware sobre dues Korg Electribe (síntesi i sampler) i un PO-33. Sense ordinador ni dreceres: breaks, tekno i acid en cru, amb marge obert al jungle i al que demani cada sessió.",
-    musicTitle: "LIVES I MÚSICA",
+      "En aquesta nova etapa fa un pas endavant per centrar-se exclusivament en la producció pròpia i el directe 100% hardware. Amb un set compacte de dues <strong>Korg Electribe</strong> (síntesi i sampler) i un <strong>PO-33</strong>, construeix directes crus de <strong>breaks, tekno i acid</strong>, deixant espai obert al jungle i a la improvisació de cada sessió.",
+    musicTitle: "LIVES I SESSIONS",
     btnUpload: "+ PUJAR",
-    emptyText: "Pròximament els primers directes i referències pròpies.",
+    btnUploadFirst: "+ PUJAR PRIMER LIVE O SESSIÓ",
+    emptyText:
+      "Encara no hi ha cap sessió ni live publicat. Quan en pugis un (fitxer d'àudio o enllaç de SoundCloud/Mixcloud/YouTube), apareixerà aquí amb el reproductor integrat i enllaç de compra opcional.",
     telegramLabel: "TELEGRAM · CONTACTE",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSA",
     buy: "COMPRAR",
     studioNote:
-      "Accés per pujar lives, temes propis (MP3/WAV/M4A/OGG/FLAC) o enllaços de compra i escolta.",
+      "Accés per pujar lives, sessions i temes propis (MP3/WAV/M4A/OGG/FLAC) o enllaços externs i de compra.",
     lblPass: "CONTRASENYA",
     btnEnter: "ENTRAR",
     studioOpen: "ESTUDI OBERT",
@@ -35,18 +37,20 @@ const I18N = {
   es: {
     pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "Llevo una década pinchando y creciendo junto a <strong>Breaking Beats</strong> desde 2015. Ahora toca cambiar de enfoque: dejar de poner música de otros para producir únicamente la mía y llevarla al directo.",
+      "Pol4nski entró en la electrónica atraído por la contundencia del hardtechno y el schranz, hasta encontrar su terreno en los ritmos rotos, el breakbeat, el jungle y la cultura freetekno. Desde Reus e impulsando el colectivo <strong>Breaking Beats</strong> desde 2015, lleva una década pinchando y creciendo dentro de la escena underground de Tarragona.",
     bioP2:
-      "Un live 100% hardware sobre dos Korg Electribe (síntesis y sampler) y un PO-33. Sin ordenador ni atajos: breaks, tekno y acid en crudo, con margen abierto al jungle y a lo que pida cada sesión.",
-    musicTitle: "LIVES Y MÚSICA",
+      "En esta nueva etapa da un paso adelante para centrarse exclusivamente en la producción propia y el directo 100% hardware. Con un set compacto de dos <strong>Korg Electribe</strong> (síntesis y sampler) y un <strong>PO-33</strong>, construye directos crudos de <strong>breaks, tekno y acid</strong>, dejando espacio abierto al jungle y a la improvisación de cada sesión.",
+    musicTitle: "LIVES Y SESIONES",
     btnUpload: "+ SUBIR",
-    emptyText: "Próximamente los primeros directos y referencias propias.",
+    btnUploadFirst: "+ SUBIR PRIMER LIVE O SESIÓN",
+    emptyText:
+      "Todavía no hay ninguna sesión ni live publicado. Cuando subas uno (archivo de audio o enlace de SoundCloud/Mixcloud/YouTube), aparecerá aquí con reproductor integrado y enlace de compra opcional.",
     telegramLabel: "TELEGRAM · CONTACTO",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSA",
     buy: "COMPRAR",
     studioNote:
-      "Acceso para subir lives, temas propios (MP3/WAV/M4A/OGG/FLAC) o enlaces de compra y escucha.",
+      "Acceso para subir lives, sesiones y temas propios (MP3/WAV/M4A/OGG/FLAC) o enlaces externos y de compra.",
     lblPass: "CONTRASEÑA",
     btnEnter: "ENTRAR",
     studioOpen: "ESTUDIO ABIERTO",
@@ -66,18 +70,20 @@ const I18N = {
   en: {
     pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
     bioP1:
-      "After a decade behind the decks growing alongside <strong>Breaking Beats</strong> since 2015, the focus shifts: stepping away from playing other people's records to write my own music and perform it live.",
+      "Pol4nski got into electronic music drawn by the weight of hardtechno and schranz, eventually finding his ground in broken beats, breakbeat, jungle, and freetekno culture. Based in Reus and co-running the <strong>Breaking Beats</strong> collective since 2015, he has spent a decade DJing and growing within Tarragona's underground scene.",
     bioP2:
-      "A 100% hardware live setup built around two Korg Electribes (synth and sampler) and a PO-33. No laptop, no backing tracks: raw breaks, tekno, and acid, leaving room for jungle and whatever mutates on the machines.",
-    musicTitle: "LIVE & MUSIC",
+      "Now entering a new chapter, he steps away from DJ sets to focus solely on original production and 100% hardware live performances. Built around two <strong>Korg Electribes</strong> (synth and sampler) and a <strong>PO-33</strong>, his live sets move through raw <strong>breaks, tekno, and acid</strong>, leaving room for jungle and live improvisation.",
+    musicTitle: "LIVE & SESSIONS",
     btnUpload: "+ UPLOAD",
-    emptyText: "First live recordings and original releases coming soon.",
+    btnUploadFirst: "+ UPLOAD FIRST LIVE OR SESSION",
+    emptyText:
+      "No live sets or sessions published yet. Upload an audio file or paste a SoundCloud/Mixcloud/YouTube link to list it here with the built-in player and an optional buy link.",
     telegramLabel: "TELEGRAM · CONTACT",
-    play: "PLAY",
+    play: "▶ PLAY",
     pause: "PAUSE",
     buy: "BUY",
     studioNote:
-      "Upload live sets, original tracks (MP3/WAV/M4A/OGG/FLAC), or external stream & buy links.",
+      "Upload live sets, sessions, original tracks (MP3/WAV/M4A/OGG/FLAC), or external stream & buy links.",
     lblPass: "PASSCODE",
     btnEnter: "ENTER",
     studioOpen: "STUDIO OPEN",
@@ -125,6 +131,7 @@ const els = {
   sessionsGrid: $("sessions-grid"),
   emptyArchive: $("empty-archive"),
   quickUploadBtn: $("quick-upload-btn"),
+  emptyUploadBtn: $("empty-upload-btn"),
   openAdminBtn: $("open-admin-btn"),
   // Audio bar
   audioDeck: $("audio-deck"),
@@ -361,7 +368,7 @@ function playSession(id) {
 function updateAdminUI() {
   els.openAdminBtn.classList.toggle("is-unlocked", state.isAdmin);
   els.openAdminBtn.textContent = state.isAdmin ? "STUDIO ●" : "STUDIO";
-  els.quickUploadBtn.classList.toggle("hidden", !state.isAdmin);
+  els.quickUploadBtn.classList.toggle("is-unlocked", state.isAdmin);
   els.adminLoginView.classList.toggle("hidden", state.isAdmin);
   els.adminConsoleView.classList.toggle("hidden", !state.isAdmin);
   renderSessions();
@@ -535,6 +542,7 @@ function bindEvents() {
 
   els.openAdminBtn.addEventListener("click", openAdmin);
   els.quickUploadBtn.addEventListener("click", openAdmin);
+  els.emptyUploadBtn.addEventListener("click", openAdmin);
   els.closeAdminBtn.addEventListener("click", closeAdmin);
   els.adminModal.addEventListener("click", (e) => { if (e.target === els.adminModal) closeAdmin(); });
 
