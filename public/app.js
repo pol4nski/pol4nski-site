@@ -100,6 +100,39 @@ const I18N = {
     lblNotes: "NOTES (OPTIONAL)",
     btnPublish: "PUBLISH",
   },
+  fr: {
+    pageTitle: "Pol4nski — Live Hardware · Breaks · Tekno · Acid",
+    bioP1:
+      "Pol4nski s'est plongé dans la musique électronique attiré par la puissance du hardtechno et du schranz, avant de trouver son terrain de prédilection dans les rythmes cassés, le breakbeat, la jungle et la culture freetekno. Basé à Reus et moteur du collectif <strong>Breaking Beats</strong> depuis 2015, il cumule une décennie derrière les platines au cœur de la scène underground.",
+    bioP2:
+      "Aujourd'hui, il ouvre un nouveau chapitre consacré exclusivement à la production originale et au live 100 % hardware. Autour de deux <strong>Korg Electribe</strong> (synthé et sampler) et d'un <strong>PO-33</strong>, il construit des lives bruts mêlant <strong>breaks, tekno et acid</strong>, tout en laissant place à la jungle et à l'improvisation en direct.",
+    musicTitle: "LIVES & SESSIONS",
+    btnUpload: "+ AJOUTER",
+    btnUploadFirst: "+ AJOUTER UN PREMIER LIVE OU SET",
+    emptyText:
+      "Aucun live ni session publié pour le moment. Ajoute un fichier audio ou un lien SoundCloud/Mixcloud/YouTube pour l'afficher ici avec le lecteur intégré et un lien d'achat optionnel.",
+    telegramLabel: "TELEGRAM · CONTACT",
+    play: "▶ PLAY",
+    pause: "PAUSE",
+    buy: "ACHETER",
+    studioNote:
+      "Accès pour publier des lives, sessions et morceaux originaux (MP3/WAV/M4A/OGG/FLAC) ou des liens d'écoute et d'achat.",
+    lblPass: "MOT DE PASSE",
+    btnEnter: "ENTRER",
+    studioOpen: "STUDIO OUVERT",
+    btnLock: "FERMER",
+    tabDirect: "AUDIO DIRECT",
+    tabExternal: "LIEN EXTERNE",
+    dropTitle: "CHOISIS OU GLISSE L'AUDIO",
+    lblTitle: "TITRE *",
+    lblGenre: "STYLE",
+    lblBuyUrl: "LIEN D'ACHAT (BANDCAMP / OPTIONNEL)",
+    lblPrice: "PRIX (OPTIONNEL)",
+    lblDuration: "DURÉE",
+    lblDate: "DATE",
+    lblNotes: "NOTES (OPTIONNEL)",
+    btnPublish: "PUBLIER",
+  },
 };
 
 function detectLang() {
@@ -108,6 +141,7 @@ function detectLang() {
   const nav = (navigator.language || "ca").toLowerCase();
   if (nav.startsWith("es")) return "es";
   if (nav.startsWith("en")) return "en";
+  if (nav.startsWith("fr")) return "fr";
   return "ca";
 }
 
